@@ -1,0 +1,3 @@
+# Dosyalar bayt bayt saklanir: manifest ve generated/index.json sha256 ozetleri dosya baytlarindan hesaplanir;
+# satir sonu donusumu (core.autocrlf) depodaki baytlari degistirip ozetleri bozar.
+* -text

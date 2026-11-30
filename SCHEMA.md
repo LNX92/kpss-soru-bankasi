@@ -142,3 +142,117 @@ Hesap `pipeline/importance.py` içindedir. Konunun tam yayımlanan sınavlardaki
 2. `python scripts/build_manifest.py` çalışır. Betik özetleri yeniden hesaplar ve `dataVersion` değerini artırır.
 3. `python scripts/validate.py` şemayı doğrular. GitHub Actions bunu her push'ta da çalıştırır.
 4. Uygulama günlük arka plan denetiminde yeni `dataVersion` değerini görür. Yalnızca `sha256` değeri değişen dosyaları indirir.
+
+---
+
+## 5. `generated/` — günlük üretilen sorular
+
+ÖSYM sorularından farklı olarak bu sorular **özgündür** ve metinleriyle birlikte bu repoda tutulur. Ev sunucusundaki Claude Code CLI her gün yeni sorular üretir, bağımsız bir ikinci çağrıyla çözdürüp doğrular ve buraya yazar. Tek ortak havuzdur; uygulama oradan çeker ve kullanıcının hedefine / zayıf konularına göre seçer.
+
+### `generated/index.json`
+
+```json
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-01T04:41:07Z",
+  "days": [
+    { "date": "2026-12-01", "path": "generated/2026/2026-12-01.json", "sha256": "…64 hex…", "count": 40 }
+  ]
+}
+```
+
+- `days` tarihe göre **artan** sıralıdır; her tarih bir kez geçer. `path` depo köküne görecedir.
+- `sha256` gün dosyasının baytlarının özetidir; değişince uygulama o günü yeniden indirir. `count` gün dosyasındaki soru sayısıdır.
+- Hiç üretim yapılmadıysa `days` boş listedir.
+
+### `generated/YYYY/YYYY-MM-DD.json`
+
+```json
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T04:41:07Z",
+  "model": "claude-opus-5-5",
+  "questions": [
+    {
+      "id": "g-20261201-001",
+      "subject": "matematik",
+      "topic": "matematik.uslu-koklu",
+      "difficulty": 2,
+      "scopes": [
+        { "kind": "gygk", "level": "lisans", "area": "genel-yetenek" },
+        { "kind": "gygk", "level": "onlisans", "area": "genel-yetenek" },
+        { "kind": "gygk", "level": "ortaogretim", "area": "genel-yetenek" }
+      ],
+      "passage": "İsteğe bağlı ortak metin.\n\nParagraflar arasında boş satır.",
+      "items": ["I. …", "II. …", "III. …"],
+      "table": { "columns": ["Yıl", "Satış"], "rows": [["2023", "120"], ["2024", "150"]] },
+      "stem": "Soru kökü; vurgulu olumsuzluk __değildir__, kalın **önemli**.",
+      "options": { "A": "…", "B": "…", "C": "…", "D": "…", "E": "…" },
+      "answer": "C",
+      "solution": { "short": "Kısa çözüm.", "steps": ["Adım 1", "Adım 2"], "tip": "İpucu." },
+      "verify": { "blindAnswer": "C", "agree": true }
+    }
+  ]
+}
+```
+
+| Alan | Anlam |
+|---|---|
+| `id` | `g-YYYYMMDD-NNN` (gün içinde 001'den artar). ÖSYM kimlikleriyle (`2024-23b07744996c-0-001`) çakışmaz. Depo genelinde tekildir. |
+| `subject`, `topic` | `topics.json` kimlikleri; konu o dersin konusu olmalıdır. |
+| `difficulty` | 1 kolay, 2 orta, 3 zor. |
+| `scopes` | Uygulamanın `TargetFilter.questionMatches(level, kind, testArea, selection)` ile süzdüğü `{kind, level, area}` üçlüleri (aşağıya bakın). |
+| `passage`, `items`, `table` | İsteğe bağlı; yoksa alan hiç yazılmaz. Tablo en çok 8 sütun × 12 satırdır, her satır sütun sayısı kadar hücre taşır. |
+| `stem` | Soru kökü. |
+| `options` | Tam olarak `A`–`E`, boş olmayan ve birbirinden farklı beş seçenek. |
+| `answer` | `A`–`E`. |
+| `solution` | `short` (kısa çözüm), `steps` (adımlar, boş olmayan liste), `tip` (isteğe bağlı ipucu). |
+| `verify` | Bağımsız çözümün sonucu: `blindAnswer` (çözücünün bulduğu harf), `agree` (anahtarla aynı mı). Yalnızca uyuşan sorular yayımlanır. |
+
+Metin işaretleri: `__altı çizili__` ve `**kalın**`. Başka işaret (markdown, HTML, LaTeX) yoktur. Matematik düz Unicode yazılır (x², √2, 3/4, ≤, π).
+
+Ders → `scopes` eşlemesi (`topics.json` `subjects[].area` / `group`):
+
+| Ders | `kind` | `level` | `area` |
+|---|---|---|---|
+| `area` = `genel-yetenek` / `genel-kultur` | `gygk` | `lisans`, `onlisans`, `ortaogretim` (üçü de) | dersin `area` değeri |
+| `area` = `egitim-bilimleri` | `eb` | `lisans` | `egitim-bilimleri` |
+| `group` = `alan-bilgisi` (ör. `hukuk`) | `alan` | `lisans` | ders kimliği |
+| `group` = `oabt` (ör. `oabt-fizik`) | `oabt` | `lisans` | ders kimliği |
+| `dhbt` | `dhbt` | `lisans`, `onlisans`, `ortaogretim` | `dhbt` |
+| `yabanci-dil` | `yabanci-dil` | `lisans` | `yabanci-dil` |
+
+Kurallar:
+
+- Bir gün dosyası yalnızca **büyür**: aynı güne sonradan yapılan üretimler soru ekler. Yayımlanmış bir soru kimliği asla silinmez, değiştirilmez ya da yeniden kullanılmaz.
+- Yeni gün dosyası eklenince `generated/index.json` aynı commit'te güncellenir (`sha256`, `count`, `updatedAt`).
+- `python scripts/validate.py` bunları denetler: index ve gün dosyası özetleri/sayıları, artan tarih, depo genelinde tekil kimlik, kimlik biçimi ve gün uyumu, ders/konu kimlikleri, `scopes` eşlemesi, 5 farklı seçenek, cevap harfi, çözüm biçimi, tablo sınırları, metin işaretleri; index'te olmayan gün dosyası da hatadır.
+- Telif denetimi üreticide yapılır: üretilen sorunun ÖSYM metinleriyle 8 sözcüklük diziler üzerinden örtüşmesi (ve son 60 günde yayımlanmış sorularla yakın kopya) engellenir. Sorunun kendisi ÖSYM'den kopya değildir.
+- Geri çekme: sonradan hatalı çıkan soru silinmez; kimliği `generated/retired.json` dosyasına eklenir:
+  `{"schemaVersion": 1, "ids": ["g-20261201-007"], "reasons": {"g-20261201-007": "kısa gerekçe"}}`.
+  Uygulama bu kimlikleri hiçbir listede göstermez (cevaplanmışsa istatistikte kalır). Dosya yoksa liste boştur;
+  yalnızca yayımlanmış kimlikler yazılabilir (`validate.py` denetler).
+
+## 6. `sunucu.json` — ev sunucusunun güncel adresi
+
+Ev sunucusundaki adres yayıncısı (Cloudflare hızlı tünelinin adı her başlatmada değişir) güncel adresi buraya yazar. Uygulama hesaplı özellikler (giriş, hedef/cevap eşitleme) için sunucuya buradan ulaşır; dosya yoksa ya da sunucu yanıt vermiyorsa uygulama hesapsız (yalnızca çevrimdışı) çalışmaya devam eder.
+
+```json
+{ "v": 1, "url": "https://<ad>.trycloudflare.com/", "updated": "2026-12-01T04:00:00Z" }
+```
+
+- `v` = 1; `url` `https://` ile başlar, geçerli bir ana makine adı taşır; kullanıcı/şifre/port/yol/sorgu/parça içermez; kullanılırken her zaman `https://<ad>/` biçimine getirilir. `updated` UTC zaman damgasıdır.
+- Okuma sırası: önce `https://api.github.com/repos/LNX92/kpss-soru-bankasi/contents/sunucu.json?ref=main` (`Accept: application/vnd.github.raw+json`), olmazsa `https://raw.githubusercontent.com/LNX92/kpss-soru-bankasi/main/sunucu.json`.
+- Dosya yoksa doğrulama hata vermez; varsa biçimi `validate.py` ile denetlenir.
+
+## 7. Sahiplik: kim neyi yazar
+
+İki yazar asla aynı dosyaya dokunmaz; böylece iki taraf da çakışma çözmeden push edebilir.
+
+| Yol | Yazan |
+|---|---|
+| `manifest.json`, `topics.json`, `exams/**`, `scripts/**`, `SCHEMA.md`, `README.md`, `.github/**` | geliştirme bilgisayarı (`pipeline/publish.py`) |
+| `generated/**`, `sunucu.json` | ev sunucusu (günlük soru üreticisi, adres yayıncısı) |
+
+Üretici yalnızca `generated/` altına `git add` yapar (`git add generated/`); `sunucu.json`'u adres yayıncısı ayrı bir commit'le yazar.

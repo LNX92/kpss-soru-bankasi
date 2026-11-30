@@ -50,7 +50,8 @@ def main() -> int:
                 "totals": {"exams": len(exams), "questions": sum(e["questionCount"] for e in exams),
                            "solved": sum(e["solvedCount"] for e in exams)},
                 **body}
-    mpath.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    # Satır sonu her platformda LF: depodaki baytlar yerel baytlarla aynı kalsın (bkz. .gitattributes).
+    mpath.write_text(json.dumps(manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     print(f"manifest: dataVersion={version}, {len(exams)} sınav, "
           f"{manifest['totals']['questions']} soru, {manifest['totals']['solved']} çözümlü")
     return 0
