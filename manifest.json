@@ -1,0 +1,6907 @@
+{
+ "schemaVersion": 1,
+ "dataVersion": 2026113002,
+ "generatedAt": "2026-11-30T10:34:22Z",
+ "totals": {
+  "exams": 425,
+  "questions": 10673,
+  "solved": 60
+ },
+ "topics": {
+  "path": "topics.json",
+  "sha256": "a783a686730703942020baa0d8671cb1e99d16f180c37faacb92262faf73090a"
+ },
+ "exams": [
+  {
+   "id": "2026-fbc9c451520e",
+   "year": 2026,
+   "title": "2026 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk"
+   ],
+   "path": "exams/2026-fbc9c451520e.json",
+   "sha256": "7d5cbdacf5c1dececce9aaf1c0044a096d1e3abf1bb8b0c0a9b4b9850ca314ea",
+   "bytes": 1595
+  },
+  {
+   "id": "2026-fdc92dba9103",
+   "year": 2026,
+   "title": "2026 KPSS Lisans · A Grubu Alan Bilgisi · Kamu Yönetimi",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "kamu-yonetimi"
+   ],
+   "path": "exams/2026-fdc92dba9103.json",
+   "sha256": "4bdcca84a80fce123b7d44d47d83129fd33cd4cbc3aa0e4c2849c5576b88a19f",
+   "bytes": 1625
+  },
+  {
+   "id": "2026-d1ebc5617a6d",
+   "year": 2026,
+   "title": "2026 KPSS Lisans · A Grubu Alan Bilgisi · Maliye",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "maliye"
+   ],
+   "path": "exams/2026-d1ebc5617a6d.json",
+   "sha256": "6c6a713d0d17a56c9be997ebc8363511839f5a9e5bc8873645a38cde1f293c67",
+   "bytes": 1594
+  },
+  {
+   "id": "2026-e94757e71316",
+   "year": 2026,
+   "title": "2026 KPSS Lisans · A Grubu Alan Bilgisi · Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "muhasebe"
+   ],
+   "path": "exams/2026-e94757e71316.json",
+   "sha256": "f77f0512d98ec97f675b17921d7bcc6cd21794ede2a144dc7d9bfc5b409465d5",
+   "bytes": 1607
+  },
+  {
+   "id": "2026-5a1b7ab34396",
+   "year": 2026,
+   "title": "2026 KPSS Lisans · A Grubu Alan Bilgisi · Uluslararası İlişkiler",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2026-5a1b7ab34396.json",
+   "sha256": "3a928348ddd3ac21c83bbf7604512ae26cf788b9a253da5c386ca9a209b5e565",
+   "bytes": 1664
+  },
+  {
+   "id": "2026-6251131f1b04",
+   "year": 2026,
+   "title": "2026 KPSS Lisans · A Grubu Alan Bilgisi · Çalışma Ekonomisi ve Endüstri İlişkileri",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi"
+   ],
+   "path": "exams/2026-6251131f1b04.json",
+   "sha256": "222b757c0eae0da32a68e969a297ecd4f8f46add0108109075cf94ace35fcfa9",
+   "bytes": 1721
+  },
+  {
+   "id": "2026-99ce3dd7573f",
+   "year": 2026,
+   "title": "2026 KPSS Lisans · A Grubu Alan Bilgisi · İktisat",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "iktisat"
+   ],
+   "path": "exams/2026-99ce3dd7573f.json",
+   "sha256": "53ed3c8b10a192a93bf17af12ef8fc1421162cf33e0ca7002dcbac23c093abc3",
+   "bytes": 1602
+  },
+  {
+   "id": "2026-68ed2cfbf151",
+   "year": 2026,
+   "title": "2026 KPSS Lisans · A Grubu Alan Bilgisi · İstatistik",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "istatistik"
+   ],
+   "path": "exams/2026-68ed2cfbf151.json",
+   "sha256": "4b527eae8626c5266e850439fa40a35dd59363866c390b3d62dd783f90be0e44",
+   "bytes": 1617
+  },
+  {
+   "id": "2026-6c324e466caf",
+   "year": 2026,
+   "title": "2026 KPSS Lisans · A Grubu Alan Bilgisi · İşletme",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "isletme"
+   ],
+   "path": "exams/2026-6c324e466caf.json",
+   "sha256": "6779b9d02c8375ffcf5951f4836a1b3449fcff05a2adbac54af3ba8f7bb2e0c0",
+   "bytes": 1601
+  },
+  {
+   "id": "2026-e1899fd8e8d8",
+   "year": 2026,
+   "title": "2026 KPSS Lisans · DHBT · Din Hizmetleri Alan Bilgisi Testi LİSANS",
+   "level": "lisans",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2026-e1899fd8e8d8.json",
+   "sha256": "257093b7dbf63adb4cc02c133a3868a51d520b19ccdd76e8611ed708a4b48b99",
+   "bytes": 1746
+  },
+  {
+   "id": "2026-de08f6024bf8",
+   "year": 2026,
+   "title": "2026 KPSS Ortaöğretim · DHBT · Din Hizmetleri Alan Bilgisi Testi",
+   "level": "ortaogretim",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2026-de08f6024bf8.json",
+   "sha256": "aad15db1d140c077404b9b829b23bc44c736d543db2597d4db9c0c14f714c44e",
+   "bytes": 1770
+  },
+  {
+   "id": "2026-2f92832e5614",
+   "year": 2026,
+   "title": "2026 KPSS Ön Lisans · DHBT · Din Hizmetleri Alan Bilgisi Testi ÖN LİSANS",
+   "level": "onlisans",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2026-2f92832e5614.json",
+   "sha256": "360ade89cbea070c598fff7e08d9c2f0c044e1d21d08dbbc5156c4431e4b1cbc",
+   "bytes": 1768
+  },
+  {
+   "id": "2026-d926bbd58cd7",
+   "year": 2026,
+   "title": "2026 KPSS Lisans · Genel Yetenek-Genel Kültür · 2026-KPSS Lisans Genel Yetenek-Genel Kültür",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2026-d926bbd58cd7.json",
+   "sha256": "d4c58f8da58c39d12a08c2e0d763273afd059c2dba4f2c0156c92085f3609dcd",
+   "bytes": 3689
+  },
+  {
+   "id": "2026-2519a7495fb4",
+   "year": 2026,
+   "title": "2026 KPSS Ortaöğretim · Genel Yetenek-Genel Kültür · 2026-KPSS",
+   "level": "ortaogretim",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2026-2519a7495fb4.json",
+   "sha256": "4d6e0fec8de7889741fcc70d8615235a51dfaeaa0aee4b481aa5d9efbcc14697",
+   "bytes": 3634
+  },
+  {
+   "id": "2026-21e54757e369",
+   "year": 2026,
+   "title": "2026 KPSS Ön Lisans · Genel Yetenek-Genel Kültür · 2026-KPSS Ön Lisans",
+   "level": "onlisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2026-21e54757e369.json",
+   "sha256": "ba748fd3a393c38e4c9a3e7a652edf9f71f37aa6f5171a1ea79de55af51bea19",
+   "bytes": 3623
+  },
+  {
+   "id": "2025-61b11a38fce4",
+   "year": 2025,
+   "title": "2025 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk"
+   ],
+   "path": "exams/2025-61b11a38fce4.json",
+   "sha256": "f715496c740b0b121b78c6508463623979ce942a631bdbba97b70a922262542a",
+   "bytes": 1604
+  },
+  {
+   "id": "2025-a79daa1cf9f6",
+   "year": 2025,
+   "title": "2025 KPSS Lisans · A Grubu Alan Bilgisi · Kamu Yönetimi",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "kamu-yonetimi"
+   ],
+   "path": "exams/2025-a79daa1cf9f6.json",
+   "sha256": "ed0c20b58f0586d815e56e6fa46afe008174b1f317e62ec3e83aaf64d66b268c",
+   "bytes": 1624
+  },
+  {
+   "id": "2025-95b943531166",
+   "year": 2025,
+   "title": "2025 KPSS Lisans · A Grubu Alan Bilgisi · Maliye",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "maliye"
+   ],
+   "path": "exams/2025-95b943531166.json",
+   "sha256": "5642b54396baad1263f94e0a8b85684ac0f24c5dbc3081c49cc66c0715ec2d43",
+   "bytes": 1608
+  },
+  {
+   "id": "2025-c0f606530e99",
+   "year": 2025,
+   "title": "2025 KPSS Lisans · A Grubu Alan Bilgisi · Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "muhasebe"
+   ],
+   "path": "exams/2025-c0f606530e99.json",
+   "sha256": "bb17801daa530724e6a2c6e25fd996853af21a34fc8fa2ed1e0df27c4e37c030",
+   "bytes": 1616
+  },
+  {
+   "id": "2025-177a74a1f2d5",
+   "year": 2025,
+   "title": "2025 KPSS Lisans · A Grubu Alan Bilgisi · Uluslararası İlişkiler",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2025-177a74a1f2d5.json",
+   "sha256": "82f17e880332749a454a9f70234215bca11686481b55dbeb46b46ba300cb1108",
+   "bytes": 1659
+  },
+  {
+   "id": "2025-e8ce1cda0d1e",
+   "year": 2025,
+   "title": "2025 KPSS Lisans · A Grubu Alan Bilgisi · Çalışma Ekonomisi ve Endüstri İlişkileri",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi"
+   ],
+   "path": "exams/2025-e8ce1cda0d1e.json",
+   "sha256": "5dc57d7c088fd9b73e62432d56c2cf3d7583003d4abc47001c60e60f85c641b8",
+   "bytes": 1684
+  },
+  {
+   "id": "2025-4626a44a96aa",
+   "year": 2025,
+   "title": "2025 KPSS Lisans · A Grubu Alan Bilgisi · İktisat",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "iktisat"
+   ],
+   "path": "exams/2025-4626a44a96aa.json",
+   "sha256": "81dc5d44df938c18a22a4fad0f9195c3d9b74ab2ca243efe4ef03b525b51ee26",
+   "bytes": 1613
+  },
+  {
+   "id": "2025-76d9ed04f5c4",
+   "year": 2025,
+   "title": "2025 KPSS Lisans · A Grubu Alan Bilgisi · İstatistik",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "istatistik"
+   ],
+   "path": "exams/2025-76d9ed04f5c4.json",
+   "sha256": "b8e2e25e7e7613d1880208211f98c3f52f89d54f3fee7eb8d45fb16f5ac9e84d",
+   "bytes": 1624
+  },
+  {
+   "id": "2025-22717967c41b",
+   "year": 2025,
+   "title": "2025 KPSS Lisans · A Grubu Alan Bilgisi · İşletme",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "isletme"
+   ],
+   "path": "exams/2025-22717967c41b.json",
+   "sha256": "d9f4e5bbad1a8a8f2de5736120984527554a77831c52081e5e65e8608dcd3499",
+   "bytes": 1613
+  },
+  {
+   "id": "2025-25d0bbee81bd",
+   "year": 2025,
+   "title": "2025 KPSS Lisans · Genel Yetenek-Genel Kültür · 2025-KPSS A Grubu GENEL YETENEK-GENEL KÜLTÜR",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2025-25d0bbee81bd.json",
+   "sha256": "4d28cfdce6e0b66ab30cf0dc4623324d6a6a8f13d028146bb8dff98277c3dccd",
+   "bytes": 3628
+  },
+  {
+   "id": "2024-466f3016bee7",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk"
+   ],
+   "path": "exams/2024-466f3016bee7.json",
+   "sha256": "9a7c7b1bbdd10392f60259f01286d8842f9a2dc5bcb1bd0f90e58e9ebf4686e6",
+   "bytes": 1600
+  },
+  {
+   "id": "2024-3bb60d1d151b",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · A Grubu Alan Bilgisi · Kamu Yönetimi",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "kamu-yonetimi"
+   ],
+   "path": "exams/2024-3bb60d1d151b.json",
+   "sha256": "be051c8867634ed6038b0ece867ebe857026d792bceb7f65a68068abda434481",
+   "bytes": 1625
+  },
+  {
+   "id": "2024-1146ab2e0cee",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · A Grubu Alan Bilgisi · Maliye",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "maliye"
+   ],
+   "path": "exams/2024-1146ab2e0cee.json",
+   "sha256": "07764bf609eecf06ebc901cd72610f72048f25d6d81d93628dfe1fb5f73cf788",
+   "bytes": 1605
+  },
+  {
+   "id": "2024-ff32e3794786",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · A Grubu Alan Bilgisi · Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "muhasebe"
+   ],
+   "path": "exams/2024-ff32e3794786.json",
+   "sha256": "579b3d3e5c71820fbbac00633645d0a094124bd2aa4780565793133760ae2474",
+   "bytes": 1613
+  },
+  {
+   "id": "2024-8ee9bb841cf3",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · A Grubu Alan Bilgisi · Uluslararası İlişkiler",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2024-8ee9bb841cf3.json",
+   "sha256": "58e723911fb1b5c7d0ef4e4d8272cd6c6b69d5e70c269777f53e4378b6c2a37f",
+   "bytes": 1663
+  },
+  {
+   "id": "2024-8c608bb875fa",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · A Grubu Alan Bilgisi · Çalışma Ekonomisi ve Endüstri İlişkileri",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi"
+   ],
+   "path": "exams/2024-8c608bb875fa.json",
+   "sha256": "0909a8190922fd3fedb3602e6b007a3c478a5888ed872f07aa3d712cc7609ee4",
+   "bytes": 1679
+  },
+  {
+   "id": "2024-fb4cf7f4fa9e",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · A Grubu Alan Bilgisi · İktisat",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "iktisat"
+   ],
+   "path": "exams/2024-fb4cf7f4fa9e.json",
+   "sha256": "2ee8dae6257e276834694c4575ab271517b719d60e222f3f8c19262921932dbb",
+   "bytes": 1611
+  },
+  {
+   "id": "2024-64f2e520e7f1",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · A Grubu Alan Bilgisi · İstatistik",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "istatistik"
+   ],
+   "path": "exams/2024-64f2e520e7f1.json",
+   "sha256": "40067b98e0aef252b59c3083660035128a9e7eda3493e39709607305c69563c0",
+   "bytes": 1619
+  },
+  {
+   "id": "2024-e53b7b351506",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · A Grubu Alan Bilgisi · İşletme",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "isletme"
+   ],
+   "path": "exams/2024-e53b7b351506.json",
+   "sha256": "d6335a88e25937e7ca1ecdc6687dd01aa3cf08b51e70915bc136e7581c8dae96",
+   "bytes": 1613
+  },
+  {
+   "id": "2024-cdd617030b26",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · DHBT · Din Hizmetleri Alan Bilgisi Testi LİSANS",
+   "level": "lisans",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2024-cdd617030b26.json",
+   "sha256": "0aed13ee50924a5d798405e7dbf49e6fee5d233edf175b43fe55a3ba7dad095f",
+   "bytes": 1722
+  },
+  {
+   "id": "2024-a34166bea258",
+   "year": 2024,
+   "title": "2024 KPSS Ortaöğretim · DHBT · Din Hizmetleri Alan Bilgisi Testi",
+   "level": "ortaogretim",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2024-a34166bea258.json",
+   "sha256": "c626bc571e86123a9aee2f10ff3f832aa874cdc9ae246360fcb265a7358cb92e",
+   "bytes": 1745
+  },
+  {
+   "id": "2024-f9ea6c814fea",
+   "year": 2024,
+   "title": "2024 KPSS Ön Lisans · DHBT · Din Hizmetleri Alan Bilgisi Testi ÖN LİSANS",
+   "level": "onlisans",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2024-f9ea6c814fea.json",
+   "sha256": "0a59c21dfc8b9ab4fda695d11e48e6d9a694bd8cd573cfa8ad0ec9a0f0237f85",
+   "bytes": 1742
+  },
+  {
+   "id": "2024-378d155d7b93",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · Eğitim Bilimleri · 2024-KPSS Lisans EĞİTİM BİLİMLERİ",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2024-378d155d7b93.json",
+   "sha256": "a21b132a3cc4164ced5ec118e3ae57f1ff21936e9a901335fdb09642617491d1",
+   "bytes": 2610
+  },
+  {
+   "id": "2024-23b07744996c",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · Genel Yetenek-Genel Kültür · 2024-KPSS Lisans GENEL YETENEK-GENEL KÜLTÜR",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2024-23b07744996c.json",
+   "sha256": "6a61ead8b0154e82fb76ef5cb55fd8281bf9287143845b85c821e113ac0feb74",
+   "bytes": 3644
+  },
+  {
+   "id": "2024-e3e81501212c",
+   "year": 2024,
+   "title": "2024 KPSS Ortaöğretim · Genel Yetenek-Genel Kültür · 2024-KPSS",
+   "level": "ortaogretim",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2024-e3e81501212c.json",
+   "sha256": "5d0a58bbfb359358787f662c4a7945dd3e159a58bbe550a610e18a080c3d30aa",
+   "bytes": 3574
+  },
+  {
+   "id": "2024-dfba90b20410",
+   "year": 2024,
+   "title": "2024 KPSS Ön Lisans · Genel Yetenek-Genel Kültür · 2024-KPSS Ön Lisans",
+   "level": "onlisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2024-dfba90b20410.json",
+   "sha256": "a5feb7056ec70a96fa3dabd5d4a367bd9c00683a240ae55a7dd37ba8d8bbfab3",
+   "bytes": 3576
+  },
+  {
+   "id": "2024-1c8156894026",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · Beden Eğitimi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-beden"
+   ],
+   "path": "exams/2024-1c8156894026.json",
+   "sha256": "43bf1b50834a3c9bac9cfcabc8eb80a50ec1df1589f5a8a4cabf6d10332324c9",
+   "bytes": 2581
+  },
+  {
+   "id": "2024-0dc923b9ee75",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · Biyoloji",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-biyoloji"
+   ],
+   "path": "exams/2024-0dc923b9ee75.json",
+   "sha256": "bad69f4110bcb63189db50dcf1fa683d6fabe7f310d17bed011c5c393a7955ec",
+   "bytes": 2568
+  },
+  {
+   "id": "2024-10d08442aaf3",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · Coğrafya",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-cografya"
+   ],
+   "path": "exams/2024-10d08442aaf3.json",
+   "sha256": "08b056f5901385bd6d01718ec8c5e093895e54aa00e561bbe152c61d13eb8cc1",
+   "bytes": 2571
+  },
+  {
+   "id": "2024-6876eecb487f",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · Din Kültürü ve Ahlak Bilgisi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-din"
+   ],
+   "path": "exams/2024-6876eecb487f.json",
+   "sha256": "2b011ee9acf48076d4253609296a380e94cfd3622500da875f58e85a98f26282",
+   "bytes": 2592
+  },
+  {
+   "id": "2024-ca75c67ccbd0",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · Fen Bilimleri",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fen"
+   ],
+   "path": "exams/2024-ca75c67ccbd0.json",
+   "sha256": "c1707fa613e9c7c4a0486ec601e39d2fe55ff41fca4891c385531949bfaf1345",
+   "bytes": 2577
+  },
+  {
+   "id": "2024-59d35fe37281",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · Fizik",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fizik"
+   ],
+   "path": "exams/2024-59d35fe37281.json",
+   "sha256": "20c15e7530292bf7ee4080b20019ee60f7a821b4f9c64c5805e02df768a6e086",
+   "bytes": 2555
+  },
+  {
+   "id": "2024-a5f367d13b61",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · Kimya/Kimya Teknolojisi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-kimya"
+   ],
+   "path": "exams/2024-a5f367d13b61.json",
+   "sha256": "47a5aae6e6a41aea04b50edb1ca37df9d7fe87c8040b93ab6afe05c060bf1bb8",
+   "bytes": 2592
+  },
+  {
+   "id": "2024-6b8160a03161",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · Matematik Lise",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-lise-matematik"
+   ],
+   "path": "exams/2024-6b8160a03161.json",
+   "sha256": "72e2dd0bd84bc5eaa793d64519de310af5be2d3d860cf451127713d4b519ae85",
+   "bytes": 2592
+  },
+  {
+   "id": "2024-707cb0dc9d20",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · Okul Öncesi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-okul-oncesi"
+   ],
+   "path": "exams/2024-707cb0dc9d20.json",
+   "sha256": "4069de7667c7888686bcbd29ced28f121631084a6e2a9ac666ae08f4a8c7e25e",
+   "bytes": 2582
+  },
+  {
+   "id": "2024-15fdd0d6f704",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · Rehberlik",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-rehberlik"
+   ],
+   "path": "exams/2024-15fdd0d6f704.json",
+   "sha256": "b27e8c4bbf4392fb80351f394806aec0ecffa41f01aa647b6b2361561f1a8c15",
+   "bytes": 2557
+  },
+  {
+   "id": "2024-1baac33886bf",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · Sosyal Bilgiler",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sosyal"
+   ],
+   "path": "exams/2024-1baac33886bf.json",
+   "sha256": "210d6d2985cef353b76335560086d7498df4821c81c1c8989a46a393b4d1959c",
+   "bytes": 2583
+  },
+  {
+   "id": "2024-76ad6423c7e6",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · Sınıf Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sinif"
+   ],
+   "path": "exams/2024-76ad6423c7e6.json",
+   "sha256": "0b115503fee984a32eb5f6ffb42ed45b6b9e1dd63ae6a13bd3347dc0f903c6ed",
+   "bytes": 2578
+  },
+  {
+   "id": "2024-32ad01c58ea5",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · Tarih",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-tarih"
+   ],
+   "path": "exams/2024-32ad01c58ea5.json",
+   "sha256": "2a7d774ed8a656ca54e06745ffb7aba4f50e5a6893fc37a22e5a86428f036137",
+   "bytes": 2556
+  },
+  {
+   "id": "2024-71c220a4d555",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · Türk Dili ve Edebiyatı",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-edebiyat"
+   ],
+   "path": "exams/2024-71c220a4d555.json",
+   "sha256": "ad60b3c2aa641462612928afa93041610f912ddba9a1a6c56dd495bc673ea269",
+   "bytes": 2599
+  },
+  {
+   "id": "2024-6874c9a43121",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · Türkçe",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-turkce"
+   ],
+   "path": "exams/2024-6874c9a43121.json",
+   "sha256": "94e5efc8cde4e05fd2e9e9124437a3a6692c5e8363b9477a759babfed6345b19",
+   "bytes": 2563
+  },
+  {
+   "id": "2024-c27ad0626c57",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · İlköğretim Matematik",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ilkogretim-matematik"
+   ],
+   "path": "exams/2024-c27ad0626c57.json",
+   "sha256": "72930338393bb515f07b8148d765d729620aab89ca68fce5a2ae6d7be3915bc1",
+   "bytes": 2608
+  },
+  {
+   "id": "2024-468fe04cd49c",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · İmam-Hatip Lisesi Meslek Dersleri",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-imam-hatip"
+   ],
+   "path": "exams/2024-468fe04cd49c.json",
+   "sha256": "123b64881f7027149a55d4fe74990f98815f2f787d5019055420effe371df7f1",
+   "bytes": 2612
+  },
+  {
+   "id": "2024-147a30bc0d9b",
+   "year": 2024,
+   "title": "2024 KPSS Lisans · ÖABT · İngilizce",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ingilizce"
+   ],
+   "path": "exams/2024-147a30bc0d9b.json",
+   "sha256": "915c9641e0a2173f0fada681005f341d25933c4e84ea917b5519fc08abdb7316",
+   "bytes": 2569
+  },
+  {
+   "id": "2023-310df5555cae",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk"
+   ],
+   "path": "exams/2023-310df5555cae.json",
+   "sha256": "a1b0495d6f54be868947de6e653426efc8f773f38c6157a3fa680199b504efd9",
+   "bytes": 1598
+  },
+  {
+   "id": "2023-6fa51c7516a2",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · A Grubu Alan Bilgisi · Kamu Yönetimi",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "kamu-yonetimi"
+   ],
+   "path": "exams/2023-6fa51c7516a2.json",
+   "sha256": "d2c293dfe05890a9fc750779fb74830c28a82ada7c75e2f422eac82146f3b51d",
+   "bytes": 1626
+  },
+  {
+   "id": "2023-ff51d83efec3",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · A Grubu Alan Bilgisi · Maliye",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "maliye"
+   ],
+   "path": "exams/2023-ff51d83efec3.json",
+   "sha256": "1f0fb0f46c04df4c42aa1a18b3837ca2ef83d7fae97231ad41b2089f79f81950",
+   "bytes": 1605
+  },
+  {
+   "id": "2023-b64e1d178554",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · A Grubu Alan Bilgisi · Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "muhasebe"
+   ],
+   "path": "exams/2023-b64e1d178554.json",
+   "sha256": "c3f9794df6bcbf92c00f6d86f174d3e63aab89f3eeaa33acc1a3188ebe4edf34",
+   "bytes": 1613
+  },
+  {
+   "id": "2023-4d9cbe6b03fb",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · A Grubu Alan Bilgisi · Uluslararası İlişkiler",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2023-4d9cbe6b03fb.json",
+   "sha256": "fab078984438611b888fbf8db04ac8a74d9c0870d4f29fb1d7790a949450c213",
+   "bytes": 1662
+  },
+  {
+   "id": "2023-1adefa63c818",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · A Grubu Alan Bilgisi · Çalışma Ekonomisi ve Endüstri İlişkileri",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi"
+   ],
+   "path": "exams/2023-1adefa63c818.json",
+   "sha256": "e33c5894ce5d8dac41bc3ed81abcdb27cbc3f3584a39a32d8c6925c44e4394a4",
+   "bytes": 1682
+  },
+  {
+   "id": "2023-2404f481fc55",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · A Grubu Alan Bilgisi · İktisat",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "iktisat"
+   ],
+   "path": "exams/2023-2404f481fc55.json",
+   "sha256": "9b478005a1a06881b3cbbfddc70248e5dbde4820d06beb8ef1b2ed2ff724b640",
+   "bytes": 1609
+  },
+  {
+   "id": "2023-194f3a04fb36",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · A Grubu Alan Bilgisi · İstatistik",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "istatistik"
+   ],
+   "path": "exams/2023-194f3a04fb36.json",
+   "sha256": "793f876c3dc1b1d40d0ca6f215ba3c67e3c2dc5437aae0c84849b2217ee9f80b",
+   "bytes": 1623
+  },
+  {
+   "id": "2023-a73476a03567",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · A Grubu Alan Bilgisi · İşletme",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "isletme"
+   ],
+   "path": "exams/2023-a73476a03567.json",
+   "sha256": "72194b3bb2014ca09405d2bbbb98a512b62937d4150c65ea88d87bc7a6e32566",
+   "bytes": 1613
+  },
+  {
+   "id": "2023-bb115e38adec",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · Eğitim Bilimleri · 2023-KPSS A Grubu ve Öğretmenlik EĞİTİM BİLİMLERİ",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2023-bb115e38adec.json",
+   "sha256": "f07bcf9c025f484c9f0dbda32d9cba75bc1d9578908156ab9b9e95152fb39ccb",
+   "bytes": 2656
+  },
+  {
+   "id": "2023-b72a96dafc6f",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · Genel Yetenek-Genel Kültür · 2023-KPSS A Grubu ve Öğretmenlik GENEL YETENEK-GENEL KÜLTÜR",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2023-b72a96dafc6f.json",
+   "sha256": "7a784d8a5f4a72c94ef749d9efacf4b015df093e849e35f7fd180b492f5f02d1",
+   "bytes": 3685
+  },
+  {
+   "id": "2023-0815a0f5959a",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · Beden Eğitimi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-beden"
+   ],
+   "path": "exams/2023-0815a0f5959a.json",
+   "sha256": "408f43910959bbf95bbab41d1434285fb74fbe6a2cf164e4e24cd94cbd7d3a46",
+   "bytes": 2582
+  },
+  {
+   "id": "2023-f41123a3451d",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · Biyoloji",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-biyoloji"
+   ],
+   "path": "exams/2023-f41123a3451d.json",
+   "sha256": "deb548e0a8a75a6e78595759250727dc7c470127c8725f31f1df966c9fc53877",
+   "bytes": 2568
+  },
+  {
+   "id": "2023-78e36c887763",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · Coğrafya",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-cografya"
+   ],
+   "path": "exams/2023-78e36c887763.json",
+   "sha256": "5ace6249bd42e67066aebb4f7578443d36f3a481911905e38ca988dbb56b02be",
+   "bytes": 2571
+  },
+  {
+   "id": "2023-46f7cead13bf",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · Din Kültürü ve Ahlak Bilgisi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-din"
+   ],
+   "path": "exams/2023-46f7cead13bf.json",
+   "sha256": "469f1d55b7460a2d3ccf783ab7ad8c4c6ea98a9727316d35ba482ab2904020be",
+   "bytes": 2587
+  },
+  {
+   "id": "2023-12e9cd70583b",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · Fen Bilimleri",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fen"
+   ],
+   "path": "exams/2023-12e9cd70583b.json",
+   "sha256": "86120faa5eddae876b6b5940d4625d38987d53709517af3cbf7f37165f63afde",
+   "bytes": 2575
+  },
+  {
+   "id": "2023-cf13d83ba97a",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · Fizik",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fizik"
+   ],
+   "path": "exams/2023-cf13d83ba97a.json",
+   "sha256": "b062d8fb43bc383306557784642ceb8773da2a47f6ad1511463e9d14860c8fcc",
+   "bytes": 2554
+  },
+  {
+   "id": "2023-5498b17cb95c",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · Kimya/Kimya Teknolojisi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-kimya"
+   ],
+   "path": "exams/2023-5498b17cb95c.json",
+   "sha256": "f5295a1c317db2a0cbad913f63930c5b047e18b565a6f8f5f0f119e63a36cc8d",
+   "bytes": 2595
+  },
+  {
+   "id": "2023-16254eb97c6e",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · Matematik Lise",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-lise-matematik"
+   ],
+   "path": "exams/2023-16254eb97c6e.json",
+   "sha256": "d70107a229779ed02028c81dda98633d3546fc55c63c59272a3ea2ef001b178b",
+   "bytes": 2592
+  },
+  {
+   "id": "2023-b784910d70eb",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · Okul Öncesi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-okul-oncesi"
+   ],
+   "path": "exams/2023-b784910d70eb.json",
+   "sha256": "25cea4de495feae6bda66e45db2ebdfb9fd2df1aa1670879d0a1c4c3e0bcb64e",
+   "bytes": 2582
+  },
+  {
+   "id": "2023-b64cfd4ceb2f",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · Rehberlik",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-rehberlik"
+   ],
+   "path": "exams/2023-b64cfd4ceb2f.json",
+   "sha256": "1f1d89ddc8ff976018189b647ab5d4125b14c3120d7890a1159af65377405cf2",
+   "bytes": 2556
+  },
+  {
+   "id": "2023-6a6f848236c1",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · Sosyal Bilgiler",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sosyal"
+   ],
+   "path": "exams/2023-6a6f848236c1.json",
+   "sha256": "d6250b8b08ced5df1645feb7ecb280d1fd68bc1bf37e4da643dc4cf4cdb8c373",
+   "bytes": 2585
+  },
+  {
+   "id": "2023-021d811abea5",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · Sınıf Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sinif"
+   ],
+   "path": "exams/2023-021d811abea5.json",
+   "sha256": "b09fa6f6a62d6e96e5fdf5dbd601f6d54c23c0c9ed8d86bd8465ee064c7eae75",
+   "bytes": 2576
+  },
+  {
+   "id": "2023-adae9facc186",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · Tarih",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-tarih"
+   ],
+   "path": "exams/2023-adae9facc186.json",
+   "sha256": "8782daa0481a2b0b82786e7d86d9eaec4c449c568c6a90dc31e8232ccbb58f14",
+   "bytes": 2558
+  },
+  {
+   "id": "2023-40881641f6ac",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · Türk Dili ve Edebiyatı",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-edebiyat"
+   ],
+   "path": "exams/2023-40881641f6ac.json",
+   "sha256": "7b2ed7ae2c4d4750a4ef19d8efe8bf018f134b2f1e47467bea9368928cd299f6",
+   "bytes": 2598
+  },
+  {
+   "id": "2023-9e54fdd9c94c",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · Türkçe",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-turkce"
+   ],
+   "path": "exams/2023-9e54fdd9c94c.json",
+   "sha256": "7d02f0d8e2914b9cf4914d7da15de2abed04e084c9ee3c379929bd281f310d50",
+   "bytes": 2565
+  },
+  {
+   "id": "2023-d1a4f983a715",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · İlköğretim Matematik",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ilkogretim-matematik"
+   ],
+   "path": "exams/2023-d1a4f983a715.json",
+   "sha256": "6dcccf514f7e0a6acad41564af9974b895224da0807f7f17db5a879848674ee3",
+   "bytes": 2614
+  },
+  {
+   "id": "2023-7ece010b81ab",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · İmam-Hatip Lisesi Meslek Dersleri",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-imam-hatip"
+   ],
+   "path": "exams/2023-7ece010b81ab.json",
+   "sha256": "c5265e7a0fa84076fdae8bbbc4c8cab9b56b26ae8d7e7886394f7ecf87f1a92b",
+   "bytes": 2612
+  },
+  {
+   "id": "2023-aa200434b54a",
+   "year": 2023,
+   "title": "2023 KPSS Lisans · ÖABT · İngilizce",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ingilizce"
+   ],
+   "path": "exams/2023-aa200434b54a.json",
+   "sha256": "b1289ffd7dddca777bcc7e5422a898b10efe4fd75f86764235ed272fbfcedb10",
+   "bytes": 2572
+  },
+  {
+   "id": "2022-abe149844c0f",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk"
+   ],
+   "path": "exams/2022-abe149844c0f.json",
+   "sha256": "a250335f27732c0bfc6d7f362be393b069706d40bbeefb71afad26d3e4438b3e",
+   "bytes": 1607
+  },
+  {
+   "id": "2022-68adc007687f",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · A Grubu Alan Bilgisi · Kamu Yönetimi",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "kamu-yonetimi"
+   ],
+   "path": "exams/2022-68adc007687f.json",
+   "sha256": "b25a75b85c696c49663d513e1b03674f49593f3ef8a917ca9d60b52204de02e0",
+   "bytes": 1643
+  },
+  {
+   "id": "2022-6399cedc68ab",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · A Grubu Alan Bilgisi · Maliye",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "maliye"
+   ],
+   "path": "exams/2022-6399cedc68ab.json",
+   "sha256": "968afa0df3a48facaa8241d384dcb006181922eeb761a0be1f59fba50a245b59",
+   "bytes": 1613
+  },
+  {
+   "id": "2022-a402a9db1f82",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · A Grubu Alan Bilgisi · Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "muhasebe"
+   ],
+   "path": "exams/2022-a402a9db1f82.json",
+   "sha256": "e6b4cef80efc102c11acaa3ad818c6c8e6f14111fbbba7975223121d4cfb25f1",
+   "bytes": 1620
+  },
+  {
+   "id": "2022-201e8cfdd3ef",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · A Grubu Alan Bilgisi · Uluslararası İlişkiler",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2022-201e8cfdd3ef.json",
+   "sha256": "42b22ef9fadcb922977771bc6bfff23cdab3a0d8a8d6a130479094cf6133cf47",
+   "bytes": 1682
+  },
+  {
+   "id": "2022-d6bc6a19de2a",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · A Grubu Alan Bilgisi · Çalışma Ekonomisi ve Endüstri İlişkileri",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi"
+   ],
+   "path": "exams/2022-d6bc6a19de2a.json",
+   "sha256": "23440c334b257e07d1f28fb48f7155a240007ecaaf1b9132c8e42ffd1ee19146",
+   "bytes": 1690
+  },
+  {
+   "id": "2022-cedb5dc6162e",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · A Grubu Alan Bilgisi · İktisat",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "iktisat"
+   ],
+   "path": "exams/2022-cedb5dc6162e.json",
+   "sha256": "3a80b59bbb9e01206c7001c83ca05d5ad1841c351f6faaae5991551acc6c24a6",
+   "bytes": 1620
+  },
+  {
+   "id": "2022-d3666d996da1",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · A Grubu Alan Bilgisi · İstatistik",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "istatistik"
+   ],
+   "path": "exams/2022-d3666d996da1.json",
+   "sha256": "ff5fb18c03487203c88055beac939895319bdf3eef80be1d1ab8bff3bf6abf22",
+   "bytes": 1633
+  },
+  {
+   "id": "2022-710d4ad253dd",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · A Grubu Alan Bilgisi · İşletme",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "isletme"
+   ],
+   "path": "exams/2022-710d4ad253dd.json",
+   "sha256": "1dd3f7dcf8f41e7af6ed3481abd8c066412edbcc9028f6b802a8168bd442d38a",
+   "bytes": 1622
+  },
+  {
+   "id": "2022-3900dfcbe5e6",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · DHBT · Din Hizmetleri Alan Bilgisi Testi LİSANS",
+   "level": "lisans",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2022-3900dfcbe5e6.json",
+   "sha256": "ed6c7209521e2f10f17052d263641dd94fa2e35be1fe969f89272b99eb798972",
+   "bytes": 1719
+  },
+  {
+   "id": "2022-85666cf9cdd4",
+   "year": 2022,
+   "title": "2022 KPSS Ortaöğretim · DHBT · Din Hizmetleri Alan Bilgisi Testi",
+   "level": "ortaogretim",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2022-85666cf9cdd4.json",
+   "sha256": "8b830f026e72659a0d4ce36e83097f67975e8e58648f8066bd5f6ba8f7b0fc56",
+   "bytes": 1743
+  },
+  {
+   "id": "2022-d5fd3f1c0533",
+   "year": 2022,
+   "title": "2022 KPSS Ön Lisans · DHBT · Din Hizmetleri Alan Bilgisi Testi ÖN LİSANS",
+   "level": "onlisans",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2022-d5fd3f1c0533.json",
+   "sha256": "f9ae27a36f70593e13ff11a5001fe4773e9a6b45945bd0271c69fbf75ea77777",
+   "bytes": 1742
+  },
+  {
+   "id": "2022-766b8c849baf",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · Eğitim Bilimleri · 2022-KPSS Lisans EĞİTİM BİLİMLERİ",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2022-766b8c849baf.json",
+   "sha256": "c2916f72bff676358c429a7e6d0dd14f8158f748b3e5249227c7e9948d0641c1",
+   "bytes": 2647
+  },
+  {
+   "id": "2022-8a4f0905eb22",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · Eğitim Bilimleri · 2022-KPSS Lisans EĞİTİM BİLİMLERİ",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2022-8a4f0905eb22.json",
+   "sha256": "42d75355f9c44affa3347b01379a632b8101a924a136f71e5004cb98b1349fc7",
+   "bytes": 2627
+  },
+  {
+   "id": "2022-80b665e581b4",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · Genel Yetenek-Genel Kültür · 2022-KPSS Lisans GENEL YETENEK-GENEL KÜLTÜR",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2022-80b665e581b4.json",
+   "sha256": "78414c71290c0baf1de8b9f4c03362a1002c4546e1c496a5bcc8be594b8f4cfd",
+   "bytes": 3655
+  },
+  {
+   "id": "2022-ea843c025452",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · Genel Yetenek-Genel Kültür · 2022-KPSS Lisans GENEL YETENEK-GENEL KÜLTÜR",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2022-ea843c025452.json",
+   "sha256": "efea5ca6497d0cf836ea51c9b09bbf7f639087a8fe07cb98cd61641ba7e6333d",
+   "bytes": 3670
+  },
+  {
+   "id": "2022-9262d0500466",
+   "year": 2022,
+   "title": "2022 KPSS Ortaöğretim · Genel Yetenek-Genel Kültür · 2022-KPSS",
+   "level": "ortaogretim",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2022-9262d0500466.json",
+   "sha256": "70154162f00c9652527338d5676888dba5198142817b50629b5919800c6d82a0",
+   "bytes": 3573
+  },
+  {
+   "id": "2022-958b04cd7622",
+   "year": 2022,
+   "title": "2022 KPSS Ön Lisans · Genel Yetenek-Genel Kültür · 2022-KPSS Ön Lisans",
+   "level": "onlisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2022-958b04cd7622.json",
+   "sha256": "f2d671761f717076ae6a3cfb4edaaff64688ee7cc29d90be49d366325ef796b7",
+   "bytes": 3576
+  },
+  {
+   "id": "2022-4bfe4bc52e56",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · Beden Eğitimi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-beden"
+   ],
+   "path": "exams/2022-4bfe4bc52e56.json",
+   "sha256": "ccb36af17ab8e2cdd62b0b01bf72c8a15f09d9dd5209de26890b089e3b0c1695",
+   "bytes": 2564
+  },
+  {
+   "id": "2022-8dcd4cf685bf",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · Biyoloji",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-biyoloji"
+   ],
+   "path": "exams/2022-8dcd4cf685bf.json",
+   "sha256": "fd1ac17b19a03b660e8084e697fd8ceb047eec1b4a327a1549a3c427bc91692b",
+   "bytes": 2551
+  },
+  {
+   "id": "2022-5e029469bd53",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · Coğrafya",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-cografya"
+   ],
+   "path": "exams/2022-5e029469bd53.json",
+   "sha256": "2b3001fce861ac6708a18fc2792e3ccf68068a4b2f1f5bdcb4d55350ffa8f6c1",
+   "bytes": 2550
+  },
+  {
+   "id": "2022-a766650798b7",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · Din Kültürü ve Ahlak Bilgisi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-din"
+   ],
+   "path": "exams/2022-a766650798b7.json",
+   "sha256": "a74970ea3c2f4696788e4fe09b1426011f8bd7f34fd7b14bb2d57d26bd2456e7",
+   "bytes": 2588
+  },
+  {
+   "id": "2022-99e31c0ff585",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · Fen Bilimleri",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fen"
+   ],
+   "path": "exams/2022-99e31c0ff585.json",
+   "sha256": "02f78f7c933b126f0f9dee28b6cfb68b02af9a943e54ade7e0914d3662d227de",
+   "bytes": 2555
+  },
+  {
+   "id": "2022-0232ba0f264b",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · Fizik",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fizik"
+   ],
+   "path": "exams/2022-0232ba0f264b.json",
+   "sha256": "e7bfeadb3b26080b5e1ef15cee4fbecc56669bdcc8c478c9449d7daf57988d81",
+   "bytes": 2538
+  },
+  {
+   "id": "2022-38742e4f5568",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · Kimya/Kimya Teknolojisi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-kimya"
+   ],
+   "path": "exams/2022-38742e4f5568.json",
+   "sha256": "a08b7710c1da734064c70f6bdd6d106ba0e09d9e28c771b37777ac2f93c55b9f",
+   "bytes": 2576
+  },
+  {
+   "id": "2022-e60743c6883a",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · Matematik Lise",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-lise-matematik"
+   ],
+   "path": "exams/2022-e60743c6883a.json",
+   "sha256": "6322cab5f56c49a5af06791beefdbd124cd2dcf5ae0fa27d00a67b2b164c778e",
+   "bytes": 2574
+  },
+  {
+   "id": "2022-e85dd63e150e",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · Okul Öncesi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-okul-oncesi"
+   ],
+   "path": "exams/2022-e85dd63e150e.json",
+   "sha256": "3da2e3ead6757cc088489d0734a1f95ad23089755226d52c6c98423c8a33e522",
+   "bytes": 2562
+  },
+  {
+   "id": "2022-3aac279526fa",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · Rehberlik",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-rehberlik"
+   ],
+   "path": "exams/2022-3aac279526fa.json",
+   "sha256": "18d350696730bec5c534f614a9971524418bede0e71bb42b07a972e5bc52c219",
+   "bytes": 2551
+  },
+  {
+   "id": "2022-c5a109f64f74",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · Sosyal Bilgiler",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sosyal"
+   ],
+   "path": "exams/2022-c5a109f64f74.json",
+   "sha256": "d30361596d52495425f41737296625a3e75e2c634565c1d9404d20fd02502122",
+   "bytes": 2567
+  },
+  {
+   "id": "2022-1eabdee0f9e8",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · Sınıf Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sinif"
+   ],
+   "path": "exams/2022-1eabdee0f9e8.json",
+   "sha256": "c1d85a387745803c34f755898fd1164761fa9458af784e0774b4ddbb7ee572c2",
+   "bytes": 2586
+  },
+  {
+   "id": "2022-f3639f28606d",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · Tarih",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-tarih"
+   ],
+   "path": "exams/2022-f3639f28606d.json",
+   "sha256": "04a0462081565d9237fa01e9cdef3d7dfc5eda3b14465323800753c5d74c9773",
+   "bytes": 2537
+  },
+  {
+   "id": "2022-a9ab20525b95",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · Türk Dili ve Edebiyatı",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-edebiyat"
+   ],
+   "path": "exams/2022-a9ab20525b95.json",
+   "sha256": "a56b30d547cf0f382f4e4020437658120ab0baffb004abe7fa6a505dc51c851c",
+   "bytes": 2591
+  },
+  {
+   "id": "2022-df750c64b683",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · Türkçe",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-turkce"
+   ],
+   "path": "exams/2022-df750c64b683.json",
+   "sha256": "e9829c49ad3078d0cfc55443f5a9db279e9b1ae23b067317d539694bad248960",
+   "bytes": 2547
+  },
+  {
+   "id": "2022-c99d32cd898b",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · İlköğretim Matematik",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ilkogretim-matematik"
+   ],
+   "path": "exams/2022-c99d32cd898b.json",
+   "sha256": "b6b5e1a20ad839e93075059beac3d4e92c1994c7c919871bde3cb37265985165",
+   "bytes": 2604
+  },
+  {
+   "id": "2022-45b023243cff",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · ÖABT · İmam-Hatip Lisesi Meslek Dersleri",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-imam-hatip"
+   ],
+   "path": "exams/2022-45b023243cff.json",
+   "sha256": "ae0aaec03bcae4788cda2552c3d4c4bdc605c6f071f8ee922b20a762f5eae9a6",
+   "bytes": 2613
+  },
+  {
+   "id": "2022-a65929305036",
+   "year": 2022,
+   "title": "2022 KPSS Lisans · Yabancı Dil · İngilizce",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2022-a65929305036.json",
+   "sha256": "95146dbf21e35a1f076313e977cfedd76308db8665a2b97913cdf0bb5fdc5f5d",
+   "bytes": 2575
+  },
+  {
+   "id": "2021-e7f07810d316",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk"
+   ],
+   "path": "exams/2021-e7f07810d316.json",
+   "sha256": "3ed9017552b36a571dba09ca622b330fa1803dceae1095fe7fd5da0dec109e2f",
+   "bytes": 1598
+  },
+  {
+   "id": "2021-d356e0a64dbf",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · A Grubu Alan Bilgisi · Kamu Yönetimi",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "kamu-yonetimi"
+   ],
+   "path": "exams/2021-d356e0a64dbf.json",
+   "sha256": "13186041f827784c27fc8790c5f947bd26a2c58215fd6a8829339c44c4275f77",
+   "bytes": 1631
+  },
+  {
+   "id": "2021-88ba3dc82a0d",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · A Grubu Alan Bilgisi · Maliye",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "maliye"
+   ],
+   "path": "exams/2021-88ba3dc82a0d.json",
+   "sha256": "c82d54848a918bb2eeee19056cff4265edb5b83ea1caafa05f388af3814031e2",
+   "bytes": 1604
+  },
+  {
+   "id": "2021-7135033e9ff3",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · A Grubu Alan Bilgisi · Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "muhasebe"
+   ],
+   "path": "exams/2021-7135033e9ff3.json",
+   "sha256": "3c7c328fe45a4667cc5d0783e13dbd5ebba5b1d4227b067e757deb0b94fe8cbc",
+   "bytes": 1611
+  },
+  {
+   "id": "2021-6359f9930c0e",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · A Grubu Alan Bilgisi · Uluslararası İlişkiler",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2021-6359f9930c0e.json",
+   "sha256": "e885669018f0b1136875ae56e2c8e2b1781f0d241e87cbdc61f08101ee5444b6",
+   "bytes": 1662
+  },
+  {
+   "id": "2021-c144e6081677",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · A Grubu Alan Bilgisi · Çalışma Ekonomisi ve Endüstri İlişkileri",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi"
+   ],
+   "path": "exams/2021-c144e6081677.json",
+   "sha256": "2f224c79f744cfd2982043337cdd934e83afb64ad8fe35a5df3b2b118a58ca3b",
+   "bytes": 1676
+  },
+  {
+   "id": "2021-de2e94572dff",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · A Grubu Alan Bilgisi · İktisat",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "iktisat"
+   ],
+   "path": "exams/2021-de2e94572dff.json",
+   "sha256": "2810c6f97fac12858142c9490854215e578c3e57059ce985341dc02ac5f2ff17",
+   "bytes": 1607
+  },
+  {
+   "id": "2021-1b94c402ed8a",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · A Grubu Alan Bilgisi · İstatistik",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "istatistik"
+   ],
+   "path": "exams/2021-1b94c402ed8a.json",
+   "sha256": "7ec62cf6f41d4aaad11b79adda19eecc2c7b6d478324e83cd9d2148508203dbe",
+   "bytes": 1621
+  },
+  {
+   "id": "2021-ad583d82302f",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · A Grubu Alan Bilgisi · İşletme",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "isletme"
+   ],
+   "path": "exams/2021-ad583d82302f.json",
+   "sha256": "af3cf17b9a38cdbeeeaea14053c36d441fd843d64bb8701052bbc5c8dc0a8436",
+   "bytes": 1611
+  },
+  {
+   "id": "2021-d909d9b8d309",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · Eğitim Bilimleri · 2021-KPSS Lisans EĞİTİM BİLİMLERİ",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2021-d909d9b8d309.json",
+   "sha256": "0f43dba2baebb9905cd966432270a38fd3e250be933d7a32aed31b780eff7d19",
+   "bytes": 2619
+  },
+  {
+   "id": "2021-2eb2d7e9d81a",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · Genel Yetenek-Genel Kültür · 2021-KPSS Lisans GENEL YETENEK-GENEL KÜLTÜR",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2021-2eb2d7e9d81a.json",
+   "sha256": "77468e0002071c236eadfd5e581f47ba89e2dbbee93b23303169c4f49b7f77e6",
+   "bytes": 3642
+  },
+  {
+   "id": "2021-579c01df79dc",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · Beden Eğitimi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-beden"
+   ],
+   "path": "exams/2021-579c01df79dc.json",
+   "sha256": "ed5fd487509edaaf4458386f4ddb195ad306d778c6d18177ed4275d0ee006e5a",
+   "bytes": 2582
+  },
+  {
+   "id": "2021-b1f29d93da42",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · Biyoloji",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-biyoloji"
+   ],
+   "path": "exams/2021-b1f29d93da42.json",
+   "sha256": "581d73a00f9c6fb96b794e0a9da1282632b68ab453ce06d044a29a667b13de8b",
+   "bytes": 2570
+  },
+  {
+   "id": "2021-b226182dcbbf",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · Coğrafya",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-cografya"
+   ],
+   "path": "exams/2021-b226182dcbbf.json",
+   "sha256": "d81872b9f4d7c6324f05355a2224effbf149a4b6d1817e6b353c04d9ef9b41a8",
+   "bytes": 2571
+  },
+  {
+   "id": "2021-954888767bb4",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · Din Kültürü ve Ahlak Bilgisi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-din"
+   ],
+   "path": "exams/2021-954888767bb4.json",
+   "sha256": "4682db388520560be45f1e3b476d02bbda9cfdf3abfdd65c117c7d2b27f1e514",
+   "bytes": 2616
+  },
+  {
+   "id": "2021-7be877a95ff4",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · Fen Bilimleri",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fen"
+   ],
+   "path": "exams/2021-7be877a95ff4.json",
+   "sha256": "c70c5f2ec7b7ebddbf900f44faa07c9a53034b08e6401fa2370a8ef9f0d644de",
+   "bytes": 2581
+  },
+  {
+   "id": "2021-a8e9bf9f63c8",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · Fizik",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fizik"
+   ],
+   "path": "exams/2021-a8e9bf9f63c8.json",
+   "sha256": "a01e9a98da9297de3ae51c04a9c086bceb99aa0a4541aecb2e7dea6d0d2c0b5a",
+   "bytes": 2555
+  },
+  {
+   "id": "2021-6b40c9a49fda",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · Kimya/Kimya Teknolojisi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-kimya"
+   ],
+   "path": "exams/2021-6b40c9a49fda.json",
+   "sha256": "1248b16620e2217cdc24e23a153251a8b2a25761a63c2e0455cd24644ac39afd",
+   "bytes": 2357
+  },
+  {
+   "id": "2021-3b264f815de6",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · Matematik Lise",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-lise-matematik"
+   ],
+   "path": "exams/2021-3b264f815de6.json",
+   "sha256": "fac65a1efb8c2ae93fdff556555e1fb738c83fd3e2f76d40ff75f8268c10913c",
+   "bytes": 2596
+  },
+  {
+   "id": "2021-16405372c1a5",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · Okul Öncesi",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-okul-oncesi"
+   ],
+   "path": "exams/2021-16405372c1a5.json",
+   "sha256": "994199d3ac54e420883d58e5fac06914affef09666b3809919bc64399dfcbb11",
+   "bytes": 2579
+  },
+  {
+   "id": "2021-a62f9a6c012e",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · Rehberlik",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-rehberlik"
+   ],
+   "path": "exams/2021-a62f9a6c012e.json",
+   "sha256": "dd18a1a840844f686887a22064c68d1299cc920b6549ba76b6abf5c95a5e17db",
+   "bytes": 2558
+  },
+  {
+   "id": "2021-2dba78a6d029",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · Sosyal Bilgiler",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sosyal"
+   ],
+   "path": "exams/2021-2dba78a6d029.json",
+   "sha256": "88f7784c8fb36b29a70e6bbb02168324cd5d3b8da10ebe76e3eecea8c7783a2f",
+   "bytes": 2587
+  },
+  {
+   "id": "2021-59612b303d23",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · Sınıf Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sinif"
+   ],
+   "path": "exams/2021-59612b303d23.json",
+   "sha256": "bbb6dffaa5bd3e43dd48774accd62ff80959d24d722901dfb1b374bb05ec3309",
+   "bytes": 2592
+  },
+  {
+   "id": "2021-d00d0f4fdd6e",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · Tarih",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-tarih"
+   ],
+   "path": "exams/2021-d00d0f4fdd6e.json",
+   "sha256": "dc880a787c3b7ce45d2a62c65ea59bfaf4c61eb06385107cf7390692e8b1f0fe",
+   "bytes": 2557
+  },
+  {
+   "id": "2021-667e196deb43",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · Türk Dili ve Edebiyatı",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-edebiyat"
+   ],
+   "path": "exams/2021-667e196deb43.json",
+   "sha256": "d74e5ba52ff53aa909311284cdcb6d225aa9d15bbc43eff0a30afa73b6219d84",
+   "bytes": 2619
+  },
+  {
+   "id": "2021-e62afcada31b",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · Türkçe",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-turkce"
+   ],
+   "path": "exams/2021-e62afcada31b.json",
+   "sha256": "73f7a5ad6d9a840ce48578734f8c5016d8a93865260e508a6dacc264aaa78a25",
+   "bytes": 2566
+  },
+  {
+   "id": "2021-af445a989fdf",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · İlköğretim Matematik",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ilkogretim-matematik"
+   ],
+   "path": "exams/2021-af445a989fdf.json",
+   "sha256": "2c8957add21286bbf6523ff23a1121305633e3aefcbf67e5d225effa928b019b",
+   "bytes": 2623
+  },
+  {
+   "id": "2021-8f0d34839f53",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · İmam-Hatip Lisesi Meslek Dersleri",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-imam-hatip"
+   ],
+   "path": "exams/2021-8f0d34839f53.json",
+   "sha256": "b206caea67267669dbca61670e0eaade1473a9385cafc4ae387bf7a9efaef887",
+   "bytes": 2621
+  },
+  {
+   "id": "2021-0922e3686ba2",
+   "year": 2021,
+   "title": "2021 KPSS Lisans · ÖABT · İngilizce",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ingilizce"
+   ],
+   "path": "exams/2021-0922e3686ba2.json",
+   "sha256": "f4f16f2aa50982e9276d66bd38671bb55fc6959371fdb8dce059817c871ec101",
+   "bytes": 2578
+  },
+  {
+   "id": "2020-dfb36b4bcec0",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk"
+   ],
+   "path": "exams/2020-dfb36b4bcec0.json",
+   "sha256": "3144f8d7c7f92ab29a10abda5a8c3ef424aa4afb239301b070f81bf62ebe2fb9",
+   "bytes": 1598
+  },
+  {
+   "id": "2020-1f34c604a042",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · A Grubu Alan Bilgisi · Kamu Yönetimi",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "kamu-yonetimi"
+   ],
+   "path": "exams/2020-1f34c604a042.json",
+   "sha256": "0800ecbb383db9588da079039dea1d993b68116015264ab1f69187d525821c9c",
+   "bytes": 1623
+  },
+  {
+   "id": "2020-9308bc064ed1",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · A Grubu Alan Bilgisi · Maliye",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "maliye"
+   ],
+   "path": "exams/2020-9308bc064ed1.json",
+   "sha256": "61d14a02358d02896c24a9d51f119048108524cbe37c4affad841f9087f0246a",
+   "bytes": 1600
+  },
+  {
+   "id": "2020-a5518f42859d",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · A Grubu Alan Bilgisi · Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "muhasebe"
+   ],
+   "path": "exams/2020-a5518f42859d.json",
+   "sha256": "8e53a3490940617ea05094f98fa949f2fb29e01941e76a59629aee16ac4020ad",
+   "bytes": 1610
+  },
+  {
+   "id": "2020-b5a3d981e446",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · A Grubu Alan Bilgisi · Uluslararası İlişkiler",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2020-b5a3d981e446.json",
+   "sha256": "ed47ad5af4c534263659f0066c9a43ed924d985b9d66406ed3a21669ec133d48",
+   "bytes": 1657
+  },
+  {
+   "id": "2020-b346bb8e5f2f",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · A Grubu Alan Bilgisi · Çalışma Ekonomisi ve Endüstri İlişkileri",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi"
+   ],
+   "path": "exams/2020-b346bb8e5f2f.json",
+   "sha256": "9e9ef9f0bd28af4d46d1cdfa0cb991fb80c170db11f57b16a8e70d9a5e1704b0",
+   "bytes": 1676
+  },
+  {
+   "id": "2020-ba65898f13d7",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · A Grubu Alan Bilgisi · İktisat",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "iktisat"
+   ],
+   "path": "exams/2020-ba65898f13d7.json",
+   "sha256": "524493f0f75c556528df8ad9e3b4ab729c6c53429a388c6deb817bd0f6ef97e0",
+   "bytes": 1605
+  },
+  {
+   "id": "2020-c3e07685e0c5",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · A Grubu Alan Bilgisi · İstatistik",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "istatistik"
+   ],
+   "path": "exams/2020-c3e07685e0c5.json",
+   "sha256": "b8be5105c0000a4dc4322731fc24a8738ddb3e41fdf9f9e48f1fb5aed7b219f1",
+   "bytes": 1619
+  },
+  {
+   "id": "2020-88bdaa358c81",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · A Grubu Alan Bilgisi · İşletme",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "isletme"
+   ],
+   "path": "exams/2020-88bdaa358c81.json",
+   "sha256": "93416ea0451848233e10969bf13452631badd8a4c0278aa3847cce9356695e03",
+   "bytes": 1610
+  },
+  {
+   "id": "2020-c3e0d14b4449",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · DHBT · Din Hizmetleri Alan Bilgisi Testi LİSANS",
+   "level": "lisans",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2020-c3e0d14b4449.json",
+   "sha256": "fdbb4a7fff80b6eecb22a0b87a882dfb6a432d5838d3a38f1bf513bf1c101428",
+   "bytes": 1658
+  },
+  {
+   "id": "2020-79add71a589b",
+   "year": 2020,
+   "title": "2020 KPSS Ortaöğretim · DHBT · Din Hizmetleri Alan Bilgisi Testi",
+   "level": "ortaogretim",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2020-79add71a589b.json",
+   "sha256": "c1908ff49c38cf163a4b41b9f5d52a53bb1cb0ba91d6030f50943d1528b87c79",
+   "bytes": 1675
+  },
+  {
+   "id": "2020-f244484d4d4e",
+   "year": 2020,
+   "title": "2020 KPSS Ön Lisans · DHBT · Din Hizmetleri Alan Bilgisi Testi ÖN LİSANS",
+   "level": "onlisans",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2020-f244484d4d4e.json",
+   "sha256": "bc4504241aefb7b323408ad60bd565bd81d166ff5ec512152688e8ede615333d",
+   "bytes": 1673
+  },
+  {
+   "id": "2020-93e7652b8909",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · Eğitim Bilimleri · 2020-KPSS Lisans EĞİTİM BİLİMLERİ",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2020-93e7652b8909.json",
+   "sha256": "cdddc138249c05c9ac19f1af12ee54a2323b14f417378084f8d4bfda022396ab",
+   "bytes": 2614
+  },
+  {
+   "id": "2020-0c0dcd6ad349",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · Genel Yetenek-Genel Kültür · 2020-KPSS Lisans GENEL YETENEK-GENEL KÜLTÜR",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2020-0c0dcd6ad349.json",
+   "sha256": "1753609da84ed285c193dcfdcc912a6a3c9d7e4f87ef8e956a86d567f0464be4",
+   "bytes": 3634
+  },
+  {
+   "id": "2020-8ee2792fdae5",
+   "year": 2020,
+   "title": "2020 KPSS Ortaöğretim · Genel Yetenek-Genel Kültür · 2020-KPSS",
+   "level": "ortaogretim",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2020-8ee2792fdae5.json",
+   "sha256": "d804629bf970ab8f4869065a52ea6e8ab608edac6c47c1b9e58488f2568e1f4e",
+   "bytes": 3594
+  },
+  {
+   "id": "2020-2551bccf8bde",
+   "year": 2020,
+   "title": "2020 KPSS Ön Lisans · Genel Yetenek-Genel Kültür · 2020-KPSS Ön Lisans",
+   "level": "onlisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2020-2551bccf8bde.json",
+   "sha256": "0cb451381d68e016b31ef1823dd7be5db8e8214e1e23d4235b8e57e9cfff03c8",
+   "bytes": 3576
+  },
+  {
+   "id": "2020-88f45b9b23ab",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Beden Eğitimi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-beden"
+   ],
+   "path": "exams/2020-88f45b9b23ab.json",
+   "sha256": "8001412d7830ec7944b8c7b494915d65f4c6e65a054fc141880c34ef86e0b8f6",
+   "bytes": 2349
+  },
+  {
+   "id": "2020-883dd2a42b72",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Biyoloji Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-biyoloji"
+   ],
+   "path": "exams/2020-883dd2a42b72.json",
+   "sha256": "5f891853b155a44673d75765e8cc2a76694403bead71804f521e277b2b2709e9",
+   "bytes": 2344
+  },
+  {
+   "id": "2020-35e2b324a059",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Coğrafya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-cografya"
+   ],
+   "path": "exams/2020-35e2b324a059.json",
+   "sha256": "6a03598782d1222cb6390702d2c8c3b9fb4bfde516e18711facbb64fa2995625",
+   "bytes": 2341
+  },
+  {
+   "id": "2020-b8d6e6022bb8",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-din"
+   ],
+   "path": "exams/2020-b8d6e6022bb8.json",
+   "sha256": "a9746765e123286381e46277ec684dfa6c035ddce4fb51d462683ad65a270bc1",
+   "bytes": 2367
+  },
+  {
+   "id": "2020-e6d3e19ebf16",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Fen Bilimleri/Fen ve Teknoloji Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fen"
+   ],
+   "path": "exams/2020-e6d3e19ebf16.json",
+   "sha256": "ee3b741863300c1c43705250f3e9011336fec31426ebe04f0b5c3744016a093e",
+   "bytes": 2370
+  },
+  {
+   "id": "2020-5a1c7ca647f2",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Fizik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fizik"
+   ],
+   "path": "exams/2020-5a1c7ca647f2.json",
+   "sha256": "55606c8de855c42ded3dc5beacb74169c43094d46e8c7eed4a15081cf980e585",
+   "bytes": 2328
+  },
+  {
+   "id": "2020-4d8d78474b8f",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Kimya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-kimya"
+   ],
+   "path": "exams/2020-4d8d78474b8f.json",
+   "sha256": "223fd323ffd496ff37705b987d7ac7d5b4f9987abc9e71a202a4cab6aaede002",
+   "bytes": 2332
+  },
+  {
+   "id": "2020-3d264c27b1a7",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Matematik Lise Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-lise-matematik"
+   ],
+   "path": "exams/2020-3d264c27b1a7.json",
+   "sha256": "4553fada8c43f96e0ac4500cc6600b1bfb9f95e561f36d86b74fce6832960557",
+   "bytes": 2362
+  },
+  {
+   "id": "2020-e7e01deb0b84",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Okul Öncesi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-okul-oncesi"
+   ],
+   "path": "exams/2020-e7e01deb0b84.json",
+   "sha256": "c006a13660ce49ee04c9b82a43445fd416cc6c36665d021bbe63194d85930b27",
+   "bytes": 2352
+  },
+  {
+   "id": "2020-c32eb8ad9696",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Rehber Öğretmen",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-rehberlik"
+   ],
+   "path": "exams/2020-c32eb8ad9696.json",
+   "sha256": "5edd5823d8502c1100556325de3171037bb46a846da6a72ce7a77c45eeaf2d23",
+   "bytes": 2329
+  },
+  {
+   "id": "2020-7af4b4afde26",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Sosyal Bilgiler Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sosyal"
+   ],
+   "path": "exams/2020-7af4b4afde26.json",
+   "sha256": "5f42663c3e9f1228d9a11b3c2bbb3eae98849a8d5bb58d37188ca2d110a3adbf",
+   "bytes": 2358
+  },
+  {
+   "id": "2020-990c5da18d3d",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Sınıf Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sinif"
+   ],
+   "path": "exams/2020-990c5da18d3d.json",
+   "sha256": "978856b9e04a6049275d76f53c0763896fb4eaae710c6aff6eb7025bffb2ebbe",
+   "bytes": 2334
+  },
+  {
+   "id": "2020-6c92a24430a0",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Tarih Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-tarih"
+   ],
+   "path": "exams/2020-6c92a24430a0.json",
+   "sha256": "46fa7fbb171190c98f70e446736859bfc21a5184f60adfe0832b0c5c06dac596",
+   "bytes": 2330
+  },
+  {
+   "id": "2020-72848603c52a",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Türk Dili ve Edebiyatı Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-edebiyat"
+   ],
+   "path": "exams/2020-72848603c52a.json",
+   "sha256": "613b74a538556590d825d6b2fafcceed7babfc8a7d2ec5f2a3743a7b406a0cb6",
+   "bytes": 2370
+  },
+  {
+   "id": "2020-486b205abdcb",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Türkçe Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-turkce"
+   ],
+   "path": "exams/2020-486b205abdcb.json",
+   "sha256": "b9dee1c6b5e8806f38a0c94b9172cef646d427ade63b282ac9cd01e5242875d0",
+   "bytes": 2334
+  },
+  {
+   "id": "2020-073aed89ad06",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · Yabancı Dil İngilizce Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ingilizce"
+   ],
+   "path": "exams/2020-073aed89ad06.json",
+   "sha256": "7c6c95eb9e3606284801fc089306709d7cc7d2d843b1f6778dc73bf0c6aab4a9",
+   "bytes": 2362
+  },
+  {
+   "id": "2020-9699597d0724",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · İlköğretim Matematik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ilkogretim-matematik"
+   ],
+   "path": "exams/2020-9699597d0724.json",
+   "sha256": "3deb49e73d830b9fa3c15c14b02ee21bc86d70f06779e103026ac99cdc8cf385",
+   "bytes": 2392
+  },
+  {
+   "id": "2020-fa80804ebfaf",
+   "year": 2020,
+   "title": "2020 KPSS Lisans · ÖABT · İmam-Hatip Lisesi Meslek Dersleri Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 7,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-imam-hatip"
+   ],
+   "path": "exams/2020-fa80804ebfaf.json",
+   "sha256": "35b3a882a283bfd702592bd1ed430e9b881d3410de8a4cf736156ee684d4853b",
+   "bytes": 2379
+  },
+  {
+   "id": "2019-bbb50380ed97",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk"
+   ],
+   "path": "exams/2019-bbb50380ed97.json",
+   "sha256": "cb61e25d204d17489b921d6f778f5f8d1215389af6e9b153567fe4f0167e43c1",
+   "bytes": 1599
+  },
+  {
+   "id": "2019-3f5e5e4bfc83",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · A Grubu Alan Bilgisi · Kamu Yönetimi",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "kamu-yonetimi"
+   ],
+   "path": "exams/2019-3f5e5e4bfc83.json",
+   "sha256": "46c16f39fcf52e1bfb21e73b4c9b6481529b1cedded56865fc11026a07c1c6ec",
+   "bytes": 1623
+  },
+  {
+   "id": "2019-5f7aa44ff4e0",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · A Grubu Alan Bilgisi · Maliye",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "maliye"
+   ],
+   "path": "exams/2019-5f7aa44ff4e0.json",
+   "sha256": "fc906097b29e51951c854e01a4b4a911f111f8499747092208a149db43c2f34c",
+   "bytes": 1602
+  },
+  {
+   "id": "2019-6c2a561c95e6",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · A Grubu Alan Bilgisi · Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "muhasebe"
+   ],
+   "path": "exams/2019-6c2a561c95e6.json",
+   "sha256": "2f6c849adbb8ea10733afefa7040ce516bd65d336fef9249a70c76ecf3f1a994",
+   "bytes": 1611
+  },
+  {
+   "id": "2019-7f61f88b0fa6",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · A Grubu Alan Bilgisi · Uluslararası İlişkiler",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2019-7f61f88b0fa6.json",
+   "sha256": "7628d18ec02db57290003504e90f509aa0361fbfee2f39f75e15d4fc0e5f229d",
+   "bytes": 1656
+  },
+  {
+   "id": "2019-6a19c6b4d298",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · A Grubu Alan Bilgisi · Çalışma Ekonomisi ve Endüstri İlişkileri",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi"
+   ],
+   "path": "exams/2019-6a19c6b4d298.json",
+   "sha256": "58862f03073b0000e254211190bea80f935736268b25bd0cdb8efa98ff53f020",
+   "bytes": 1676
+  },
+  {
+   "id": "2019-72770597428b",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · A Grubu Alan Bilgisi · İktisat",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "iktisat"
+   ],
+   "path": "exams/2019-72770597428b.json",
+   "sha256": "69856b699733e6e04f027670e509cfbe0e119290b8b8679ec325a09de1adac02",
+   "bytes": 1609
+  },
+  {
+   "id": "2019-95e053fd4011",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · A Grubu Alan Bilgisi · İstatistik",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "istatistik"
+   ],
+   "path": "exams/2019-95e053fd4011.json",
+   "sha256": "fc5510e01690bde0de4a94a2c2b9abc967788d80df77904ede620f5616a06939",
+   "bytes": 1618
+  },
+  {
+   "id": "2019-d2aada444552",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · A Grubu Alan Bilgisi · İşletme",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "isletme"
+   ],
+   "path": "exams/2019-d2aada444552.json",
+   "sha256": "4f128c6e9692b06e49a62506511d032a61a247b561b31ab0c50d00063b24f22f",
+   "bytes": 1609
+  },
+  {
+   "id": "2019-50feb56ccd03",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · Eğitim Bilimleri · 2019-KPSS Lisans EĞİTİM BİLİMLERİ",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2019-50feb56ccd03.json",
+   "sha256": "ee391e5acf1a18b2dffd6df8b119eb27d6c58d53b808fee7b674a34ad5519163",
+   "bytes": 2616
+  },
+  {
+   "id": "2019-e4cf40bebf51",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · Genel Yetenek-Genel Kültür · 2019-KPSS Lisans GENEL YETENEK-GENEL KÜLTÜR",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2019-e4cf40bebf51.json",
+   "sha256": "fd3e975638ce7ee5c813d5a76e2e5850f8248c9a2bae3c3ecc757efb25e156c9",
+   "bytes": 3639
+  },
+  {
+   "id": "2019-c4f39299ca17",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Beden Eğitimi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-beden"
+   ],
+   "path": "exams/2019-c4f39299ca17.json",
+   "sha256": "092c2b02a363655a69073b9a209eac32c6ce8a5d4ded4382fb6c6a404a8c081e",
+   "bytes": 2586
+  },
+  {
+   "id": "2019-f86f3e6b7143",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Biyoloji Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-biyoloji"
+   ],
+   "path": "exams/2019-f86f3e6b7143.json",
+   "sha256": "7770e4572b377d7d0b7c6e5bbdb814a7ecbb6c0e6a33139d7f222c233e486058",
+   "bytes": 2582
+  },
+  {
+   "id": "2019-c2dabbca06bd",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Coğrafya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-cografya"
+   ],
+   "path": "exams/2019-c2dabbca06bd.json",
+   "sha256": "0c0d3dbeb5ed87e418aa74eb9153d377f56b0dc33368b3a243a5bcb78d35cefe",
+   "bytes": 2583
+  },
+  {
+   "id": "2019-3c6b632a7060",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-din"
+   ],
+   "path": "exams/2019-3c6b632a7060.json",
+   "sha256": "968ee04dcb6e922e3de53c7f30acc8c0d9e3178c0eb0bc9f2c1b53065f6b5f7e",
+   "bytes": 2606
+  },
+  {
+   "id": "2019-33265b1cd6c9",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Fen Bilimleri/Fen ve Teknoloji Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fen"
+   ],
+   "path": "exams/2019-33265b1cd6c9.json",
+   "sha256": "21a262ef970ebfe092b2f5a4c32ef15e7b80897c91fc53518df3d31885060603",
+   "bytes": 2606
+  },
+  {
+   "id": "2019-455eae321859",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Fizik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fizik"
+   ],
+   "path": "exams/2019-455eae321859.json",
+   "sha256": "a3f1478c880f18dc989ad1524427250213bf09a8e28d08599a528a2a4038437e",
+   "bytes": 2568
+  },
+  {
+   "id": "2019-a1b88bcb6d11",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Kimya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-kimya"
+   ],
+   "path": "exams/2019-a1b88bcb6d11.json",
+   "sha256": "dd5d6e845db4f76352db5c5633bf40479d626a663f0c7f7f54b9347fc848c766",
+   "bytes": 2568
+  },
+  {
+   "id": "2019-86a1b3453fa9",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Matematik Lise Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-lise-matematik"
+   ],
+   "path": "exams/2019-86a1b3453fa9.json",
+   "sha256": "d08f1db645f4dda15f8dd70b2166110e30f045c874b4c28d781682cac5994832",
+   "bytes": 2601
+  },
+  {
+   "id": "2019-b64952989da9",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Okul Öncesi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-okul-oncesi"
+   ],
+   "path": "exams/2019-b64952989da9.json",
+   "sha256": "850899cc392c925383ebb12a4654fbdd5dfdd8badc7fc9d2ffe609c035e23c38",
+   "bytes": 2588
+  },
+  {
+   "id": "2019-2282797b4781",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Rehber Öğretmen",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-rehberlik"
+   ],
+   "path": "exams/2019-2282797b4781.json",
+   "sha256": "be9940a484bd516a64c7e61b85045644e3d00c7731226286d0c5b4d0e1fbf8be",
+   "bytes": 2571
+  },
+  {
+   "id": "2019-4841dc488a5f",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Sosyal Bilgiler Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sosyal"
+   ],
+   "path": "exams/2019-4841dc488a5f.json",
+   "sha256": "3dd84d3ac1b200e8d98263a2f3e6b7cfc7dd4b2f466257caae4a66231adc4e26",
+   "bytes": 2596
+  },
+  {
+   "id": "2019-c41fdf524482",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Sınıf Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sinif"
+   ],
+   "path": "exams/2019-c41fdf524482.json",
+   "sha256": "97b9cb2ad47bdca9613d98752c36b6147eb9cfab4d99b4f8fbddf7644903ccdc",
+   "bytes": 2572
+  },
+  {
+   "id": "2019-c2bd70e4e718",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Tarih Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-tarih"
+   ],
+   "path": "exams/2019-c2bd70e4e718.json",
+   "sha256": "e58449f390761da0d062d49a1497a8ec077299615682c03535737d0006f9069b",
+   "bytes": 2569
+  },
+  {
+   "id": "2019-9a9b739fb355",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Türk Dili ve Edebiyatı Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-edebiyat"
+   ],
+   "path": "exams/2019-9a9b739fb355.json",
+   "sha256": "18b95607b5494ceccbcd0947c899e315687b4fafb20b1f19e401ca6efce4660b",
+   "bytes": 2611
+  },
+  {
+   "id": "2019-18096252909c",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Türkçe Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-turkce"
+   ],
+   "path": "exams/2019-18096252909c.json",
+   "sha256": "0a0f7cae3316b78d137b5d2ffc0fe7c48652db78f0c1780c24db5c05fc5ac204",
+   "bytes": 2578
+  },
+  {
+   "id": "2019-bbb4a1526552",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · Yabancı Dil İngilizce Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ingilizce"
+   ],
+   "path": "exams/2019-bbb4a1526552.json",
+   "sha256": "026ea7001f6f36b57b78c4b3327873f4f94d455248b983555a62b47b40b0abe5",
+   "bytes": 2606
+  },
+  {
+   "id": "2019-b70d516e73ce",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · İlköğretim Matematik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ilkogretim-matematik"
+   ],
+   "path": "exams/2019-b70d516e73ce.json",
+   "sha256": "5a81b27ff107827976a93d002dedeb73acc7cd5893260981f1428d9574067c19",
+   "bytes": 2631
+  },
+  {
+   "id": "2019-d16886ba8a77",
+   "year": 2019,
+   "title": "2019 KPSS Lisans · ÖABT · İmam-Hatip Lisesi Meslek Dersleri Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-imam-hatip"
+   ],
+   "path": "exams/2019-d16886ba8a77.json",
+   "sha256": "99f8db085bc90fbf8980e1ea8b83bdbbb2d8df8aca5ff881ab4760b5d342e75a",
+   "bytes": 2621
+  },
+  {
+   "id": "2018-f6e8e92fd1ca",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk"
+   ],
+   "path": "exams/2018-f6e8e92fd1ca.json",
+   "sha256": "1052facb4001c5a009e7ad4d4cd920fbd031527583a6ce2908a45bc222d659b7",
+   "bytes": 1596
+  },
+  {
+   "id": "2018-1e7cc5c0857c",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · A Grubu Alan Bilgisi · Kamu Yönetimi",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "kamu-yonetimi"
+   ],
+   "path": "exams/2018-1e7cc5c0857c.json",
+   "sha256": "9e55fc0d0e1409ea6444399c6860c218ac41739a55e98dd4dddf8d258c2d63a3",
+   "bytes": 1624
+  },
+  {
+   "id": "2018-ff4ff9f36ac7",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · A Grubu Alan Bilgisi · Maliye",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "maliye"
+   ],
+   "path": "exams/2018-ff4ff9f36ac7.json",
+   "sha256": "2cb5b5a67a1cc95f9bd1efa64a33c8682c4b972e39799560d02280b5afe61963",
+   "bytes": 1600
+  },
+  {
+   "id": "2018-59805b94e578",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · A Grubu Alan Bilgisi · Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "muhasebe"
+   ],
+   "path": "exams/2018-59805b94e578.json",
+   "sha256": "03bc82abc5e52d2b9b05aca451736676e67ff88179ce64eae3ebc8917c57701f",
+   "bytes": 1611
+  },
+  {
+   "id": "2018-d528f049dbb9",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · A Grubu Alan Bilgisi · Uluslararası İlişkiler",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2018-d528f049dbb9.json",
+   "sha256": "1dfc3befbebbbd769b3ce2f90919a382e93053567d37840813ff175c96ee6551",
+   "bytes": 1657
+  },
+  {
+   "id": "2018-53ac1ecc9db4",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · A Grubu Alan Bilgisi · Çalışma Ekonomisi ve Endüstri İlişkileri",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi"
+   ],
+   "path": "exams/2018-53ac1ecc9db4.json",
+   "sha256": "1838c552e0fe29f625c56bf2ee85562fcecd1bfed226c7ae52c62bcf4b591b00",
+   "bytes": 1690
+  },
+  {
+   "id": "2018-f0119022ebc6",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · A Grubu Alan Bilgisi · İktisat",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "iktisat"
+   ],
+   "path": "exams/2018-f0119022ebc6.json",
+   "sha256": "913d1dcafbc1465c8d580b2f7cd96e1bb41ad83fd2cc1c27c6ce103e4b66adba",
+   "bytes": 1608
+  },
+  {
+   "id": "2018-c81b0f718c5c",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · A Grubu Alan Bilgisi · İstatistik",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "istatistik"
+   ],
+   "path": "exams/2018-c81b0f718c5c.json",
+   "sha256": "deb8f62b349129b139bc11cdfb3c27cee4b0912cb152f1795d5b4d1c065d7b43",
+   "bytes": 1620
+  },
+  {
+   "id": "2018-362c033effb0",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · A Grubu Alan Bilgisi · İşletme",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "isletme"
+   ],
+   "path": "exams/2018-362c033effb0.json",
+   "sha256": "d7d71cf7cee95a34a5e887ffe215f326701f783e220792d6ed37f562db419d1a",
+   "bytes": 1610
+  },
+  {
+   "id": "2018-45cd6204daa6",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · DHBT · Din Hizmetleri Alan Bilgisi Testi LİSANS",
+   "level": "lisans",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2018-45cd6204daa6.json",
+   "sha256": "573a832775ee19306848b66e0001c0b6baf46e185f0bd12b72573dc34c667fdf",
+   "bytes": 1665
+  },
+  {
+   "id": "2018-260edee1c993",
+   "year": 2018,
+   "title": "2018 KPSS Ortaöğretim · DHBT · Din Hizmetleri Alan Bilgisi Testi",
+   "level": "ortaogretim",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2018-260edee1c993.json",
+   "sha256": "422a84eb7def8fd346dec76ede6b8203b9f6f4ee41739af3c34ff31160b79240",
+   "bytes": 1682
+  },
+  {
+   "id": "2018-d523f7b060cb",
+   "year": 2018,
+   "title": "2018 KPSS Ön Lisans · DHBT · Din Hizmetleri Alan Bilgisi Testi ÖN LİSANS",
+   "level": "onlisans",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2018-d523f7b060cb.json",
+   "sha256": "12bcf47708f5244d7be2f8495bfd8ec502c508e024e29dbdd19164d04b266dd7",
+   "bytes": 1683
+  },
+  {
+   "id": "2018-5552ae4dc16a",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · Eğitim Bilimleri · 2018-KPSS Lisans EĞİTİM BİLİMLERİ",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2018-5552ae4dc16a.json",
+   "sha256": "e9a363a7b3b50ffb81b61ebb93a584456a8f11c2e544f1f617dd0d8cfcdcda67",
+   "bytes": 2620
+  },
+  {
+   "id": "2018-01f31fe0931c",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · Genel Yetenek-Genel Kültür · 2018-KPSS Lisans GENEL YETENEK-GENEL KÜLTÜR",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2018-01f31fe0931c.json",
+   "sha256": "d32076569f9958b4d6f515d841768a78d427e208c695c39668eea6a8a310e457",
+   "bytes": 3651
+  },
+  {
+   "id": "2018-0295799cbc98",
+   "year": 2018,
+   "title": "2018 KPSS Ortaöğretim · Genel Yetenek-Genel Kültür · 2018-KPSS",
+   "level": "ortaogretim",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2018-0295799cbc98.json",
+   "sha256": "ba28d58ec14f8ec3652e2b63c9763ad4857c2167fd91ef2c1413d0bef0a611f1",
+   "bytes": 3585
+  },
+  {
+   "id": "2018-b92fe8ebd02c",
+   "year": 2018,
+   "title": "2018 KPSS Ön Lisans · Genel Yetenek-Genel Kültür · 2018-KPSS Ön Lisans",
+   "level": "onlisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2018-b92fe8ebd02c.json",
+   "sha256": "d583663cd3df485fa909c6f2d5999d1fc0357269d965d0d51c2ff712b1a31583",
+   "bytes": 3583
+  },
+  {
+   "id": "2018-aa66d357fb91",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · ÖABT · Biyoloji Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-biyoloji"
+   ],
+   "path": "exams/2018-aa66d357fb91.json",
+   "sha256": "0c3a8a2fabae2da7d92877055f61806875bee2b39a77ee1f88627e72bc89dd6d",
+   "bytes": 1844
+  },
+  {
+   "id": "2018-e36b5e900ccf",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · ÖABT · Coğrafya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-cografya"
+   ],
+   "path": "exams/2018-e36b5e900ccf.json",
+   "sha256": "2c49fb9312725e06cec930ac466dfde7a5800f3b181071b346425255f363386d",
+   "bytes": 1848
+  },
+  {
+   "id": "2018-2e8827945486",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · ÖABT · Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-din"
+   ],
+   "path": "exams/2018-2e8827945486.json",
+   "sha256": "7f2e0d85901c98653ad3d513fe10e3974b31a4a25dd3482e5d863d1480797525",
+   "bytes": 1886
+  },
+  {
+   "id": "2018-61603b0ebd6b",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · ÖABT · Fen Bilimleri/Fen ve Teknoloji Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fen"
+   ],
+   "path": "exams/2018-61603b0ebd6b.json",
+   "sha256": "f34601a36696958404da94b63d0b221d23bf415321999a289a5c427b2566be22",
+   "bytes": 1880
+  },
+  {
+   "id": "2018-6981d56b76f3",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · ÖABT · Fizik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fizik"
+   ],
+   "path": "exams/2018-6981d56b76f3.json",
+   "sha256": "478968bc48b6a4d14e7a63253fc90693bf6dea863229217eb79e80b13e70197a",
+   "bytes": 1836
+  },
+  {
+   "id": "2018-5db63c0f06f3",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · ÖABT · Kimya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-kimya"
+   ],
+   "path": "exams/2018-5db63c0f06f3.json",
+   "sha256": "c250515598a1735fa7c80fe8c341e7bf84d9ea673ea2b4766c3d659581a04927",
+   "bytes": 1834
+  },
+  {
+   "id": "2018-d53284611743",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · ÖABT · Matematik Lise Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-lise-matematik"
+   ],
+   "path": "exams/2018-d53284611743.json",
+   "sha256": "58624914d5526842121c181f2565bd593f4a9c394384e0f41bb12d1bd3cf242c",
+   "bytes": 1870
+  },
+  {
+   "id": "2018-045f5c574735",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · ÖABT · Okul Öncesi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-okul-oncesi"
+   ],
+   "path": "exams/2018-045f5c574735.json",
+   "sha256": "787f461bcaa0a4c37f2c45482b22fa059b926258956fc01bcc574ce5505b190d",
+   "bytes": 1872
+  },
+  {
+   "id": "2018-f56f4423da87",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · ÖABT · Rehber Öğretmen",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-rehberlik"
+   ],
+   "path": "exams/2018-f56f4423da87.json",
+   "sha256": "25cde8c01f9ed05d9166b2453c5507957d4207bcf842151a38a3f747242b26f5",
+   "bytes": 1848
+  },
+  {
+   "id": "2018-ce00b3627503",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · ÖABT · Sosyal Bilgiler Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sosyal"
+   ],
+   "path": "exams/2018-ce00b3627503.json",
+   "sha256": "2cffc9a33926bbf1f08564952b7a7aa1fe87e818a3a61f6eb7f0df7225e7204a",
+   "bytes": 1860
+  },
+  {
+   "id": "2018-ad68c1709b40",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · ÖABT · Sınıf Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sinif"
+   ],
+   "path": "exams/2018-ad68c1709b40.json",
+   "sha256": "85b87e62f92807bc9ca35d81c155064fe03bc691a1d8587e85fa992893d8f375",
+   "bytes": 1855
+  },
+  {
+   "id": "2018-4e1a4c1f4d4a",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · ÖABT · Tarih Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-tarih"
+   ],
+   "path": "exams/2018-4e1a4c1f4d4a.json",
+   "sha256": "47993c947f8f9cc4e3751542d75e6d78a1ce9241bfe6303a9d7c5f88a94bcabe",
+   "bytes": 1835
+  },
+  {
+   "id": "2018-b8f596983210",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · ÖABT · Türk Dili Edebiyatı Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-edebiyat"
+   ],
+   "path": "exams/2018-b8f596983210.json",
+   "sha256": "87a33d5507ee50dc695706f97497ef02eb7dcbfc88d33183e65f18d9fc84236e",
+   "bytes": 1874
+  },
+  {
+   "id": "2018-7a9ee62a2670",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · ÖABT · Türkçe Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-turkce"
+   ],
+   "path": "exams/2018-7a9ee62a2670.json",
+   "sha256": "1459f489646a7ad3a649560f11e2fbfae66f1971cdee0c842a9f7f587c0a4ab3",
+   "bytes": 1842
+  },
+  {
+   "id": "2018-d898f3b6cf7c",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · ÖABT · İlköğretim Matematik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ilkogretim-matematik"
+   ],
+   "path": "exams/2018-d898f3b6cf7c.json",
+   "sha256": "da96797d8fc874d95159c328cda219cb8137eb04ba4ef080668c3dceb1d82d86",
+   "bytes": 1896
+  },
+  {
+   "id": "2018-ec2f16ea7242",
+   "year": 2018,
+   "title": "2018 KPSS Lisans · Yabancı Dil · Yabancı Dil İngilizce Öğretmenliği",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2018-ec2f16ea7242.json",
+   "sha256": "10c18e0357c1669c8897828bb0a2e14263b5b5aa249a584bc4d1c79762027264",
+   "bytes": 1880
+  },
+  {
+   "id": "2017-0e92b45c6db5",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk"
+   ],
+   "path": "exams/2017-0e92b45c6db5.json",
+   "sha256": "fe4adfcde0bbf00e648d4ac0b17d2b9d7e36aa5866eb7109cf169a0c52139a87",
+   "bytes": 1577
+  },
+  {
+   "id": "2017-2afb01885666",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · A Grubu Alan Bilgisi · Kamu Yönetimi",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "kamu-yonetimi"
+   ],
+   "path": "exams/2017-2afb01885666.json",
+   "sha256": "bfc4482094a194d7e9e37b1538bf8f4c04ce8d5795a55c4cb57df139d6c2e223",
+   "bytes": 1609
+  },
+  {
+   "id": "2017-23870d4c4b59",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · A Grubu Alan Bilgisi · Maliye",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "maliye"
+   ],
+   "path": "exams/2017-23870d4c4b59.json",
+   "sha256": "5298d383b23e0eb57831d4ce799ce0f41f612ba31dbfa8665262bdc951de6059",
+   "bytes": 1580
+  },
+  {
+   "id": "2017-23b04e3d84db",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · A Grubu Alan Bilgisi · Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "muhasebe"
+   ],
+   "path": "exams/2017-23b04e3d84db.json",
+   "sha256": "b265825a2fc07c87fa722c0f6abd44946cf41eac5d93159d2a0e6839ee5853f7",
+   "bytes": 1589
+  },
+  {
+   "id": "2017-11ca5bf658a9",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · A Grubu Alan Bilgisi · Uluslararası İlişkiler",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2017-11ca5bf658a9.json",
+   "sha256": "e91960306cd5c3ba8034eae84fac28b88392b791ac1922030c4cdc53c6327ef8",
+   "bytes": 1648
+  },
+  {
+   "id": "2017-6da2a3dbeca8",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · A Grubu Alan Bilgisi · Çalışma Ekonomisi ve Endüstri İlişkileri",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi"
+   ],
+   "path": "exams/2017-6da2a3dbeca8.json",
+   "sha256": "d50a02d1c409997d224658dfbed8bf79d08ebb6def397eb999ef4716d67b5a40",
+   "bytes": 1656
+  },
+  {
+   "id": "2017-e8d7532fd074",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · A Grubu Alan Bilgisi · İktisat",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "iktisat"
+   ],
+   "path": "exams/2017-e8d7532fd074.json",
+   "sha256": "c871ee4c219215f374a7c3eef7855cb72b12bd915c586e3a3426ad178f38f308",
+   "bytes": 1586
+  },
+  {
+   "id": "2017-4010a35df340",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · A Grubu Alan Bilgisi · İstatistik",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "istatistik"
+   ],
+   "path": "exams/2017-4010a35df340.json",
+   "sha256": "170780468ebbd900a0bc9a083cf3a434fdf3149bee59ad12aa8e7fbefd5b5db2",
+   "bytes": 1601
+  },
+  {
+   "id": "2017-7aef236152be",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · A Grubu Alan Bilgisi · İşletme",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "isletme"
+   ],
+   "path": "exams/2017-7aef236152be.json",
+   "sha256": "2b461f93cafbf3a1b2179d0055ecb6d6efe9f0154f0633ae639233b71be25613",
+   "bytes": 1589
+  },
+  {
+   "id": "2017-5349cdaf1281",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · ÖABT · Biyoloji Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-biyoloji"
+   ],
+   "path": "exams/2017-5349cdaf1281.json",
+   "sha256": "205c157e781fd4c847cf0e3976a01e088335fbddce5baf2f532c84c64addbec2",
+   "bytes": 1842
+  },
+  {
+   "id": "2017-fe8adbe00b7e",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · ÖABT · Coğrafya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-cografya"
+   ],
+   "path": "exams/2017-fe8adbe00b7e.json",
+   "sha256": "9d6afc85a1e852040ba3f667512607427eac8e7e382119a974e4407fccac21c1",
+   "bytes": 1842
+  },
+  {
+   "id": "2017-75a90640b634",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · ÖABT · Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-din"
+   ],
+   "path": "exams/2017-75a90640b634.json",
+   "sha256": "d1fa57a66e5a24581a7743118921df7dfa73f6f5779d53aef0829d0ac29ee894",
+   "bytes": 1889
+  },
+  {
+   "id": "2017-9845d941b6b0",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · ÖABT · Fen Bilimleri/Fen ve Teknoloji Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fen"
+   ],
+   "path": "exams/2017-9845d941b6b0.json",
+   "sha256": "08c76201527b55811cddda5ff2c87623debab74c07de8a99dfe92bb589fec68b",
+   "bytes": 1893
+  },
+  {
+   "id": "2017-2cd7e1ac08eb",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · ÖABT · Fizik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fizik"
+   ],
+   "path": "exams/2017-2cd7e1ac08eb.json",
+   "sha256": "0d575f5c02e65cbfa2ee805f66e7ccfe8a8ea20e8805b1a333473a07db7b7e8e",
+   "bytes": 1831
+  },
+  {
+   "id": "2017-f3f34eeb43e3",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · ÖABT · Kimya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-kimya"
+   ],
+   "path": "exams/2017-f3f34eeb43e3.json",
+   "sha256": "8ccbbd5b408a388a950f4e07af83c5af0dbaf1631c79ad660c5e2436cefd58dd",
+   "bytes": 1829
+  },
+  {
+   "id": "2017-33ae51bd258b",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · ÖABT · Matematik Lise Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 6,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-lise-matematik"
+   ],
+   "path": "exams/2017-33ae51bd258b.json",
+   "sha256": "22069213aecfbbb7f9c3a2003f7b3c73be035ccecdedb30cabcf17693dcb5d7e",
+   "bytes": 2103
+  },
+  {
+   "id": "2017-2bcf0b2420ff",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · ÖABT · Okul Öncesi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-okul-oncesi"
+   ],
+   "path": "exams/2017-2bcf0b2420ff.json",
+   "sha256": "4755883394ef16f59e1a6833fbcbf1de4bf2d4d7278b7fb306e5b834a104594e",
+   "bytes": 1872
+  },
+  {
+   "id": "2017-551a03da57f3",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · ÖABT · Rehber Öğretmen",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-rehberlik"
+   ],
+   "path": "exams/2017-551a03da57f3.json",
+   "sha256": "ff3f460a05e64c62e554b6b12c14d5566d2393cf9f2db1d4386dec80ff5a3f0c",
+   "bytes": 1842
+  },
+  {
+   "id": "2017-814237d483ec",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · ÖABT · Sosyal Bilgiler Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sosyal"
+   ],
+   "path": "exams/2017-814237d483ec.json",
+   "sha256": "3ae6c264dde01fc578a54dcaa188e4a8597e499d09e1ee59c049a7fd1289b86c",
+   "bytes": 1861
+  },
+  {
+   "id": "2017-e47e0c47fcac",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · ÖABT · Sınıf Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sinif"
+   ],
+   "path": "exams/2017-e47e0c47fcac.json",
+   "sha256": "1334efd5ca767a951eadde47daa846895458d04ea8ebc613adb5331e1a1e20f0",
+   "bytes": 1851
+  },
+  {
+   "id": "2017-5df496d22030",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · ÖABT · Tarih Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-tarih"
+   ],
+   "path": "exams/2017-5df496d22030.json",
+   "sha256": "d82c77d3dab773a71b22e7e602218c9a2e6836d580d857f82b7ac4a2c7cedc6c",
+   "bytes": 1832
+  },
+  {
+   "id": "2017-f98c84308d15",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · ÖABT · Türk Dili Edebiyatı Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-edebiyat"
+   ],
+   "path": "exams/2017-f98c84308d15.json",
+   "sha256": "77cb5f50d369c9e90f6be7ab97722aa7b654882feabadd144de30bbc687dfa18",
+   "bytes": 1873
+  },
+  {
+   "id": "2017-d35e394c2ef7",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · ÖABT · Türkçe Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-turkce"
+   ],
+   "path": "exams/2017-d35e394c2ef7.json",
+   "sha256": "551c430f761d5b54d0de4a6571e74d98a8b07f6a97b3692fa187ae7aa466bdfd",
+   "bytes": 1838
+  },
+  {
+   "id": "2017-81a1569eb089",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · ÖABT · İlköğretim Matematik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ilkogretim-matematik"
+   ],
+   "path": "exams/2017-81a1569eb089.json",
+   "sha256": "f25bdb7fb72f08198c9a3b9aeac8ff473a7b9faf971c1c76166f245deb8e6a94",
+   "bytes": 1895
+  },
+  {
+   "id": "2017-38ec2fce5a8a",
+   "year": 2017,
+   "title": "2017 KPSS Lisans · Yabancı Dil · Yabancı Dil İngilizce Öğretmenliği",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2017-38ec2fce5a8a.json",
+   "sha256": "8cc418056e921a388a1bf76add3115178d0c4dc556459ee5875db8ee2cc3b009",
+   "bytes": 1878
+  },
+  {
+   "id": "2016-08c88728a72d",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · A Grubu Alan Bilgisi · 2016-KPSS Lisans ALAN BİLGİSİ PAZAR SABAH OTURUMU",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 150,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "maliye",
+    "muhasebe"
+   ],
+   "path": "exams/2016-08c88728a72d.json",
+   "sha256": "a6c57063bc619870facfe8ffeefa09ad97ae74059027e152241a6a338b2f8572",
+   "bytes": 37099
+  },
+  {
+   "id": "2016-ec5268f74c08",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · A Grubu Alan Bilgisi · 2016-KPSS Lisans ALAN BİLGİSİ PAZAR ÖĞLEDEN SONRA OTURUMU",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 150,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi",
+    "istatistik",
+    "kamu-yonetimi",
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2016-ec5268f74c08.json",
+   "sha256": "b2532f88c88d318ccb019929400e51856f0765a8b7d4180500afb8f90684918c",
+   "bytes": 36883
+  },
+  {
+   "id": "2016-0fd96542eaac",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · DHBT · Din Hizmetleri Alan Bilgisi Testi LİSANS",
+   "level": "lisans",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2016-0fd96542eaac.json",
+   "sha256": "048b83092d65be44631a11a7892cc6bd28c075f4fdaef07f8287016f3a27f636",
+   "bytes": 1683
+  },
+  {
+   "id": "2016-141ebe201e99",
+   "year": 2016,
+   "title": "2016 KPSS Ortaöğretim · DHBT · Din Hizmetleri Alan Bilgisi Testi",
+   "level": "ortaogretim",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2016-141ebe201e99.json",
+   "sha256": "58b4c266621f56f7701e36bfece2fb994f830f85d66300eee5112f8a2a86e702",
+   "bytes": 1700
+  },
+  {
+   "id": "2016-3353c92ad738",
+   "year": 2016,
+   "title": "2016 KPSS Ön Lisans · DHBT · Din Hizmetleri Alan Bilgisi Testi ÖN LİSANS",
+   "level": "onlisans",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2016-3353c92ad738.json",
+   "sha256": "9a457c76d5a51f8b6a29bd82f81399a8abddc48ab52241f91228b805c7e4d6d2",
+   "bytes": 1703
+  },
+  {
+   "id": "2016-2e293eaaddf0",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · Eğitim Bilimleri · 2016-KPSS Lisans EĞİTİM BİLİMLERİ",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "full",
+   "questionCount": 80,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2016-2e293eaaddf0.json",
+   "sha256": "a093d420cfe7c3798819ca60214844b1156373d2a7db12985c912529d79cdd2c",
+   "bytes": 19894
+  },
+  {
+   "id": "2016-373196323027",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · Genel Yetenek-Genel Kültür · 2016-KPSS Lisans GENEL YETENEK-GENEL KÜLTÜR",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 8,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2016-373196323027.json",
+   "sha256": "cf8be7da7cea5ad8f58989d0b75b31f9afe1be021a9c28a940e98e0052d94f13",
+   "bytes": 35097
+  },
+  {
+   "id": "2016-fece8647cb9e",
+   "year": 2016,
+   "title": "2016 KPSS Ortaöğretim · Genel Yetenek-Genel Kültür · 2016-KPSS",
+   "level": "ortaogretim",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2016-fece8647cb9e.json",
+   "sha256": "a975e76fcd11c66d89fb3c49da1225fdbfa005228b26981e88615bf379e8506a",
+   "bytes": 30345
+  },
+  {
+   "id": "2016-858e61befaa4",
+   "year": 2016,
+   "title": "2016 KPSS Ön Lisans · Genel Yetenek-Genel Kültür · 2016-KPSS Ön Lisans",
+   "level": "onlisans",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2016-858e61befaa4.json",
+   "sha256": "387d0b42c452d2c1b2984d7bd57eb0fb1ee75f8985b4772a51f5e8dc8d75557a",
+   "bytes": 30339
+  },
+  {
+   "id": "2016-9a4899e122cf",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · ÖABT · Biyoloji Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-biyoloji"
+   ],
+   "path": "exams/2016-9a4899e122cf.json",
+   "sha256": "45632941015b1ed8627c1e1f3556f6505b9661647ea00d427258818dbd7ff972",
+   "bytes": 12599
+  },
+  {
+   "id": "2016-0316a6931597",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · ÖABT · Coğrafya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-cografya"
+   ],
+   "path": "exams/2016-0316a6931597.json",
+   "sha256": "4cc757ef100b330baf4f987f2ecbd16ac086887cb13163ea34ef2f7a7ddc8b70",
+   "bytes": 12604
+  },
+  {
+   "id": "2016-bc865ce34cca",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · ÖABT · Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-din"
+   ],
+   "path": "exams/2016-bc865ce34cca.json",
+   "sha256": "74b132854ff7a886d04f5225e83642ed223c30e06a9d019850ef53259b187277",
+   "bytes": 12640
+  },
+  {
+   "id": "2016-251291266858",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · ÖABT · Fen Bilimleri/Fen Teknolojisi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fen"
+   ],
+   "path": "exams/2016-251291266858.json",
+   "sha256": "08a8c6856b6e07feaa04f245a66cad963516eff40e3a353b21591a4d9d16d301",
+   "bytes": 12640
+  },
+  {
+   "id": "2016-b11616be2f58",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · ÖABT · Fizik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fizik"
+   ],
+   "path": "exams/2016-b11616be2f58.json",
+   "sha256": "4a2769a918d096cd79a2c41a7355b170d772578c41163df871d9eb34b888e354",
+   "bytes": 12592
+  },
+  {
+   "id": "2016-7ed8008eb394",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · ÖABT · Kimya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-kimya"
+   ],
+   "path": "exams/2016-7ed8008eb394.json",
+   "sha256": "08ac773a2154cbd9a110316af0c8b2b5ce6b515d45abfb6d185ff18f1bba76f1",
+   "bytes": 12595
+  },
+  {
+   "id": "2016-93e8830be664",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · ÖABT · Matematik Lise Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-lise-matematik"
+   ],
+   "path": "exams/2016-93e8830be664.json",
+   "sha256": "685bf0ad36f71b779657f55825396c18d14dd90a1df15f2888c9581bccdafdb4",
+   "bytes": 12621
+  },
+  {
+   "id": "2016-ca835fa9a862",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · ÖABT · Okul Öncesi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-okul-oncesi"
+   ],
+   "path": "exams/2016-ca835fa9a862.json",
+   "sha256": "3abb861fdee4e097b6a8e04cc10a8c6261eaa1de560c932919d37f75ef0e2ee2",
+   "bytes": 12628
+  },
+  {
+   "id": "2016-9d100957ed3f",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · ÖABT · Rehber Öğretmen",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-rehberlik"
+   ],
+   "path": "exams/2016-9d100957ed3f.json",
+   "sha256": "9577050320091c6845601046f38832e83da83486debe225fb00118150dfbaa4f",
+   "bytes": 12606
+  },
+  {
+   "id": "2016-e5b9ca63694f",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · ÖABT · Sosyal Bilgiler Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sosyal"
+   ],
+   "path": "exams/2016-e5b9ca63694f.json",
+   "sha256": "42a1b13d11a20ccac9d2eb0474e18f1dcf8913e6747ec748a1d814ceb1d35c13",
+   "bytes": 12611
+  },
+  {
+   "id": "2016-5d7655248efc",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · ÖABT · Sınıf Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sinif"
+   ],
+   "path": "exams/2016-5d7655248efc.json",
+   "sha256": "f2acc3a53e75bbdf54f99961c158a69ca8af9e58242d0fc3008f45a93772db85",
+   "bytes": 12610
+  },
+  {
+   "id": "2016-f43afdaea652",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · ÖABT · Tarih Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-tarih"
+   ],
+   "path": "exams/2016-f43afdaea652.json",
+   "sha256": "784795ac3aa085e6cacc16f9b245257f793bc4cd57665dcb06ffe989d8bdb90f",
+   "bytes": 12582
+  },
+  {
+   "id": "2016-f720cd5f9010",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · ÖABT · Türk Dili Edebiyatı Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-edebiyat"
+   ],
+   "path": "exams/2016-f720cd5f9010.json",
+   "sha256": "7023f8dbb3e326ce75c3aeebc29d63689f614d34707be508222baa1f8e233b2c",
+   "bytes": 12639
+  },
+  {
+   "id": "2016-b1660c9c8134",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · ÖABT · Türkçe Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-turkce"
+   ],
+   "path": "exams/2016-b1660c9c8134.json",
+   "sha256": "aa9ba7ab8df98f8214bfd4d35e58e2ef7162c5181915f47895a1136da540cd6e",
+   "bytes": 12590
+  },
+  {
+   "id": "2016-58af15a42603",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · ÖABT · İlköğretim Matematik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ilkogretim-matematik"
+   ],
+   "path": "exams/2016-58af15a42603.json",
+   "sha256": "f2bdfb707e3ff0183ee439f7c370371ce3aab8517101ae698f2e25f8fcd830bf",
+   "bytes": 12654
+  },
+  {
+   "id": "2016-865d0e73cb74",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · Yabancı Dil · Yabancı Dil Almanca Öğretmenliği",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2016-865d0e73cb74.json",
+   "sha256": "f322fe679950336ef7e686c1df2ca2e513223175e070369bc9fe2d3042c1617c",
+   "bytes": 12624
+  },
+  {
+   "id": "2016-4718a064307a",
+   "year": 2016,
+   "title": "2016 KPSS Lisans · Yabancı Dil · Yabancı Dil İngilizce Öğretmenliği",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2016-4718a064307a.json",
+   "sha256": "78fe9a80a3a3b31dd3ed0766d0db4b92cf4e850dc5cb00669bfd72dfc05cb034",
+   "bytes": 13182
+  },
+  {
+   "id": "2015-18ea2412cb67",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · A Grubu Alan Bilgisi · Pazar Sabah Oturumu",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 15,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "maliye",
+    "muhasebe"
+   ],
+   "path": "exams/2015-18ea2412cb67.json",
+   "sha256": "94a2cd7563e3b71d7257cad76ac7065cfcf4598f92822a24525e815bdd09eb53",
+   "bytes": 4415
+  },
+  {
+   "id": "2015-21b6da45db16",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · A Grubu Alan Bilgisi · Pazar Öğleden Sonra Oturumu",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 15,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi",
+    "istatistik",
+    "kamu-yonetimi",
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2015-21b6da45db16.json",
+   "sha256": "7762ec3113e2b30c61798ace3d3fd76b4c54ac271d60a27c2914e4371b945746",
+   "bytes": 4520
+  },
+  {
+   "id": "2015-569de5672630",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · Eğitim Bilimleri · Cumartesi Öğleden Sonra Oturumu",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2015-569de5672630.json",
+   "sha256": "f290a42097a5affd90332f6393369e28e27ef6b4b495e9c18e0b208e8426e9de",
+   "bytes": 2584
+  },
+  {
+   "id": "2015-6cedb3feed01",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · Genel Yetenek-Genel Kültür · Cumartesi Sabah Oturumu",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 6,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2015-6cedb3feed01.json",
+   "sha256": "9ad54ba3e36e639b35375962bbf007012eca4b9066532448d5e735369c541ef0",
+   "bytes": 6562
+  },
+  {
+   "id": "2015-af47b2b0778f",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · ÖABT · Biyoloji Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-biyoloji"
+   ],
+   "path": "exams/2015-af47b2b0778f.json",
+   "sha256": "2becf3ac293d59149e44abec89ec58465641dacf6d9ba6d7db483efda2d3b3a1",
+   "bytes": 1833
+  },
+  {
+   "id": "2015-1490784ad644",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · ÖABT · Coğrafya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 4,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-cografya"
+   ],
+   "path": "exams/2015-1490784ad644.json",
+   "sha256": "07627558bcfcbfe5073af6ef12fbf6aad4d47baa03e5b560aaae11db0cec7a96",
+   "bytes": 1600
+  },
+  {
+   "id": "2015-66cc17cb7891",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · ÖABT · Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-din"
+   ],
+   "path": "exams/2015-66cc17cb7891.json",
+   "sha256": "8d65a347dd293cec8779ff5e9e748ed37cfa86cf47057c3232cfa2c5155b7429",
+   "bytes": 1875
+  },
+  {
+   "id": "2015-9a4b98015b1e",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · ÖABT · Fen Bilimleri/Fen Teknolojisi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fen"
+   ],
+   "path": "exams/2015-9a4b98015b1e.json",
+   "sha256": "3102ec332d73227c2ad5776a466afb44b1b340e223d7da4c3dc44d32c13499d7",
+   "bytes": 1876
+  },
+  {
+   "id": "2015-9afb7a6cca66",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · ÖABT · Fizik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fizik"
+   ],
+   "path": "exams/2015-9afb7a6cca66.json",
+   "sha256": "66f4abdd636e7f87efc62d97ebbb2b00ff0a12d950dcf5bc19cf626d0cb4a26e",
+   "bytes": 1825
+  },
+  {
+   "id": "2015-e8d67535a373",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · ÖABT · Kimya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-kimya"
+   ],
+   "path": "exams/2015-e8d67535a373.json",
+   "sha256": "a34ff9420925098870d7c287a8e481d756f3b1947b4ae83af5615f0aafa1cdf7",
+   "bytes": 1822
+  },
+  {
+   "id": "2015-201f12708715",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · ÖABT · Lise Matematik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-lise-matematik"
+   ],
+   "path": "exams/2015-201f12708715.json",
+   "sha256": "c46e13b43d69a1b4aaec3eacbcee997bed3be129df664256400e84952b9b3de0",
+   "bytes": 1858
+  },
+  {
+   "id": "2015-82e4152e29e8",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · ÖABT · Rehber Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-rehberlik"
+   ],
+   "path": "exams/2015-82e4152e29e8.json",
+   "sha256": "12525363032cef760341b0157ffbb30ed09e5451564ba1a33e468e6ed635a867",
+   "bytes": 1842
+  },
+  {
+   "id": "2015-f6bf51ed3647",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · ÖABT · Sosyal Bilgiler Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sosyal"
+   ],
+   "path": "exams/2015-f6bf51ed3647.json",
+   "sha256": "04f10a5e15bd4a225ad7839988cd3d3442607b10d33e017252df93d33c79c20f",
+   "bytes": 1852
+  },
+  {
+   "id": "2015-eccf91a1a1fd",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · ÖABT · Sınıf Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sinif"
+   ],
+   "path": "exams/2015-eccf91a1a1fd.json",
+   "sha256": "bf366e4221f995c95b2ffbf8b290cea732fca51fdc137394a3d91e8d24cb8548",
+   "bytes": 1847
+  },
+  {
+   "id": "2015-e391c8163a4e",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · ÖABT · Tarih Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-tarih"
+   ],
+   "path": "exams/2015-e391c8163a4e.json",
+   "sha256": "efd1a1d44a09d5e4ded638f92f5565357ac408a48780e27df1f4972222a963ff",
+   "bytes": 1830
+  },
+  {
+   "id": "2015-015ab5bcb93e",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · ÖABT · Türk Dili ve Edebiyatı Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-edebiyat"
+   ],
+   "path": "exams/2015-015ab5bcb93e.json",
+   "sha256": "c5841fdc7346d914d0e41ba002850d287980847c3bc986151a7994cc6810018b",
+   "bytes": 1873
+  },
+  {
+   "id": "2015-0568c352686c",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · ÖABT · Türkçe Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-turkce"
+   ],
+   "path": "exams/2015-0568c352686c.json",
+   "sha256": "5c7da904ad46d88409e394138b774a1ee16c053322c6ebc818b460fbead4aa79",
+   "bytes": 1837
+  },
+  {
+   "id": "2015-8759016e861e",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · ÖABT · İlköğretim Matematik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ilkogretim-matematik"
+   ],
+   "path": "exams/2015-8759016e861e.json",
+   "sha256": "67bc7fede20dbb06bd6c856b57bb7608f3d1845bb47d5cdfc5fed151fc92b621",
+   "bytes": 1889
+  },
+  {
+   "id": "2015-da3d03b263b8",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · Yabancı Dil · Almanca Öğretmenliği",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2015-da3d03b263b8.json",
+   "sha256": "37809fb87f9fa8ddb4218919045bc8fc2ca36c17ee52278fd3a3d9e1f568b9df",
+   "bytes": 1838
+  },
+  {
+   "id": "2015-bc75597a79ef",
+   "year": 2015,
+   "title": "2015 KPSS Lisans · Yabancı Dil · İngilizce Öğretmenliği",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2015-bc75597a79ef.json",
+   "sha256": "7b658a0d950f50aa303f0be2c856ec53b0ccd68237a73e80854a351d0aa2437e",
+   "bytes": 1854
+  },
+  {
+   "id": "2014-5b9ee9bdc958",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · A Grubu Alan Bilgisi · Pazar Sabah Oturumu",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 15,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "maliye",
+    "muhasebe"
+   ],
+   "path": "exams/2014-5b9ee9bdc958.json",
+   "sha256": "999e37ca4e7f85be89905e2bb380c081919d3aa9efbc63706d25410f5499e633",
+   "bytes": 4409
+  },
+  {
+   "id": "2014-d25bd1d8e986",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · A Grubu Alan Bilgisi · Pazar Öğleden Sonra Oturumu",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "partial",
+   "questionCount": 15,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi",
+    "istatistik",
+    "kamu-yonetimi",
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2014-d25bd1d8e986.json",
+   "sha256": "f80bf246469169192f65e06fe43414500e58d2b8da6684b768465f8fac40433a",
+   "bytes": 4512
+  },
+  {
+   "id": "2014-4e206329bf3b",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · DHBT · Din Hizmetleri Alan Bilgisi Testi LİSANS",
+   "level": "lisans",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 6,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2014-4e206329bf3b.json",
+   "sha256": "65b471241d6a385b0b152aa9d76f3f5002c7e8072f4a332e5a7ea7832b23c6ac",
+   "bytes": 2179
+  },
+  {
+   "id": "2014-d96314b6fc7e",
+   "year": 2014,
+   "title": "2014 KPSS Ortaöğretim · DHBT · Din Hizmetleri Alan Bilgisi Testi",
+   "level": "ortaogretim",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 6,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2014-d96314b6fc7e.json",
+   "sha256": "1aa49eac09053bfa4650e5a7090a90fff2aa8aa582100259e7167c01d6b8813c",
+   "bytes": 2189
+  },
+  {
+   "id": "2014-63d26eb032a0",
+   "year": 2014,
+   "title": "2014 KPSS Ön Lisans · DHBT · Din Hizmetleri Alan Bilgisi Testi ÖN LİSANS",
+   "level": "onlisans",
+   "kind": "dhbt",
+   "publication": "partial",
+   "questionCount": 6,
+   "solvedCount": 0,
+   "areas": [
+    "dhbt"
+   ],
+   "path": "exams/2014-63d26eb032a0.json",
+   "sha256": "932f582cb8a02c393c6ccc623f83516fed7c4328249cee0d0bf3327278d20fc7",
+   "bytes": 2191
+  },
+  {
+   "id": "2014-11d05f2d8c04",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · Eğitim Bilimleri · Cumartesi Öğleden Sonra Oturumu",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "partial",
+   "questionCount": 8,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2014-11d05f2d8c04.json",
+   "sha256": "015f14006ec7ddbcf89664bdd55dc8a44ba2cd2302a8757afeedf6c44106fc3e",
+   "bytes": 2581
+  },
+  {
+   "id": "2014-45f8cda87dbf",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · Genel Yetenek-Genel Kültür · Cumartesi Sabah Oturumu",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 12,
+   "solvedCount": 6,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2014-45f8cda87dbf.json",
+   "sha256": "cbd4bc25a82deeedcb2d82375ac1a63dce159017641e0beb664eef388046f0f6",
+   "bytes": 6790
+  },
+  {
+   "id": "2014-7a076d51a9b9",
+   "year": 2014,
+   "title": "2014 KPSS Ortaöğretim/Ön Lisans · Genel Yetenek-Genel Kültür · 2014-KPSS /Ön Lisans na Ait ve Cevap Anahtarları",
+   "level": "karma",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 13,
+   "solvedCount": 6,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2014-7a076d51a9b9.json",
+   "sha256": "e9f41181394eaab1f49f9d2413bd52a2aee57b0782509261668aaa1366b888de",
+   "bytes": 6603
+  },
+  {
+   "id": "2014-3f6a6551b21d",
+   "year": 2014,
+   "title": "2014 KPSS Ortaöğretim/Ön Lisans · Genel Yetenek-Genel Kültür · 2014-KPSS /Ön Lisans Ön Lisans na Ait ve Cevap Anahtarları",
+   "level": "karma",
+   "kind": "gygk",
+   "publication": "partial",
+   "questionCount": 13,
+   "solvedCount": 6,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2014-3f6a6551b21d.json",
+   "sha256": "2821b068424687a29baafc6ebb842c500230e4af6682e2d301cc1246ee4e3a28",
+   "bytes": 6489
+  },
+  {
+   "id": "2014-1c14ada5562d",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · ÖABT · Biyoloji Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-biyoloji"
+   ],
+   "path": "exams/2014-1c14ada5562d.json",
+   "sha256": "eb71b7b3499adc279b553a49e0977cf7a129e47b79046980e3ac1ecd4bdfc437",
+   "bytes": 1848
+  },
+  {
+   "id": "2014-bd1c65307487",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · ÖABT · Coğrafya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-cografya"
+   ],
+   "path": "exams/2014-bd1c65307487.json",
+   "sha256": "46cc8f9118ef882e3104d910aac9c9e98d00837355ec3848f29518f1fb2fd5d6",
+   "bytes": 1851
+  },
+  {
+   "id": "2014-d5d053f3d081",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · ÖABT · DİN KÜLTÜRÜ ve AHLAK BİLGİSİ ÖĞRETMENLİĞİ",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-din"
+   ],
+   "path": "exams/2014-d5d053f3d081.json",
+   "sha256": "725c137e41c4ee37cde039d4d5fe3a16470774f77c4fd5ac5f516aa07bc7678f",
+   "bytes": 1913
+  },
+  {
+   "id": "2014-303f242c7d2c",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · ÖABT · Fen Bilimleri/Fen Teknoloji Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fen"
+   ],
+   "path": "exams/2014-303f242c7d2c.json",
+   "sha256": "0add82de553accfc09c8a704840b534cbc104780ee1b3893a14a552b990dddba",
+   "bytes": 1904
+  },
+  {
+   "id": "2014-6fb64d53852e",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · ÖABT · Fizik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fizik"
+   ],
+   "path": "exams/2014-6fb64d53852e.json",
+   "sha256": "b4768ec6a571d2df0cec0fa5e8ea337f77bf82c87b0dd2c96aff1d4c392016bc",
+   "bytes": 1839
+  },
+  {
+   "id": "2014-4f81fb514f30",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · ÖABT · Kimya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-kimya"
+   ],
+   "path": "exams/2014-4f81fb514f30.json",
+   "sha256": "4b3bdc6ad20b8713b5fc4c1a85639d3e45d7d5fcba9b28fd1e85c0acbfb59cdc",
+   "bytes": 1840
+  },
+  {
+   "id": "2014-f1b9d981b21b",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · ÖABT · Lise Matematik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-lise-matematik"
+   ],
+   "path": "exams/2014-f1b9d981b21b.json",
+   "sha256": "0dc43dbdc548c5ed400d993da2295eecb3b8cf03f00e3458b50bd6cb401276c4",
+   "bytes": 1891
+  },
+  {
+   "id": "2014-772ce0df0cf2",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · ÖABT · Rehber Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-rehberlik"
+   ],
+   "path": "exams/2014-772ce0df0cf2.json",
+   "sha256": "a9c1faea5307a76eec82896d378c5f7cd6c93b0a0bc05a54f14f9187cb0cc86c",
+   "bytes": 1856
+  },
+  {
+   "id": "2014-a4e79c4e41a6",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · ÖABT · Sosyal Bilgiler Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sosyal"
+   ],
+   "path": "exams/2014-a4e79c4e41a6.json",
+   "sha256": "9fbc93958598763a8a80580a29d8aded2b9a9c0a232c9e6a7d0d889feab9fc6b",
+   "bytes": 1867
+  },
+  {
+   "id": "2014-8917a2ba15ab",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · ÖABT · Sınıf Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sinif"
+   ],
+   "path": "exams/2014-8917a2ba15ab.json",
+   "sha256": "75d5a1d85f7692db169f43e78f0104956682cbeca2c12508d750c15e56a04363",
+   "bytes": 1856
+  },
+  {
+   "id": "2014-21e9898854c3",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · ÖABT · Tarih Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-tarih"
+   ],
+   "path": "exams/2014-21e9898854c3.json",
+   "sha256": "2a10c06e44f596d94f6b2106eeaa0e683af03a94d3fe0aa38258437b3d11a335",
+   "bytes": 1836
+  },
+  {
+   "id": "2014-ceed417c6129",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · ÖABT · TÜRK DİLİ ve EDEBİYATI ÖĞRETMENLİĞİ",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-edebiyat"
+   ],
+   "path": "exams/2014-ceed417c6129.json",
+   "sha256": "10dd666e97c3861c7d8b687cb711ec9592695efdafa56ff7155bb7150063eb58",
+   "bytes": 1895
+  },
+  {
+   "id": "2014-9185f755ec47",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · ÖABT · Türkçe Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-turkce"
+   ],
+   "path": "exams/2014-9185f755ec47.json",
+   "sha256": "1796113e8e6e9b33a7e6898379c03cbadd19b4aa874abe13c95bd0479bb7a76b",
+   "bytes": 1846
+  },
+  {
+   "id": "2014-a659cbf67632",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · ÖABT · İlköğretim Matematik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ilkogretim-matematik"
+   ],
+   "path": "exams/2014-a659cbf67632.json",
+   "sha256": "1c34a961ca8ef0cdafa2f9deaad633d63e7868a0d50e4b7ba7421def41ee77e2",
+   "bytes": 1906
+  },
+  {
+   "id": "2014-309dc064d891",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · Yabancı Dil · Almanca Öğretmenliği",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2014-309dc064d891.json",
+   "sha256": "d671cdcdaa50727d5dc00ccd89884167dd107d24367ac65a6887a1e9ee3df5ac",
+   "bytes": 1862
+  },
+  {
+   "id": "2014-5378f7761761",
+   "year": 2014,
+   "title": "2014 KPSS Lisans · Yabancı Dil · İngilizce Öğretmenliği",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "partial",
+   "questionCount": 5,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2014-5378f7761761.json",
+   "sha256": "6be757e5b1726429f0d9c0646ad6092d782497ac27ca0e023d039c4a2aa8e7fd",
+   "bytes": 1867
+  },
+  {
+   "id": "2013-ba8e7c38d64a",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · A Grubu Alan Bilgisi · Pazar Sabah Oturumu",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 200,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "maliye",
+    "muhasebe"
+   ],
+   "path": "exams/2013-ba8e7c38d64a.json",
+   "sha256": "f7aeff147463ca2804b5b7818bbd74f9dce8961348559d601ff37cc7e356dbff",
+   "bytes": 49263
+  },
+  {
+   "id": "2013-be946edd9f46",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · A Grubu Alan Bilgisi · Pazar Öğleden Sonra Oturumu",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 200,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi",
+    "istatistik",
+    "kamu-yonetimi",
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2013-be946edd9f46.json",
+   "sha256": "a282cfaaf04746249780ba42d11ae71c2b7e1ed37c31f5fcadcf7c657eb2146b",
+   "bytes": 50060
+  },
+  {
+   "id": "2013-f802563084f4",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · Eğitim Bilimleri · Cumartesi Öğleden Sonra Oturumu",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "full",
+   "questionCount": 80,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2013-f802563084f4.json",
+   "sha256": "1b250621db21d808351d349683372610c731f15e34972a32106d27f7bda84c05",
+   "bytes": 19791
+  },
+  {
+   "id": "2013-946ca4f6ab21",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · Genel Yetenek-Genel Kültür · Cumartesi Sabah Oturumu",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 28,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2013-946ca4f6ab21.json",
+   "sha256": "a53a60a1f2528bbf7045b10d01c8f41c5b7d2f68064ab65d6fb023a4b8e0cf78",
+   "bytes": 43581
+  },
+  {
+   "id": "2013-e8b221614a69",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · ÖABT · Biyoloji Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-biyoloji"
+   ],
+   "path": "exams/2013-e8b221614a69.json",
+   "sha256": "2fa1887f16b6613964ab4255ecbb8d8ccdca63653d632f42e40af77b9650e9eb",
+   "bytes": 12572
+  },
+  {
+   "id": "2013-1b2e8529aa3f",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · ÖABT · Coğrafya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-cografya"
+   ],
+   "path": "exams/2013-1b2e8529aa3f.json",
+   "sha256": "3bee7ebea91f7dfee85fb8ba1675ef008278c0e7b9a130d5c41126cb38d51bbf",
+   "bytes": 12578
+  },
+  {
+   "id": "2013-531cdde33142",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · ÖABT · Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-din"
+   ],
+   "path": "exams/2013-531cdde33142.json",
+   "sha256": "b8720e99e97387b367e84987b7b3d18b033744fdb4623a229b53a4cdbbbbcaf0",
+   "bytes": 12592
+  },
+  {
+   "id": "2013-8240c7faba83",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · ÖABT · Fen Bilimleri/Fen ve Teknoloji Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fen"
+   ],
+   "path": "exams/2013-8240c7faba83.json",
+   "sha256": "7acc07bbafcd0253ba4f56d6976f10174795cb2f8f90b063781899716a3ba9d5",
+   "bytes": 12599
+  },
+  {
+   "id": "2013-eb229c97de68",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · ÖABT · Fizik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-fizik"
+   ],
+   "path": "exams/2013-eb229c97de68.json",
+   "sha256": "ca69ec3ab3530fd428346460f45a2001fe4eb15c4add2622068537b359de97fa",
+   "bytes": 12571
+  },
+  {
+   "id": "2013-6e64ed9f5b47",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · ÖABT · Kimya Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-kimya"
+   ],
+   "path": "exams/2013-6e64ed9f5b47.json",
+   "sha256": "835c5d55f9c42cc4b0e57d94821793513de810e16fe70ed3960a3e15f058b753",
+   "bytes": 12567
+  },
+  {
+   "id": "2013-4b35ddfeeb86",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · ÖABT · Matematik Lise Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-lise-matematik"
+   ],
+   "path": "exams/2013-4b35ddfeeb86.json",
+   "sha256": "b718a06c67287c83431bee9fa63c00eb66b7f5c479a23f6a2187d00a86173bdd",
+   "bytes": 12593
+  },
+  {
+   "id": "2013-8ea7909abf7e",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · ÖABT · Sosyal Bilgiler Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-sosyal"
+   ],
+   "path": "exams/2013-8ea7909abf7e.json",
+   "sha256": "512704b548b0304e25715a8e0e86318453fa90cafbabfe250fe98ebd51a63b21",
+   "bytes": 12583
+  },
+  {
+   "id": "2013-36f97eb16748",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · ÖABT · Tarih Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-tarih"
+   ],
+   "path": "exams/2013-36f97eb16748.json",
+   "sha256": "2d7a724ea42bdafd04a506a58b5275a54643e10b8baa671ae35283640c5852e2",
+   "bytes": 12560
+  },
+  {
+   "id": "2013-ac086a9219b6",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · ÖABT · Türk Dili ve Edebiyatı Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-edebiyat"
+   ],
+   "path": "exams/2013-ac086a9219b6.json",
+   "sha256": "aac0611eda1c5844522e4edbcaf09ef1612e5882ef627db84ff06e483340328d",
+   "bytes": 12581
+  },
+  {
+   "id": "2013-fd1ed5a9dfd7",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · ÖABT · Türkçe Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-turkce"
+   ],
+   "path": "exams/2013-fd1ed5a9dfd7.json",
+   "sha256": "d04a547808729917af8a515e0e2f37edfe96883352b1a5690d29a1acd1edaaec",
+   "bytes": 12580
+  },
+  {
+   "id": "2013-a4136f2dc017",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · ÖABT · Yabancı Dil Almanca Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-almanca"
+   ],
+   "path": "exams/2013-a4136f2dc017.json",
+   "sha256": "d5a2cf050ce7f8084aac16762d5956cf471dbed983c6a49498faafceb2826661",
+   "bytes": 12584
+  },
+  {
+   "id": "2013-f8f018e40683",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · ÖABT · Yabancı Dil Fransızca Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-diger"
+   ],
+   "path": "exams/2013-f8f018e40683.json",
+   "sha256": "0bd60a560fcf1e173047f35a09ab383bfc87e39ecbcf1b2f8f7d8c8a94d9ee57",
+   "bytes": 12841
+  },
+  {
+   "id": "2013-ef9d4f826cf4",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · ÖABT · Yabancı Dil İngilizce Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ingilizce"
+   ],
+   "path": "exams/2013-ef9d4f826cf4.json",
+   "sha256": "bf5ae2afb8083a6933052406069c126b4f9411e505d54eeb89ac654df2b593c4",
+   "bytes": 12826
+  },
+  {
+   "id": "2013-cf4fad640077",
+   "year": 2013,
+   "title": "2013 KPSS Lisans · ÖABT · İlköğretim Matematik Öğretmenliği",
+   "level": "lisans",
+   "kind": "oabt",
+   "publication": "full",
+   "questionCount": 50,
+   "solvedCount": 0,
+   "areas": [
+    "oabt-ilkogretim-matematik"
+   ],
+   "path": "exams/2013-cf4fad640077.json",
+   "sha256": "c8dea25f5c27ce766b4444327dbc18f0919e60f19c69f7b38cb8c0e81ba47205",
+   "bytes": 12634
+  },
+  {
+   "id": "2012-aec9bec98d99",
+   "year": 2012,
+   "title": "2012 KPSS Lisans · A Grubu Alan Bilgisi · 2012-KPSS LİSANS SINAV TARİHİ: 7-8 Temmuz 2012 Cumartesi Sabah Oturumu Genel Yetenek-Genel Kültür",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 200,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi",
+    "istatistik",
+    "kamu-yonetimi",
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2012-aec9bec98d99.json",
+   "sha256": "9940876f8c864f1106d4591ea6f47ecf89c941b95569d1b1314b5180ca781793",
+   "bytes": 50130
+  },
+  {
+   "id": "2012-62980e569ae7",
+   "year": 2012,
+   "title": "2012 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk-İktisat-İşletme-Maliye-Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 200,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "maliye",
+    "muhasebe"
+   ],
+   "path": "exams/2012-62980e569ae7.json",
+   "sha256": "05131327de91dcdcb31127aa05de60613541ada2155bd440c4041f1a634e05d2",
+   "bytes": 49129
+  },
+  {
+   "id": "2012-da4da2140930",
+   "year": 2012,
+   "title": "2012 KPSS Lisans · Eğitim Bilimleri",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2012-da4da2140930.json",
+   "sha256": "520b75ce0ccddb32ae8e22a6c9213e366636c5c834a24d96a66c919067c21f25",
+   "bytes": 29923
+  },
+  {
+   "id": "2012-c3a19dbbffe0",
+   "year": 2012,
+   "title": "2012 KPSS Ortaöğretim/Ön Lisans · Genel Yetenek-Genel Kültür · 2012-KPSS /Önlisans ve Cevap Anahtarı",
+   "level": "karma",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2012-c3a19dbbffe0.json",
+   "sha256": "0c2ad33bb4d0b45ea8cfd0ccd0d97d6e4f42b3775709e6087017f7880fefc83e",
+   "bytes": 29723
+  },
+  {
+   "id": "2012-92c331e7332d",
+   "year": 2012,
+   "title": "2012 KPSS Ortaöğretim/Ön Lisans · Genel Yetenek-Genel Kültür · 2012-KPSS /Önlisans Ön lisans ve Cevap Anahtarı",
+   "level": "karma",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2012-92c331e7332d.json",
+   "sha256": "f8ff4427587bccd43313cbf9689b9cee07c3d1701c7f7499d0e112f643638ebc",
+   "bytes": 29735
+  },
+  {
+   "id": "2012-11dc8082ec81",
+   "year": 2012,
+   "title": "2012 KPSS Lisans · Yabancı Dil · Yabancı Dil Almanca",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "full",
+   "questionCount": 60,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2012-11dc8082ec81.json",
+   "sha256": "273ab8a0ee721f907233b8bc35f4b1b9b9692f0b27ff1e99100400cac1781cbf",
+   "bytes": 18680
+  },
+  {
+   "id": "2012-cfce9c73fec1",
+   "year": 2012,
+   "title": "2012 KPSS Lisans · Yabancı Dil · Yabancı Dil Fransızca",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "full",
+   "questionCount": 60,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2012-cfce9c73fec1.json",
+   "sha256": "ff88b9c3ad9781bf3ec0e5e1ba5bf5e4f62471276251dd52c8b61e68b658fdd7",
+   "bytes": 18690
+  },
+  {
+   "id": "2012-92ae451ed655",
+   "year": 2012,
+   "title": "2012 KPSS Lisans · Yabancı Dil · Yabancı Dil İngilizce",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "full",
+   "questionCount": 60,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2012-92ae451ed655.json",
+   "sha256": "36b1b9fe99767f02bf89b0745c36703a84206051c1c8db6d08bdf59b13c7e463",
+   "bytes": 18695
+  },
+  {
+   "id": "2011-fa6894f74b26",
+   "year": 2011,
+   "title": "2011 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk-İktisat-İşletme-Maliye-Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 200,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "maliye",
+    "muhasebe"
+   ],
+   "path": "exams/2011-fa6894f74b26.json",
+   "sha256": "852f7122e5cdbf240282a75580bd78def1d5e0db25351515e7b645a2d881872d",
+   "bytes": 49751
+  },
+  {
+   "id": "2011-5b71537c6f87",
+   "year": 2011,
+   "title": "2011 KPSS Lisans · A Grubu Alan Bilgisi · Çalışma Ekonomisi ve Endüstri İlişkileri-Ekonometri-İstatistik-Kamu Yönetimi-Uluslararası İlişkiler",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 200,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi",
+    "istatistik",
+    "kamu-yonetimi",
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2011-5b71537c6f87.json",
+   "sha256": "23bfa3067a1d6971a51d673c921b37a548841d5772b28497f58a5b1267945a8e",
+   "bytes": 50058
+  },
+  {
+   "id": "2011-dfe1e5667b90",
+   "year": 2011,
+   "title": "2011 KPSS Lisans · Eğitim Bilimleri",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2011-dfe1e5667b90.json",
+   "sha256": "c8c44a820fa7e00b833a67b11703e275373f30ff389932ea246d102784291ac3",
+   "bytes": 30617
+  },
+  {
+   "id": "2011-437cbec0a563",
+   "year": 2011,
+   "title": "2011 KPSS Lisans · Genel Yetenek-Genel Kültür",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2011-437cbec0a563.json",
+   "sha256": "8737ad1afc926908037854db0d845df1e094ae90b83d7326ba465afe1f0ba07f",
+   "bytes": 29655
+  },
+  {
+   "id": "2011-dc7b02bda9e7",
+   "year": 2011,
+   "title": "2011 KPSS Lisans · Yabancı Dil",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "full",
+   "questionCount": 180,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2011-dc7b02bda9e7.json",
+   "sha256": "4778656bea5737cd95f1d8a375565e69d6cb61123ed910784996f994473daee6",
+   "bytes": 52335
+  },
+  {
+   "id": "2010-7ed542ee393b",
+   "year": 2010,
+   "title": "2010 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk-İktisat-İşletme-Maliye-Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 200,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "maliye",
+    "muhasebe"
+   ],
+   "path": "exams/2010-7ed542ee393b.json",
+   "sha256": "ca968c4e52cce404e909ccb84980b4438070cf379f9ee81f5b8578e82b39c336",
+   "bytes": 49275
+  },
+  {
+   "id": "2010-98d9acc27ced",
+   "year": 2010,
+   "title": "2010 KPSS Lisans · A Grubu Alan Bilgisi · Çalışma Ekonomisi ve Endüstri İlişkileri-Ekonometri-İstatistik-Kamu Yönetimi-Uluslararası İlişkiler",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 197,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi",
+    "istatistik",
+    "kamu-yonetimi",
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2010-98d9acc27ced.json",
+   "sha256": "ebd10dc71c67ab0e0bbdc519ffbd3c951de78b87bdca3881813c9a9f7aad3954",
+   "bytes": 49260
+  },
+  {
+   "id": "2010-14c0de38faf3",
+   "year": 2010,
+   "title": "2010 KPSS Lisans · Eğitim Bilimleri",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2010-14c0de38faf3.json",
+   "sha256": "95607dbff4fdfa69936b7ea769a5a79742f58cd06ce1eeee43cec573a553189a",
+   "bytes": 30808
+  },
+  {
+   "id": "2010-73edc97dbc37",
+   "year": 2010,
+   "title": "2010 KPSS Lisans · Eğitim Bilimleri",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2010-73edc97dbc37.json",
+   "sha256": "aa02e90c19b2c5de8d42de3b503248ffb47e798a9337d09061e38da2eaffde3f",
+   "bytes": 30864
+  },
+  {
+   "id": "2010-038d3c676864",
+   "year": 2010,
+   "title": "2010 KPSS Lisans · Genel Yetenek-Genel Kültür",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2010-038d3c676864.json",
+   "sha256": "54ae50f2b99f630eb23cf38a5fadd0585674ffa1e5138caac3efd0c84f702de8",
+   "bytes": 29646
+  },
+  {
+   "id": "2010-3e16fe65e254",
+   "year": 2010,
+   "title": "2010 KPSS Ortaöğretim/Ön Lisans · Genel Yetenek-Genel Kültür · Genel Yetenek ve Genel Kültür Testleri ve Cevap Anahtarları",
+   "level": "karma",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2010-3e16fe65e254.json",
+   "sha256": "f044e48b1827f4e14b1fea43da698eadc1726ee86e21da42740365ddefa7db70",
+   "bytes": 29669
+  },
+  {
+   "id": "2010-881a62196cc9",
+   "year": 2010,
+   "title": "2010 KPSS Ortaöğretim/Ön Lisans · Genel Yetenek-Genel Kültür · Genel Yetenek ve Genel Kültür Testleri ve Cevap Anahtarları",
+   "level": "karma",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2010-881a62196cc9.json",
+   "sha256": "53b50903aa26a1443e84f59d8b9938d13a939dd3aeb3a90c0f3fe338c6ed1a66",
+   "bytes": 29904
+  },
+  {
+   "id": "2010-9482aeb55d43",
+   "year": 2010,
+   "title": "2010 KPSS Lisans · Yabancı Dil",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "full",
+   "questionCount": 180,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2010-9482aeb55d43.json",
+   "sha256": "c288b537e839cd3ef3968b47ec0f232a333289517f832692a8c9b08bb43316a7",
+   "bytes": 54998
+  },
+  {
+   "id": "2009-91dc8d1fd3ae",
+   "year": 2009,
+   "title": "2009 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk-İktisat-İşletme-Maliye-Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 200,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk",
+    "iktisat",
+    "isletme",
+    "maliye",
+    "muhasebe"
+   ],
+   "path": "exams/2009-91dc8d1fd3ae.json",
+   "sha256": "b8eef14347ebc858a51cd24717751ddc897877f0aa114d1e1022e00f80e125ce",
+   "bytes": 49854
+  },
+  {
+   "id": "2009-4c820ced39a6",
+   "year": 2009,
+   "title": "2009 KPSS Lisans · A Grubu Alan Bilgisi · Çalışma Ekonomisi ve Endüstri İlişkileri-Ekonometri-İstatistik-Kamu Yönetimi-Uluslararası İlişkiler",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 196,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi",
+    "istatistik",
+    "kamu-yonetimi",
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2009-4c820ced39a6.json",
+   "sha256": "b2031643eac3da107990f63098be976cbb395b5575dc41a858eb70b13cff57c5",
+   "bytes": 49752
+  },
+  {
+   "id": "2009-efa5ded712ca",
+   "year": 2009,
+   "title": "2009 KPSS Lisans · Eğitim Bilimleri",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2009-efa5ded712ca.json",
+   "sha256": "86602b436683e20bf208deb99bb538c8903efcd7b1bcb963be5570ed4f595b14",
+   "bytes": 30331
+  },
+  {
+   "id": "2009-aba51ca02838",
+   "year": 2009,
+   "title": "2009 KPSS Lisans · Genel Yetenek-Genel Kültür",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur",
+    "genel-yetenek"
+   ],
+   "path": "exams/2009-aba51ca02838.json",
+   "sha256": "f7542816fc47dcdb0c8d6c91521cbe9628452ebbeb0ede19b5877ad078eabfa0",
+   "bytes": 29674
+  },
+  {
+   "id": "2009-410b2b98c41e",
+   "year": 2009,
+   "title": "2009 KPSS Lisans · Yabancı Dil",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "full",
+   "questionCount": 180,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2009-410b2b98c41e.json",
+   "sha256": "614b2e15bfa033d625f1666b9e2bfbbe500708c4e8d2e55791887e747bca5932",
+   "bytes": 54963
+  },
+  {
+   "id": "2007-9dbdb691056e",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · A Grubu Alan Bilgisi · Ekonometri",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "istatistik"
+   ],
+   "path": "exams/2007-9dbdb691056e.json",
+   "sha256": "37d12ec22d2b0fc92ed1676783f6e81208c096c69a75ee43417435191e8fcb06",
+   "bytes": 12341
+  },
+  {
+   "id": "2007-0800c6cc2cec",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk"
+   ],
+   "path": "exams/2007-0800c6cc2cec.json",
+   "sha256": "bf8a8e4428e1248b472d3aa0723a08c9c42f911a26d34cf1e22d2fe334dcd0f3",
+   "bytes": 10133
+  },
+  {
+   "id": "2007-a19181775365",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · A Grubu Alan Bilgisi · Kamu Yönetimi",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "kamu-yonetimi"
+   ],
+   "path": "exams/2007-a19181775365.json",
+   "sha256": "7540e3d7ca17f908f0ac6aba5a60f291353d4e45109ffb2b021cee878a13872d",
+   "bytes": 10166
+  },
+  {
+   "id": "2007-621a070fcbe8",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · A Grubu Alan Bilgisi · Maliye",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "maliye"
+   ],
+   "path": "exams/2007-621a070fcbe8.json",
+   "sha256": "6d184522cb001f0cf8cea1da877fd64ecdaa3fee5cac6ed2d4e04a5beb4bc4c7",
+   "bytes": 10137
+  },
+  {
+   "id": "2007-219c0d647a11",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · A Grubu Alan Bilgisi · Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 39,
+   "solvedCount": 0,
+   "areas": [
+    "muhasebe"
+   ],
+   "path": "exams/2007-219c0d647a11.json",
+   "sha256": "00697784d86ec75b7bfa0b2ff73c7d9cfb432a9772f7797dd3a50049931d0d3e",
+   "bytes": 11237
+  },
+  {
+   "id": "2007-26f5e5b06d24",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · A Grubu Alan Bilgisi · Uluslararası İlişkiler",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2007-26f5e5b06d24.json",
+   "sha256": "15ac25601f31f546111b6140773d4a9b09231bdce7dcdeb1a73e3356f5f4ef05",
+   "bytes": 10197
+  },
+  {
+   "id": "2007-ce5ba8d370a2",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · A Grubu Alan Bilgisi · Çalışma Ekonomisi",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi"
+   ],
+   "path": "exams/2007-ce5ba8d370a2.json",
+   "sha256": "f9a321eb5550c2b0c659b66d67d0a7648c692cd9ecfaea3501053fc6bdc51353",
+   "bytes": 10214
+  },
+  {
+   "id": "2007-02d8ddce30ef",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · A Grubu Alan Bilgisi · İktisat",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "iktisat"
+   ],
+   "path": "exams/2007-02d8ddce30ef.json",
+   "sha256": "5b06da50449d0ece622de2b810c1da1592cea9163854528ab8bc7e8ad277d99e",
+   "bytes": 10148
+  },
+  {
+   "id": "2007-916327f99632",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · A Grubu Alan Bilgisi · İstatistik",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 39,
+   "solvedCount": 0,
+   "areas": [
+    "istatistik"
+   ],
+   "path": "exams/2007-916327f99632.json",
+   "sha256": "443ef7009af7880ee15935ad698a578bc867c7cab63cfb54c2db3ade2d202fab",
+   "bytes": 9921
+  },
+  {
+   "id": "2007-dd62cb780779",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · A Grubu Alan Bilgisi · İşletme",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "isletme"
+   ],
+   "path": "exams/2007-dd62cb780779.json",
+   "sha256": "9a068471825ca3a3bd309ae57c4d5bbf4bdda92036e65115d91c69ff0c57f6f8",
+   "bytes": 10147
+  },
+  {
+   "id": "2007-e9bf4a745663",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · Eğitim Bilimleri",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2007-e9bf4a745663.json",
+   "sha256": "851c4aa76104b6fa337cb83980582ebd02eea9237bc7d9b0ee4e03d1d9afe07e",
+   "bytes": 29844
+  },
+  {
+   "id": "2007-53a25cdec7a0",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · Genel Yetenek-Genel Kültür",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 60,
+   "solvedCount": 0,
+   "areas": [
+    "genel-yetenek"
+   ],
+   "path": "exams/2007-53a25cdec7a0.json",
+   "sha256": "2788d8ed9457244bb2d94e59977cd929e552b44e472eab92dc63608b373ba2c1",
+   "bytes": 15220
+  },
+  {
+   "id": "2007-93b7e45001ad",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · Genel Yetenek-Genel Kültür",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 60,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur"
+   ],
+   "path": "exams/2007-93b7e45001ad.json",
+   "sha256": "9ccc67fa25c6d285c630f2e82d7574756027039c9e39b9f7c9383cd944bafeae",
+   "bytes": 14988
+  },
+  {
+   "id": "2007-7a97aa73aadd",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · Yabancı Dil · Almanca",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "full",
+   "questionCount": 60,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2007-7a97aa73aadd.json",
+   "sha256": "d909149b17add50ae5ab05cc19b72a390bafbc2e8c5168a96cfcc7013a759984",
+   "bytes": 18613
+  },
+  {
+   "id": "2007-9de7960fa264",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · Yabancı Dil · Fransızca",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "full",
+   "questionCount": 60,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2007-9de7960fa264.json",
+   "sha256": "386c7d788dc14dc9ace74fd8afddd11458739ee6df8dead965ae1306861f8545",
+   "bytes": 18621
+  },
+  {
+   "id": "2007-395d542d3129",
+   "year": 2007,
+   "title": "2007 KPSS Lisans · Yabancı Dil · İngilizce",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "full",
+   "questionCount": 60,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2007-395d542d3129.json",
+   "sha256": "52fb5dbe69b376dbdc73f144137bec67ea0d1489536bfa53b6b2dca783485ff0",
+   "bytes": 18619
+  },
+  {
+   "id": "2006-ae6d297a4db3",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · A Grubu Alan Bilgisi · Ekonometri",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "istatistik"
+   ],
+   "path": "exams/2006-ae6d297a4db3.json",
+   "sha256": "085543631982606e6cdd0dd2f66a5e4be687150ffc5293940999b9b1ff57819b",
+   "bytes": 11251
+  },
+  {
+   "id": "2006-911e8b17ef1c",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · A Grubu Alan Bilgisi · Hukuk",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "hukuk"
+   ],
+   "path": "exams/2006-911e8b17ef1c.json",
+   "sha256": "cc7b75a98afe524146a64b76f4225f8ee30dcee60e0671420b1873a14a6134a5",
+   "bytes": 10132
+  },
+  {
+   "id": "2006-f60d967362b7",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · A Grubu Alan Bilgisi · Kamu Yönetimi",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "kamu-yonetimi"
+   ],
+   "path": "exams/2006-f60d967362b7.json",
+   "sha256": "871c7515ececea014ee09e00b132d6012740c71b3be8bbf3eb059b9e4b01695f",
+   "bytes": 10163
+  },
+  {
+   "id": "2006-82812155be2b",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · A Grubu Alan Bilgisi · Maliye",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "maliye"
+   ],
+   "path": "exams/2006-82812155be2b.json",
+   "sha256": "7a17ca943309dce88e9f421220301877bba5f3d2571148cf14d7feb8b0f90d00",
+   "bytes": 10136
+  },
+  {
+   "id": "2006-d33737f907dc",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · A Grubu Alan Bilgisi · Muhasebe",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "muhasebe"
+   ],
+   "path": "exams/2006-d33737f907dc.json",
+   "sha256": "144aadd1bf6fad09be0ef758072d2a5909393b392fc021ea195b9d33545f985a",
+   "bytes": 11388
+  },
+  {
+   "id": "2006-407fce082e36",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · A Grubu Alan Bilgisi · Uluslararası İlişkiler",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "uluslararasi-iliskiler"
+   ],
+   "path": "exams/2006-407fce082e36.json",
+   "sha256": "2d10a28392863a76b742a6316a6932185622675617c865622e2b18e6e848aab3",
+   "bytes": 10194
+  },
+  {
+   "id": "2006-6495c3e858e9",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · A Grubu Alan Bilgisi · Çalışma Ekonomisi",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "calisma-ekonomisi"
+   ],
+   "path": "exams/2006-6495c3e858e9.json",
+   "sha256": "0371ea9c57b27d6604f67fc653d4044f0225c403851cfccda90c917955e19365",
+   "bytes": 10210
+  },
+  {
+   "id": "2006-3d8df6fddf06",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · A Grubu Alan Bilgisi · İktisat",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "iktisat"
+   ],
+   "path": "exams/2006-3d8df6fddf06.json",
+   "sha256": "03335b3687072cfaa84c0ab5c69e4b37d97fcac5752c458f8d6f8c8d1458a460",
+   "bytes": 10148
+  },
+  {
+   "id": "2006-43bba87d208a",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · A Grubu Alan Bilgisi · İstatistik",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 39,
+   "solvedCount": 0,
+   "areas": [
+    "istatistik"
+   ],
+   "path": "exams/2006-43bba87d208a.json",
+   "sha256": "6ebff0c722193520a4796091584aa6d5f26e4b3dc222a9cac80aec9c81e42798",
+   "bytes": 9919
+  },
+  {
+   "id": "2006-0135415f4405",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · A Grubu Alan Bilgisi · İşletme",
+   "level": "lisans",
+   "kind": "alan",
+   "publication": "full",
+   "questionCount": 40,
+   "solvedCount": 0,
+   "areas": [
+    "isletme"
+   ],
+   "path": "exams/2006-0135415f4405.json",
+   "sha256": "1a39e9c180cdcf5bac71ac04ee47e3d1401201eb34e6ce0b88625d3e86fad474",
+   "bytes": 10146
+  },
+  {
+   "id": "2006-cc1b8e3d5d41",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · Eğitim Bilimleri",
+   "level": "lisans",
+   "kind": "eb",
+   "publication": "full",
+   "questionCount": 120,
+   "solvedCount": 0,
+   "areas": [
+    "egitim-bilimleri"
+   ],
+   "path": "exams/2006-cc1b8e3d5d41.json",
+   "sha256": "85563725b3f26f9c5a2eb8e31d6da277d43984c3b5afff0cd4ae648cd3690109",
+   "bytes": 29612
+  },
+  {
+   "id": "2006-1b990796df6c",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · Genel Yetenek-Genel Kültür",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 59,
+   "solvedCount": 0,
+   "areas": [
+    "genel-yetenek"
+   ],
+   "path": "exams/2006-1b990796df6c.json",
+   "sha256": "3374f039c3397c64b4c1502bf00a487abe63e7143a54da90da5da3c4152be2f0",
+   "bytes": 14745
+  },
+  {
+   "id": "2006-fb336ba362d2",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · Genel Yetenek-Genel Kültür",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 60,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur"
+   ],
+   "path": "exams/2006-fb336ba362d2.json",
+   "sha256": "b29f7ebe5cd43aa516e7508eacf60732a32b0285cbb1f163f9c6dc07c83e7968",
+   "bytes": 14984
+  },
+  {
+   "id": "2006-753a4bef90fd",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · Genel Yetenek-Genel Kültür · Genel Kültür Testi",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 75,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur"
+   ],
+   "path": "exams/2006-753a4bef90fd.json",
+   "sha256": "6ef20da21426c387d3787bececa4e5854c0e67e8998b56835a013db8413c3984",
+   "bytes": 18568
+  },
+  {
+   "id": "2006-b6442616afde",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · Genel Yetenek-Genel Kültür · Genel Kültür Testi",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 75,
+   "solvedCount": 0,
+   "areas": [
+    "genel-kultur"
+   ],
+   "path": "exams/2006-b6442616afde.json",
+   "sha256": "d51d0adc43a1e9bb4edec9cce4e47d12247a140ac2693ad06887ac52c3c78a54",
+   "bytes": 18563
+  },
+  {
+   "id": "2006-8bec0753164f",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · Genel Yetenek-Genel Kültür · Genel Yetenek Testi",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 74,
+   "solvedCount": 0,
+   "areas": [
+    "genel-yetenek"
+   ],
+   "path": "exams/2006-8bec0753164f.json",
+   "sha256": "286a28a3e372612f75f96d88a9bedccd02861a3c0449df51af1651fdcd182e32",
+   "bytes": 18330
+  },
+  {
+   "id": "2006-dc484f2fdc1b",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · Genel Yetenek-Genel Kültür · Genel Yetenek Testi",
+   "level": "lisans",
+   "kind": "gygk",
+   "publication": "full",
+   "questionCount": 75,
+   "solvedCount": 0,
+   "areas": [
+    "genel-yetenek"
+   ],
+   "path": "exams/2006-dc484f2fdc1b.json",
+   "sha256": "09820a48a67e5502781a9ca8a71d4d25409413869c67e6b91fee239a9119a2c2",
+   "bytes": 18572
+  },
+  {
+   "id": "2006-f3b8a3342afd",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · Yabancı Dil · Almanca",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "full",
+   "questionCount": 60,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2006-f3b8a3342afd.json",
+   "sha256": "aeeddc3393ccd2df6930721f06a522c9242c797f9959ce3dfdcb11481ccbb058",
+   "bytes": 18615
+  },
+  {
+   "id": "2006-7e51edfb757e",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · Yabancı Dil · Fransızca",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "full",
+   "questionCount": 60,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2006-7e51edfb757e.json",
+   "sha256": "cd952bb3f123d486a14234f94227e8a9bc209bfacf8498ee237269d01544e77d",
+   "bytes": 18620
+  },
+  {
+   "id": "2006-a8532442557e",
+   "year": 2006,
+   "title": "2006 KPSS Lisans · Yabancı Dil · İngilizce",
+   "level": "lisans",
+   "kind": "yabanci-dil",
+   "publication": "full",
+   "questionCount": 60,
+   "solvedCount": 0,
+   "areas": [
+    "yabanci-dil"
+   ],
+   "path": "exams/2006-a8532442557e.json",
+   "sha256": "698815b56f37575e1a5c4cdeacf058b6bfeb04fa01f6993a2afa05a189a4a5f4",
+   "bytes": 18622
+  }
+ ]
+}

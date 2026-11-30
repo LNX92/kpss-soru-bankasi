@@ -1,0 +1,7302 @@
+{
+ "schemaVersion": 1,
+ "importanceLevels": [
+  {
+   "level": 5,
+   "label": "Çok Sık Çıkar",
+   "color": "#C62828"
+  },
+  {
+   "level": 4,
+   "label": "Sık Çıkar",
+   "color": "#EF6C00"
+  },
+  {
+   "level": 3,
+   "label": "Orta",
+   "color": "#F9A825"
+  },
+  {
+   "level": 2,
+   "label": "Az Çıkar",
+   "color": "#558B2F"
+  },
+  {
+   "level": 1,
+   "label": "Nadir Çıkar",
+   "color": "#1565C0"
+  },
+  {
+   "level": 0,
+   "label": "Hiç Çıkmadı",
+   "color": "#757575"
+  }
+ ],
+ "areas": [
+  {
+   "id": "genel-yetenek",
+   "name": "Genel Yetenek"
+  },
+  {
+   "id": "genel-kultur",
+   "name": "Genel Kültür"
+  },
+  {
+   "id": "egitim-bilimleri",
+   "name": "Eğitim Bilimleri"
+  },
+  {
+   "id": "alan-bilgisi",
+   "name": "A Grubu Alan Bilgisi"
+  },
+  {
+   "id": "oabt",
+   "name": "Öğretmenlik Alan Bilgisi (ÖABT)"
+  },
+  {
+   "id": "dhbt",
+   "name": "Din Hizmetleri Alan Bilgisi (DHBT)"
+  },
+  {
+   "id": "yabanci-dil",
+   "name": "Yabancı Dil"
+  },
+  {
+   "id": "calisma-ekonomisi",
+   "name": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "hukuk",
+   "name": "Hukuk",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "iktisat",
+   "name": "İktisat",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "isletme",
+   "name": "İşletme",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "istatistik",
+   "name": "İstatistik",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "kamu-yonetimi",
+   "name": "Kamu Yönetimi",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "maliye",
+   "name": "Maliye",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "muhasebe",
+   "name": "Muhasebe",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "oabt-almanca",
+   "name": "Yabancı Dil (Almanca) Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-beden",
+   "name": "Beden Eğitimi Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-biyoloji",
+   "name": "Biyoloji Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-cografya",
+   "name": "Coğrafya Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-diger",
+   "name": "Diğer ÖABT Branşları",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-din",
+   "name": "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-edebiyat",
+   "name": "Türk Dili ve Edebiyatı Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-fen",
+   "name": "Fen Bilimleri Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-fizik",
+   "name": "Fizik Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-ilkogretim-matematik",
+   "name": "İlköğretim Matematik Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-imam-hatip",
+   "name": "İmam-Hatip Lisesi Meslek Dersleri Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-ingilizce",
+   "name": "Yabancı Dil (İngilizce) Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-kimya",
+   "name": "Kimya Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-lise-matematik",
+   "name": "Matematik (Lise) Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-okul-oncesi",
+   "name": "Okul Öncesi Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-rehberlik",
+   "name": "Rehber Öğretmen (PDR)",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-sinif",
+   "name": "Sınıf Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-sosyal",
+   "name": "Sosyal Bilgiler Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-tarih",
+   "name": "Tarih Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-turkce",
+   "name": "Türkçe Öğretmenliği",
+   "group": "oabt"
+  },
+  {
+   "id": "uluslararasi-iliskiler",
+   "name": "Uluslararası İlişkiler",
+   "group": "alan-bilgisi"
+  }
+ ],
+ "subjects": [
+  {
+   "id": "turkce",
+   "name": "Türkçe",
+   "area": "genel-yetenek"
+  },
+  {
+   "id": "matematik",
+   "name": "Matematik",
+   "area": "genel-yetenek"
+  },
+  {
+   "id": "geometri",
+   "name": "Geometri",
+   "area": "genel-yetenek"
+  },
+  {
+   "id": "tarih",
+   "name": "Tarih",
+   "area": "genel-kultur"
+  },
+  {
+   "id": "cografya",
+   "name": "Coğrafya",
+   "area": "genel-kultur"
+  },
+  {
+   "id": "vatandaslik",
+   "name": "Vatandaşlık",
+   "area": "genel-kultur"
+  },
+  {
+   "id": "guncel",
+   "name": "Güncel Bilgiler",
+   "area": "genel-kultur"
+  },
+  {
+   "id": "gelisim",
+   "name": "Gelişim Psikolojisi",
+   "area": "egitim-bilimleri"
+  },
+  {
+   "id": "ogrenme",
+   "name": "Öğrenme Psikolojisi",
+   "area": "egitim-bilimleri"
+  },
+  {
+   "id": "ogretim-yontemleri",
+   "name": "Öğretim İlke ve Yöntemleri",
+   "area": "egitim-bilimleri"
+  },
+  {
+   "id": "program-gelistirme",
+   "name": "Program Geliştirme",
+   "area": "egitim-bilimleri"
+  },
+  {
+   "id": "olcme-degerlendirme",
+   "name": "Ölçme ve Değerlendirme",
+   "area": "egitim-bilimleri"
+  },
+  {
+   "id": "rehberlik",
+   "name": "Rehberlik ve Psikolojik Danışma",
+   "area": "egitim-bilimleri"
+  },
+  {
+   "id": "sinif-yonetimi",
+   "name": "Sınıf Yönetimi",
+   "area": "egitim-bilimleri"
+  },
+  {
+   "id": "hukuk",
+   "name": "Hukuk",
+   "area": "hukuk",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "iktisat",
+   "name": "İktisat",
+   "area": "iktisat",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "maliye",
+   "name": "Maliye",
+   "area": "maliye",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "muhasebe",
+   "name": "Muhasebe",
+   "area": "muhasebe",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "isletme",
+   "name": "İşletme",
+   "area": "isletme",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "calisma-ekonomisi",
+   "name": "Çalışma Ekonomisi ve Endüstri İlişkileri",
+   "area": "calisma-ekonomisi",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "istatistik",
+   "name": "İstatistik",
+   "area": "istatistik",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "kamu-yonetimi",
+   "name": "Kamu Yönetimi",
+   "area": "kamu-yonetimi",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "uluslararasi-iliskiler",
+   "name": "Uluslararası İlişkiler",
+   "area": "uluslararasi-iliskiler",
+   "group": "alan-bilgisi"
+  },
+  {
+   "id": "dhbt",
+   "name": "Din Hizmetleri Alan Bilgisi",
+   "area": "dhbt"
+  },
+  {
+   "id": "yabanci-dil",
+   "name": "Yabancı Dil",
+   "area": "yabanci-dil"
+  },
+  {
+   "id": "oabt-turkce",
+   "name": "Türkçe Öğretmenliği",
+   "area": "oabt-turkce",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-ilkogretim-matematik",
+   "name": "İlköğretim Matematik Öğretmenliği",
+   "area": "oabt-ilkogretim-matematik",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-fen",
+   "name": "Fen Bilimleri Öğretmenliği",
+   "area": "oabt-fen",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-sosyal",
+   "name": "Sosyal Bilgiler Öğretmenliği",
+   "area": "oabt-sosyal",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-edebiyat",
+   "name": "Türk Dili ve Edebiyatı Öğretmenliği",
+   "area": "oabt-edebiyat",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-tarih",
+   "name": "Tarih Öğretmenliği",
+   "area": "oabt-tarih",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-cografya",
+   "name": "Coğrafya Öğretmenliği",
+   "area": "oabt-cografya",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-lise-matematik",
+   "name": "Matematik (Lise) Öğretmenliği",
+   "area": "oabt-lise-matematik",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-fizik",
+   "name": "Fizik Öğretmenliği",
+   "area": "oabt-fizik",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-kimya",
+   "name": "Kimya Öğretmenliği",
+   "area": "oabt-kimya",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-biyoloji",
+   "name": "Biyoloji Öğretmenliği",
+   "area": "oabt-biyoloji",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-din",
+   "name": "Din Kültürü ve Ahlak Bilgisi Öğretmenliği",
+   "area": "oabt-din",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-ingilizce",
+   "name": "Yabancı Dil (İngilizce) Öğretmenliği",
+   "area": "oabt-ingilizce",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-almanca",
+   "name": "Yabancı Dil (Almanca) Öğretmenliği",
+   "area": "oabt-almanca",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-rehberlik",
+   "name": "Rehber Öğretmen (PDR)",
+   "area": "oabt-rehberlik",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-sinif",
+   "name": "Sınıf Öğretmenliği",
+   "area": "oabt-sinif",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-okul-oncesi",
+   "name": "Okul Öncesi Öğretmenliği",
+   "area": "oabt-okul-oncesi",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-beden",
+   "name": "Beden Eğitimi Öğretmenliği",
+   "area": "oabt-beden",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-imam-hatip",
+   "name": "İmam-Hatip Lisesi Meslek Dersleri Öğretmenliği",
+   "area": "oabt-imam-hatip",
+   "group": "oabt"
+  },
+  {
+   "id": "oabt-diger",
+   "name": "Diğer ÖABT Branşları",
+   "area": "oabt-diger",
+   "group": "oabt"
+  }
+ ],
+ "topics": [
+  {
+   "id": "turkce.sozcukte-anlam",
+   "subject": "turkce",
+   "name": "Sözcükte Anlam",
+   "stats": {
+    "total": 2,
+    "examsSeen": 2,
+    "avgPerFullExam": 0.0,
+    "share": 0.0036,
+    "firstSeen": 2014,
+    "lastSeen": 2014,
+    "years": [
+     2014
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,0 soru; son görülme 2014."
+   }
+  },
+  {
+   "id": "turkce.cumlede-anlam",
+   "subject": "turkce",
+   "name": "Cümlede Anlam",
+   "stats": {
+    "total": 5,
+    "examsSeen": 3,
+    "avgPerFullExam": 0.07,
+    "share": 0.008,
+    "firstSeen": 2014,
+    "lastSeen": 2016,
+    "years": [
+     2014,
+     2015,
+     2016
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,1 soru; son görülme 2016."
+   }
+  },
+  {
+   "id": "turkce.paragraf",
+   "subject": "turkce",
+   "name": "Paragrafta Anlam",
+   "stats": {
+    "total": 3,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.2,
+    "share": 0.0024,
+    "firstSeen": 2016,
+    "lastSeen": 2016,
+    "years": [
+     2016
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,2 soru; son görülme 2016."
+   }
+  },
+  {
+   "id": "turkce.paragraf-yapisi",
+   "subject": "turkce",
+   "name": "Paragraf Yapısı (akış, ekleme, bölme)",
+   "stats": {
+    "total": 5,
+    "examsSeen": 3,
+    "avgPerFullExam": 0.2,
+    "share": 0.006,
+    "firstSeen": 2014,
+    "lastSeen": 2016,
+    "years": [
+     2014,
+     2015,
+     2016
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,2 soru; son görülme 2016."
+   }
+  },
+  {
+   "id": "turkce.ses-bilgisi",
+   "subject": "turkce",
+   "name": "Ses Bilgisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "turkce.yazim-kurallari",
+   "subject": "turkce",
+   "name": "Yazım Kuralları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "turkce.noktalama",
+   "subject": "turkce",
+   "name": "Noktalama İşaretleri",
+   "stats": {
+    "total": 1,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.07,
+    "share": 0.0008,
+    "firstSeen": 2016,
+    "lastSeen": 2016,
+    "years": [
+     2016
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,1 soru; son görülme 2016."
+   }
+  },
+  {
+   "id": "turkce.yapi-bilgisi",
+   "subject": "turkce",
+   "name": "Sözcükte Yapı (kök, ek)",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "turkce.sozcuk-turleri",
+   "subject": "turkce",
+   "name": "Sözcük Türleri",
+   "stats": {
+    "total": 2,
+    "examsSeen": 2,
+    "avgPerFullExam": 0.0,
+    "share": 0.0036,
+    "firstSeen": 2014,
+    "lastSeen": 2014,
+    "years": [
+     2014
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,0 soru; son görülme 2014."
+   }
+  },
+  {
+   "id": "turkce.fiiller",
+   "subject": "turkce",
+   "name": "Fiiller, Ek Fiil ve Fiilimsiler",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "turkce.cumlenin-ogeleri",
+   "subject": "turkce",
+   "name": "Cümlenin Ögeleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "turkce.cumle-turleri",
+   "subject": "turkce",
+   "name": "Cümle Türleri",
+   "stats": {
+    "total": 1,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.0,
+    "share": 0.0018,
+    "firstSeen": 2014,
+    "lastSeen": 2014,
+    "years": [
+     2014
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,0 soru; son görülme 2014."
+   }
+  },
+  {
+   "id": "turkce.anlatim-bozuklugu",
+   "subject": "turkce",
+   "name": "Anlatım Bozuklukları",
+   "stats": {
+    "total": 1,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.0,
+    "share": 0.0018,
+    "firstSeen": 2014,
+    "lastSeen": 2014,
+    "years": [
+     2014
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,0 soru; son görülme 2014."
+   }
+  },
+  {
+   "id": "turkce.sozel-mantik",
+   "subject": "turkce",
+   "name": "Sözel Mantık",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "turkce.diger",
+   "subject": "turkce",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "matematik.temel-kavramlar",
+   "subject": "matematik",
+   "name": "Temel Kavramlar ve Sayılar",
+   "stats": {
+    "total": 2,
+    "examsSeen": 2,
+    "avgPerFullExam": 0.07,
+    "share": 0.0026,
+    "firstSeen": 2013,
+    "lastSeen": 2014,
+    "years": [
+     2013,
+     2014
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,1 soru; son görülme 2014."
+   }
+  },
+  {
+   "id": "matematik.basamak-analizi",
+   "subject": "matematik",
+   "name": "Sayı Basamakları",
+   "stats": {
+    "total": 1,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.0,
+    "share": 0.0018,
+    "firstSeen": 2015,
+    "lastSeen": 2015,
+    "years": [
+     2015
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,0 soru; son görülme 2015."
+   }
+  },
+  {
+   "id": "matematik.bolme-bolunebilme",
+   "subject": "matematik",
+   "name": "Bölme ve Bölünebilme",
+   "stats": {
+    "total": 1,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.07,
+    "share": 0.0008,
+    "firstSeen": 2013,
+    "lastSeen": 2013,
+    "years": [
+     2013
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,1 soru; son görülme 2013."
+   }
+  },
+  {
+   "id": "matematik.ebob-ekok",
+   "subject": "matematik",
+   "name": "EBOB – EKOK",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "matematik.rasyonel-ondalik",
+   "subject": "matematik",
+   "name": "Rasyonel ve Ondalık Sayılar",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "matematik.basit-esitsizlik",
+   "subject": "matematik",
+   "name": "Basit Eşitsizlikler ve Mutlak Değer",
+   "stats": {
+    "total": 4,
+    "examsSeen": 3,
+    "avgPerFullExam": 0.13,
+    "share": 0.0052,
+    "firstSeen": 2013,
+    "lastSeen": 2014,
+    "years": [
+     2013,
+     2014
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,1 soru; son görülme 2014."
+   }
+  },
+  {
+   "id": "matematik.uslu-koklu",
+   "subject": "matematik",
+   "name": "Üslü ve Köklü Sayılar",
+   "stats": {
+    "total": 4,
+    "examsSeen": 3,
+    "avgPerFullExam": 0.13,
+    "share": 0.0052,
+    "firstSeen": 2013,
+    "lastSeen": 2014,
+    "years": [
+     2013,
+     2014
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,1 soru; son görülme 2014."
+   }
+  },
+  {
+   "id": "matematik.carpanlara-ayirma",
+   "subject": "matematik",
+   "name": "Çarpanlara Ayırma ve Özdeşlikler",
+   "stats": {
+    "total": 1,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.07,
+    "share": 0.0008,
+    "firstSeen": 2013,
+    "lastSeen": 2013,
+    "years": [
+     2013
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,1 soru; son görülme 2013."
+   }
+  },
+  {
+   "id": "matematik.oran-oranti",
+   "subject": "matematik",
+   "name": "Oran – Orantı",
+   "stats": {
+    "total": 1,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.07,
+    "share": 0.0008,
+    "firstSeen": 2013,
+    "lastSeen": 2013,
+    "years": [
+     2013
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,1 soru; son görülme 2013."
+   }
+  },
+  {
+   "id": "matematik.denklem-cozme",
+   "subject": "matematik",
+   "name": "Denklem Çözme",
+   "stats": {
+    "total": 3,
+    "examsSeen": 3,
+    "avgPerFullExam": 0.07,
+    "share": 0.0044,
+    "firstSeen": 2013,
+    "lastSeen": 2015,
+    "years": [
+     2013,
+     2014,
+     2015
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,1 soru; son görülme 2015."
+   }
+  },
+  {
+   "id": "matematik.sayi-kesir-problemleri",
+   "subject": "matematik",
+   "name": "Sayı ve Kesir Problemleri",
+   "stats": {
+    "total": 2,
+    "examsSeen": 2,
+    "avgPerFullExam": 0.07,
+    "share": 0.0026,
+    "firstSeen": 2013,
+    "lastSeen": 2014,
+    "years": [
+     2013,
+     2014
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,1 soru; son görülme 2014."
+   }
+  },
+  {
+   "id": "matematik.yas-problemleri",
+   "subject": "matematik",
+   "name": "Yaş Problemleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "matematik.isci-havuz-problemleri",
+   "subject": "matematik",
+   "name": "İşçi ve Havuz Problemleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "matematik.hareket-problemleri",
+   "subject": "matematik",
+   "name": "Hareket Problemleri",
+   "stats": {
+    "total": 1,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.0,
+    "share": 0.0018,
+    "firstSeen": 2014,
+    "lastSeen": 2014,
+    "years": [
+     2014
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,0 soru; son görülme 2014."
+   }
+  },
+  {
+   "id": "matematik.yuzde-kar-zarar-faiz",
+   "subject": "matematik",
+   "name": "Yüzde, Kâr – Zarar, Faiz",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "matematik.karisim-problemleri",
+   "subject": "matematik",
+   "name": "Karışım Problemleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "matematik.kumeler",
+   "subject": "matematik",
+   "name": "Kümeler",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "matematik.fonksiyon-islem",
+   "subject": "matematik",
+   "name": "Fonksiyonlar ve İşlem",
+   "stats": {
+    "total": 2,
+    "examsSeen": 2,
+    "avgPerFullExam": 0.07,
+    "share": 0.0026,
+    "firstSeen": 2013,
+    "lastSeen": 2015,
+    "years": [
+     2013,
+     2015
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,1 soru; son görülme 2015."
+   }
+  },
+  {
+   "id": "matematik.moduler-aritmetik",
+   "subject": "matematik",
+   "name": "Modüler Aritmetik",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "matematik.permutasyon-kombinasyon-olasilik",
+   "subject": "matematik",
+   "name": "Permütasyon, Kombinasyon, Olasılık",
+   "stats": {
+    "total": 1,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.07,
+    "share": 0.0008,
+    "firstSeen": 2013,
+    "lastSeen": 2013,
+    "years": [
+     2013
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,1 soru; son görülme 2013."
+   }
+  },
+  {
+   "id": "matematik.tablo-grafik",
+   "subject": "matematik",
+   "name": "Tablo ve Grafik Yorumlama",
+   "stats": {
+    "total": 5,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.33,
+    "share": 0.004,
+    "firstSeen": 2013,
+    "lastSeen": 2013,
+    "years": [
+     2013
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,3 soru; son görülme 2013."
+   }
+  },
+  {
+   "id": "matematik.sayisal-mantik",
+   "subject": "matematik",
+   "name": "Sayısal Mantık",
+   "stats": {
+    "total": 6,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.4,
+    "share": 0.0048,
+    "firstSeen": 2013,
+    "lastSeen": 2013,
+    "years": [
+     2013
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,4 soru; son görülme 2013."
+   }
+  },
+  {
+   "id": "matematik.diger",
+   "subject": "matematik",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "geometri.dogruda-acilar",
+   "subject": "geometri",
+   "name": "Doğruda ve Üçgende Açılar",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "geometri.ucgenler",
+   "subject": "geometri",
+   "name": "Üçgenler (benzerlik, alan, özel üçgenler)",
+   "stats": {
+    "total": 1,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.07,
+    "share": 0.0008,
+    "firstSeen": 2013,
+    "lastSeen": 2013,
+    "years": [
+     2013
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,1 soru; son görülme 2013."
+   }
+  },
+  {
+   "id": "geometri.dortgenler",
+   "subject": "geometri",
+   "name": "Dörtgenler ve Çokgenler",
+   "stats": {
+    "total": 2,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.13,
+    "share": 0.0016,
+    "firstSeen": 2013,
+    "lastSeen": 2013,
+    "years": [
+     2013
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,1 soru; son görülme 2013."
+   }
+  },
+  {
+   "id": "geometri.cember-daire",
+   "subject": "geometri",
+   "name": "Çember ve Daire",
+   "stats": {
+    "total": 1,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.0,
+    "share": 0.0018,
+    "firstSeen": 2014,
+    "lastSeen": 2014,
+    "years": [
+     2014
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,0 soru; son görülme 2014."
+   }
+  },
+  {
+   "id": "geometri.analitik-geometri",
+   "subject": "geometri",
+   "name": "Analitik Geometri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "geometri.kati-cisimler",
+   "subject": "geometri",
+   "name": "Katı Cisimler",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "geometri.diger",
+   "subject": "geometri",
+   "name": "Diğer",
+   "stats": {
+    "total": 2,
+    "examsSeen": 1,
+    "avgPerFullExam": 0.13,
+    "share": 0.0016,
+    "firstSeen": 2013,
+    "lastSeen": 2013,
+    "years": [
+     2013
+    ]
+   },
+   "importance": {
+    "level": 1,
+    "label": "Nadir Çıkar",
+    "note": "Tam yayımlanan sınavlarda ortalama 0,1 soru; son görülme 2013."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "tarih.islamiyet-oncesi-turk",
+   "subject": "tarih",
+   "name": "İslamiyet Öncesi Türk Tarihi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "tarih.ilk-turk-islam",
+   "subject": "tarih",
+   "name": "İlk Türk-İslam Devletleri ve Beylikler",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "tarih.osmanli-siyasi",
+   "subject": "tarih",
+   "name": "Osmanlı Siyasi Tarihi (Kuruluş – Dağılma)",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "tarih.osmanli-kultur-medeniyet",
+   "subject": "tarih",
+   "name": "Osmanlı Kültür ve Medeniyeti",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "tarih.osmanli-yenilesme",
+   "subject": "tarih",
+   "name": "Osmanlı'da Yenileşme ve Demokratikleşme",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "tarih.xx-yy-osmanli",
+   "subject": "tarih",
+   "name": "XX. Yüzyıl Başlarında Osmanlı (Trablusgarp, Balkan, I. Dünya Savaşı)",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "tarih.kurtulus-savasi-hazirlik",
+   "subject": "tarih",
+   "name": "Kurtuluş Savaşı Hazırlık Dönemi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "tarih.kurtulus-savasi-cepheler",
+   "subject": "tarih",
+   "name": "Kurtuluş Savaşı Cepheler ve Antlaşmalar",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "tarih.inkilaplar",
+   "subject": "tarih",
+   "name": "Atatürk İlke ve İnkılapları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "tarih.ataturk-donemi-ic-politika",
+   "subject": "tarih",
+   "name": "Atatürk Dönemi İç Politika",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "tarih.ataturk-donemi-dis-politika",
+   "subject": "tarih",
+   "name": "Atatürk Dönemi Dış Politika",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "tarih.cagdas-turk-dunya",
+   "subject": "tarih",
+   "name": "Çağdaş Türk ve Dünya Tarihi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "tarih.diger",
+   "subject": "tarih",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "cografya.cografi-konum",
+   "subject": "cografya",
+   "name": "Türkiye'nin Coğrafi Konumu",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "cografya.yer-sekilleri",
+   "subject": "cografya",
+   "name": "Yer Şekilleri ve Fiziki Özellikler",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "cografya.iklim-bitki",
+   "subject": "cografya",
+   "name": "İklim ve Bitki Örtüsü",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "cografya.toprak-su",
+   "subject": "cografya",
+   "name": "Toprak ve Su Kaynakları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "cografya.nufus-yerlesme",
+   "subject": "cografya",
+   "name": "Nüfus ve Yerleşme",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "cografya.tarim-hayvancilik",
+   "subject": "cografya",
+   "name": "Tarım ve Hayvancılık",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "cografya.maden-enerji",
+   "subject": "cografya",
+   "name": "Madenler ve Enerji Kaynakları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "cografya.sanayi-ticaret-ulasim",
+   "subject": "cografya",
+   "name": "Sanayi, Ticaret ve Ulaşım",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "cografya.turizm",
+   "subject": "cografya",
+   "name": "Turizm",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "cografya.bolgeler-cevre",
+   "subject": "cografya",
+   "name": "Bölgeler, Doğal Afetler ve Çevre",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "cografya.diger",
+   "subject": "cografya",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "vatandaslik.hukuka-giris",
+   "subject": "vatandaslik",
+   "name": "Temel Hukuk Kavramları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "vatandaslik.anayasa-hukuku-genel",
+   "subject": "vatandaslik",
+   "name": "Anayasa Hukukuna Giriş ve Türk Anayasa Tarihi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "vatandaslik.1982-anayasasi-ilkeler",
+   "subject": "vatandaslik",
+   "name": "1982 Anayasası Temel İlkeleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "vatandaslik.temel-hak-ozgurlukler",
+   "subject": "vatandaslik",
+   "name": "Temel Hak ve Ödevler",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "vatandaslik.yasama",
+   "subject": "vatandaslik",
+   "name": "Yasama",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "vatandaslik.yurutme",
+   "subject": "vatandaslik",
+   "name": "Yürütme",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "vatandaslik.yargi",
+   "subject": "vatandaslik",
+   "name": "Yargı",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "vatandaslik.idare-hukuku",
+   "subject": "vatandaslik",
+   "name": "İdare Hukuku ve İdari Yapı",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "vatandaslik.uluslararasi-kuruluslar",
+   "subject": "vatandaslik",
+   "name": "Uluslararası Kuruluşlar",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "vatandaslik.diger",
+   "subject": "vatandaslik",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "guncel.kultur-sanat",
+   "subject": "guncel",
+   "name": "Kültür, Sanat ve Edebiyat",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "guncel.bilim-teknoloji",
+   "subject": "guncel",
+   "name": "Bilim ve Teknoloji",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "guncel.ekonomi-kurumlar",
+   "subject": "guncel",
+   "name": "Ekonomi ve Kurumlar",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "guncel.spor-etkinlik",
+   "subject": "guncel",
+   "name": "Spor ve Etkinlikler",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "guncel.dunya-gundemi",
+   "subject": "guncel",
+   "name": "Türkiye ve Dünya Gündemi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "guncel.diger",
+   "subject": "guncel",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "gelisim.gelisim-ilkeleri",
+   "subject": "gelisim",
+   "name": "Gelişimin Temel Kavram ve İlkeleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "gelisim.bilissel-gelisim",
+   "subject": "gelisim",
+   "name": "Bilişsel Gelişim (Piaget, Vygotsky)",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "gelisim.kisilik-gelisimi",
+   "subject": "gelisim",
+   "name": "Kişilik ve Psikososyal Gelişim (Freud, Erikson)",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "gelisim.ahlak-gelisimi",
+   "subject": "gelisim",
+   "name": "Ahlak Gelişimi (Kohlberg)",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "gelisim.dil-bedensel-gelisim",
+   "subject": "gelisim",
+   "name": "Dil, Bedensel ve Cinsel Gelişim",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "gelisim.ergenlik",
+   "subject": "gelisim",
+   "name": "Ergenlik ve Yetişkinlik",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "gelisim.diger",
+   "subject": "gelisim",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "ogrenme.davranisci",
+   "subject": "ogrenme",
+   "name": "Davranışçı Kuramlar (klasik, edimsel koşullanma)",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "ogrenme.sosyal-ogrenme",
+   "subject": "ogrenme",
+   "name": "Sosyal Öğrenme Kuramı",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "ogrenme.bilissel-kuramlar",
+   "subject": "ogrenme",
+   "name": "Bilişsel Kuramlar ve Bilgiyi İşleme",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "ogrenme.yapilandirmaci",
+   "subject": "ogrenme",
+   "name": "Yapılandırmacılık ve Anlamlı Öğrenme",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "ogrenme.motivasyon",
+   "subject": "ogrenme",
+   "name": "Güdülenme",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "ogrenme.bellek-transfer",
+   "subject": "ogrenme",
+   "name": "Bellek, Unutma ve Transfer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "ogrenme.ogrenmeyi-etkileyen",
+   "subject": "ogrenme",
+   "name": "Öğrenmeyi Etkileyen Faktörler, Zekâ",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "ogrenme.diger",
+   "subject": "ogrenme",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "ogretim-yontemleri.temel-kavramlar",
+   "subject": "ogretim-yontemleri",
+   "name": "Temel Kavramlar ve Öğretim İlkeleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "ogretim-yontemleri.ogretim-stratejileri",
+   "subject": "ogretim-yontemleri",
+   "name": "Öğretim Stratejileri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "ogretim-yontemleri.ogretim-yontem-teknikleri",
+   "subject": "ogretim-yontemleri",
+   "name": "Öğretim Yöntem ve Teknikleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "ogretim-yontemleri.ogretim-modelleri",
+   "subject": "ogretim-yontemleri",
+   "name": "Öğretim Modelleri ve Yaklaşımları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "ogretim-yontemleri.planlama",
+   "subject": "ogretim-yontemleri",
+   "name": "Öğretimin Planlanması",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "ogretim-yontemleri.materyal-teknoloji",
+   "subject": "ogretim-yontemleri",
+   "name": "Öğretim Materyalleri ve Teknolojileri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "ogretim-yontemleri.diger",
+   "subject": "ogretim-yontemleri",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "program-gelistirme.temel-kavramlar",
+   "subject": "program-gelistirme",
+   "name": "Temel Kavramlar ve Eğitim Felsefeleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "program-gelistirme.program-ogeleri",
+   "subject": "program-gelistirme",
+   "name": "Programın Ögeleri (hedef, içerik, süreç, değerlendirme)",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "program-gelistirme.program-tasarimlari",
+   "subject": "program-gelistirme",
+   "name": "Program Tasarım Yaklaşımları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "program-gelistirme.program-degerlendirme",
+   "subject": "program-gelistirme",
+   "name": "Program Geliştirme Süreci ve Değerlendirme",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "program-gelistirme.diger",
+   "subject": "program-gelistirme",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "olcme-degerlendirme.temel-kavramlar",
+   "subject": "olcme-degerlendirme",
+   "name": "Temel Kavramlar ve Ölçek Türleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "olcme-degerlendirme.gecerlik-guvenirlik",
+   "subject": "olcme-degerlendirme",
+   "name": "Geçerlik ve Güvenirlik",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "olcme-degerlendirme.istatistik",
+   "subject": "olcme-degerlendirme",
+   "name": "Temel İstatistik ve Standart Puanlar",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "olcme-degerlendirme.madde-analizi",
+   "subject": "olcme-degerlendirme",
+   "name": "Madde Analizi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "olcme-degerlendirme.olcme-araclari",
+   "subject": "olcme-degerlendirme",
+   "name": "Ölçme Araçları ve Alternatif Değerlendirme",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "olcme-degerlendirme.degerlendirme",
+   "subject": "olcme-degerlendirme",
+   "name": "Değerlendirme ve Not Verme",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "olcme-degerlendirme.diger",
+   "subject": "olcme-degerlendirme",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "rehberlik.temel-kavramlar",
+   "subject": "rehberlik",
+   "name": "Temel Kavramlar ve İlkeler",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "rehberlik.rehberlik-turleri",
+   "subject": "rehberlik",
+   "name": "Rehberlik Türleri ve Hizmetleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "rehberlik.bireyi-tanima",
+   "subject": "rehberlik",
+   "name": "Bireyi Tanıma Teknikleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "rehberlik.kuramlar",
+   "subject": "rehberlik",
+   "name": "Psikolojik Danışma Kuramları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "rehberlik.kariyer",
+   "subject": "rehberlik",
+   "name": "Kariyer Rehberliği ve Meslek Seçimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "rehberlik.ozel-egitim",
+   "subject": "rehberlik",
+   "name": "Özel Eğitim",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "rehberlik.diger",
+   "subject": "rehberlik",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "sinif-yonetimi.modeller",
+   "subject": "sinif-yonetimi",
+   "name": "Sınıf Yönetimi Modelleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "sinif-yonetimi.fiziksel-duzen",
+   "subject": "sinif-yonetimi",
+   "name": "Sınıfın Fiziksel Düzeni ve Zaman Yönetimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "sinif-yonetimi.istenmeyen-davranis",
+   "subject": "sinif-yonetimi",
+   "name": "İstenmeyen Davranışlar ve Disiplin",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "sinif-yonetimi.iletisim",
+   "subject": "sinif-yonetimi",
+   "name": "Sınıf İçi İletişim ve Kurallar",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "sinif-yonetimi.diger",
+   "subject": "sinif-yonetimi",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "hukuk.anayasa",
+   "subject": "hukuk",
+   "name": "Anayasa Hukuku",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "hukuk.idare",
+   "subject": "hukuk",
+   "name": "İdare Hukuku",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "hukuk.idari-yargi",
+   "subject": "hukuk",
+   "name": "İdari Yargılama Hukuku",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "hukuk.ceza",
+   "subject": "hukuk",
+   "name": "Ceza Hukuku",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "hukuk.medeni",
+   "subject": "hukuk",
+   "name": "Medeni Hukuk",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "hukuk.borclar",
+   "subject": "hukuk",
+   "name": "Borçlar Hukuku",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "hukuk.ticaret",
+   "subject": "hukuk",
+   "name": "Ticaret Hukuku",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "hukuk.icra-iflas",
+   "subject": "hukuk",
+   "name": "İcra ve İflas Hukuku",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "hukuk.is-hukuku",
+   "subject": "hukuk",
+   "name": "İş Hukuku",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "hukuk.diger",
+   "subject": "hukuk",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "iktisat.mikro",
+   "subject": "iktisat",
+   "name": "Mikro İktisat",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "iktisat.makro",
+   "subject": "iktisat",
+   "name": "Makro İktisat",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "iktisat.para-banka",
+   "subject": "iktisat",
+   "name": "Para, Banka ve Kredi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "iktisat.uluslararasi-iktisat",
+   "subject": "iktisat",
+   "name": "Uluslararası İktisat",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "iktisat.buyume-kalkinma",
+   "subject": "iktisat",
+   "name": "Büyüme ve Kalkınma",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "iktisat.turkiye-ekonomisi",
+   "subject": "iktisat",
+   "name": "Türkiye Ekonomisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "iktisat.iktisadi-dusunce",
+   "subject": "iktisat",
+   "name": "İktisadi Düşünceler Tarihi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "iktisat.diger",
+   "subject": "iktisat",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "maliye.maliye-teorisi",
+   "subject": "maliye",
+   "name": "Maliye Teorisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "maliye.kamu-harcamalari",
+   "subject": "maliye",
+   "name": "Kamu Harcamaları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "maliye.kamu-gelirleri",
+   "subject": "maliye",
+   "name": "Kamu Gelirleri ve Vergi Teorisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "maliye.butce",
+   "subject": "maliye",
+   "name": "Bütçe",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "maliye.borclanma",
+   "subject": "maliye",
+   "name": "Kamu Borçlanması",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "maliye.maliye-politikasi",
+   "subject": "maliye",
+   "name": "Maliye Politikası",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "maliye.vergi-hukuku",
+   "subject": "maliye",
+   "name": "Vergi Hukuku",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "maliye.turk-vergi-sistemi",
+   "subject": "maliye",
+   "name": "Türk Vergi Sistemi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "maliye.diger",
+   "subject": "maliye",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "muhasebe.genel-muhasebe",
+   "subject": "muhasebe",
+   "name": "Genel Muhasebe",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "muhasebe.bilanco-analiz",
+   "subject": "muhasebe",
+   "name": "Mali Tablolar ve Analizi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "muhasebe.maliyet",
+   "subject": "muhasebe",
+   "name": "Maliyet Muhasebesi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "muhasebe.ticari-hesap",
+   "subject": "muhasebe",
+   "name": "Ticari Hesap",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "muhasebe.diger",
+   "subject": "muhasebe",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "isletme.genel-isletme",
+   "subject": "isletme",
+   "name": "Genel İşletme",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "isletme.yonetim-organizasyon",
+   "subject": "isletme",
+   "name": "Yönetim ve Organizasyon",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "isletme.pazarlama",
+   "subject": "isletme",
+   "name": "Pazarlama",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "isletme.uretim",
+   "subject": "isletme",
+   "name": "Üretim Yönetimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "isletme.finansal-yonetim",
+   "subject": "isletme",
+   "name": "Finansal Yönetim",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "isletme.insan-kaynaklari",
+   "subject": "isletme",
+   "name": "İnsan Kaynakları ve Örgütsel Davranış",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "isletme.diger",
+   "subject": "isletme",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "calisma-ekonomisi.calisma-ekonomisi",
+   "subject": "calisma-ekonomisi",
+   "name": "Çalışma Ekonomisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "calisma-ekonomisi.endustri-iliskileri",
+   "subject": "calisma-ekonomisi",
+   "name": "Endüstri İlişkileri ve Sendikacılık",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "calisma-ekonomisi.is-hukuku",
+   "subject": "calisma-ekonomisi",
+   "name": "İş Hukuku",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "calisma-ekonomisi.sosyal-guvenlik",
+   "subject": "calisma-ekonomisi",
+   "name": "Sosyal Güvenlik",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "calisma-ekonomisi.sosyal-politika",
+   "subject": "calisma-ekonomisi",
+   "name": "Sosyal Politika",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "calisma-ekonomisi.diger",
+   "subject": "calisma-ekonomisi",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "istatistik.tanimlayici",
+   "subject": "istatistik",
+   "name": "Tanımlayıcı İstatistik",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "istatistik.olasilik",
+   "subject": "istatistik",
+   "name": "Olasılık ve Dağılımlar",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "istatistik.ornekleme-tahmin",
+   "subject": "istatistik",
+   "name": "Örnekleme ve Tahmin",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "istatistik.hipotez",
+   "subject": "istatistik",
+   "name": "Hipotez Testleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "istatistik.regresyon",
+   "subject": "istatistik",
+   "name": "Korelasyon ve Regresyon",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "istatistik.ekonometri",
+   "subject": "istatistik",
+   "name": "Ekonometri ve Zaman Serileri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "istatistik.diger",
+   "subject": "istatistik",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "kamu-yonetimi.siyaset-bilimi",
+   "subject": "kamu-yonetimi",
+   "name": "Siyaset Bilimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "kamu-yonetimi.yonetim-bilimi",
+   "subject": "kamu-yonetimi",
+   "name": "Yönetim Bilimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "kamu-yonetimi.turk-idare-yapisi",
+   "subject": "kamu-yonetimi",
+   "name": "Türk İdare Yapısı ve Yerel Yönetimler",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "kamu-yonetimi.kentlesme-cevre",
+   "subject": "kamu-yonetimi",
+   "name": "Kentleşme ve Çevre Sorunları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "kamu-yonetimi.yonetim-hukuku",
+   "subject": "kamu-yonetimi",
+   "name": "Yönetim Hukuku",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "kamu-yonetimi.siyasi-tarih",
+   "subject": "kamu-yonetimi",
+   "name": "Türk Siyasal Hayatı",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "kamu-yonetimi.diger",
+   "subject": "kamu-yonetimi",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "uluslararasi-iliskiler.teori",
+   "subject": "uluslararasi-iliskiler",
+   "name": "Uluslararası İlişkiler Teorisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "uluslararasi-iliskiler.siyasi-tarih",
+   "subject": "uluslararasi-iliskiler",
+   "name": "Siyasi Tarih",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "uluslararasi-iliskiler.turk-dis-politikasi",
+   "subject": "uluslararasi-iliskiler",
+   "name": "Türk Dış Politikası",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "uluslararasi-iliskiler.uluslararasi-hukuk",
+   "subject": "uluslararasi-iliskiler",
+   "name": "Uluslararası Hukuk",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "uluslararasi-iliskiler.uluslararasi-orgutler",
+   "subject": "uluslararasi-iliskiler",
+   "name": "Uluslararası Örgütler ve Güncel Sorunlar",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "uluslararasi-iliskiler.diger",
+   "subject": "uluslararasi-iliskiler",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "dhbt.kuran-tecvid",
+   "subject": "dhbt",
+   "name": "Kur'an-ı Kerim ve Tecvid",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "dhbt.tefsir",
+   "subject": "dhbt",
+   "name": "Tefsir",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "dhbt.hadis",
+   "subject": "dhbt",
+   "name": "Hadis",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "dhbt.fikih",
+   "subject": "dhbt",
+   "name": "Fıkıh",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "dhbt.akaid-kelam",
+   "subject": "dhbt",
+   "name": "Akaid ve Kelam",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "dhbt.siyer",
+   "subject": "dhbt",
+   "name": "Siyer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "dhbt.islam-ahlaki",
+   "subject": "dhbt",
+   "name": "İslam Ahlakı ve Tasavvuf",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "dhbt.dinler-tarihi",
+   "subject": "dhbt",
+   "name": "Dinler Tarihi ve İslam Tarihi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "dhbt.din-hizmetleri",
+   "subject": "dhbt",
+   "name": "Din Hizmetleri ve Hitabet",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "dhbt.diger",
+   "subject": "dhbt",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "yabanci-dil.kelime",
+   "subject": "yabanci-dil",
+   "name": "Kelime Bilgisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "yabanci-dil.dilbilgisi",
+   "subject": "yabanci-dil",
+   "name": "Dil Bilgisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "yabanci-dil.cloze",
+   "subject": "yabanci-dil",
+   "name": "Boşluk Doldurma (Cloze Test)",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "yabanci-dil.cumle-tamamlama",
+   "subject": "yabanci-dil",
+   "name": "Cümle Tamamlama",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "yabanci-dil.ceviri",
+   "subject": "yabanci-dil",
+   "name": "Çeviri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "yabanci-dil.okuma",
+   "subject": "yabanci-dil",
+   "name": "Okuduğunu Anlama",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "yabanci-dil.diyalog",
+   "subject": "yabanci-dil",
+   "name": "Diyalog Tamamlama",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "yabanci-dil.anlamca-yakin",
+   "subject": "yabanci-dil",
+   "name": "Anlamca En Yakın Cümle",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "yabanci-dil.paragraf-tamamlama",
+   "subject": "yabanci-dil",
+   "name": "Paragraf Tamamlama ve Anlam Bütünlüğü",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "yabanci-dil.diger",
+   "subject": "yabanci-dil",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-turkce.dil-bilgisi",
+   "subject": "oabt-turkce",
+   "name": "Türk Dili ve Dil Bilgisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-turkce.eski-turk-edebiyati",
+   "subject": "oabt-turkce",
+   "name": "Eski Türk Edebiyatı",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-turkce.yeni-turk-edebiyati",
+   "subject": "oabt-turkce",
+   "name": "Yeni Türk Edebiyatı",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-turkce.halk-edebiyati",
+   "subject": "oabt-turkce",
+   "name": "Halk Edebiyatı",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-turkce.edebiyat-bilgi-kuram",
+   "subject": "oabt-turkce",
+   "name": "Edebiyat Bilgi ve Kuramları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-turkce.cocuk-edebiyati",
+   "subject": "oabt-turkce",
+   "name": "Çocuk Edebiyatı",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-turkce.alan-egitimi",
+   "subject": "oabt-turkce",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-turkce.diger",
+   "subject": "oabt-turkce",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-ilkogretim-matematik.analiz",
+   "subject": "oabt-ilkogretim-matematik",
+   "name": "Analiz",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-ilkogretim-matematik.cebir",
+   "subject": "oabt-ilkogretim-matematik",
+   "name": "Cebir ve Lineer Cebir",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-ilkogretim-matematik.geometri",
+   "subject": "oabt-ilkogretim-matematik",
+   "name": "Geometri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-ilkogretim-matematik.uygulamali-matematik",
+   "subject": "oabt-ilkogretim-matematik",
+   "name": "Uygulamalı Matematik (olasılık, istatistik)",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-ilkogretim-matematik.alan-egitimi",
+   "subject": "oabt-ilkogretim-matematik",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-ilkogretim-matematik.diger",
+   "subject": "oabt-ilkogretim-matematik",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-fen.fizik",
+   "subject": "oabt-fen",
+   "name": "Fizik",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-fen.kimya",
+   "subject": "oabt-fen",
+   "name": "Kimya",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-fen.biyoloji",
+   "subject": "oabt-fen",
+   "name": "Biyoloji",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-fen.yer-bilimi-astronomi",
+   "subject": "oabt-fen",
+   "name": "Yer Bilimi ve Astronomi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-fen.alan-egitimi",
+   "subject": "oabt-fen",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-fen.diger",
+   "subject": "oabt-fen",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-sosyal.tarih",
+   "subject": "oabt-sosyal",
+   "name": "Tarih",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-sosyal.cografya",
+   "subject": "oabt-sosyal",
+   "name": "Coğrafya",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-sosyal.sosyal-bilimler",
+   "subject": "oabt-sosyal",
+   "name": "Sosyal Bilimler (siyaset, ekonomi, sosyoloji)",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-sosyal.vatandaslik",
+   "subject": "oabt-sosyal",
+   "name": "Vatandaşlık ve İnsan Hakları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-sosyal.alan-egitimi",
+   "subject": "oabt-sosyal",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-sosyal.diger",
+   "subject": "oabt-sosyal",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-edebiyat.eski-turk-dili",
+   "subject": "oabt-edebiyat",
+   "name": "Eski Türk Dili ve Tarihî Lehçeler",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-edebiyat.yeni-turk-dili",
+   "subject": "oabt-edebiyat",
+   "name": "Yeni Türk Dili",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-edebiyat.eski-turk-edebiyati",
+   "subject": "oabt-edebiyat",
+   "name": "Eski Türk Edebiyatı",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-edebiyat.yeni-turk-edebiyati",
+   "subject": "oabt-edebiyat",
+   "name": "Yeni Türk Edebiyatı",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-edebiyat.halk-edebiyati",
+   "subject": "oabt-edebiyat",
+   "name": "Halk Edebiyatı",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-edebiyat.edebiyat-kuram",
+   "subject": "oabt-edebiyat",
+   "name": "Edebiyat Bilgi ve Kuramları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-edebiyat.alan-egitimi",
+   "subject": "oabt-edebiyat",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-edebiyat.diger",
+   "subject": "oabt-edebiyat",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-tarih.eskicag",
+   "subject": "oabt-tarih",
+   "name": "Eskiçağ Tarihi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-tarih.ortacag",
+   "subject": "oabt-tarih",
+   "name": "Ortaçağ Tarihi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-tarih.yenicag",
+   "subject": "oabt-tarih",
+   "name": "Yeniçağ Tarihi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-tarih.yakincag",
+   "subject": "oabt-tarih",
+   "name": "Yakınçağ Tarihi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-tarih.turk-islam",
+   "subject": "oabt-tarih",
+   "name": "Türk ve İslam Tarihi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-tarih.inkilap-tarihi",
+   "subject": "oabt-tarih",
+   "name": "İnkılap Tarihi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-tarih.cagdas",
+   "subject": "oabt-tarih",
+   "name": "Çağdaş Türk ve Dünya Tarihi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-tarih.alan-egitimi",
+   "subject": "oabt-tarih",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-tarih.diger",
+   "subject": "oabt-tarih",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-cografya.fiziki",
+   "subject": "oabt-cografya",
+   "name": "Fiziki Coğrafya",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-cografya.beseri-ekonomik",
+   "subject": "oabt-cografya",
+   "name": "Beşerî ve Ekonomik Coğrafya",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-cografya.turkiye",
+   "subject": "oabt-cografya",
+   "name": "Türkiye Coğrafyası",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-cografya.kitalar-bolgeler",
+   "subject": "oabt-cografya",
+   "name": "Kıtalar ve Bölgeler Coğrafyası",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-cografya.harita-teknik",
+   "subject": "oabt-cografya",
+   "name": "Harita Bilgisi ve Coğrafi Teknikler",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-cografya.alan-egitimi",
+   "subject": "oabt-cografya",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-cografya.diger",
+   "subject": "oabt-cografya",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-lise-matematik.analiz",
+   "subject": "oabt-lise-matematik",
+   "name": "Analiz",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-lise-matematik.cebir",
+   "subject": "oabt-lise-matematik",
+   "name": "Cebir ve Lineer Cebir",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-lise-matematik.geometri",
+   "subject": "oabt-lise-matematik",
+   "name": "Geometri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-lise-matematik.uygulamali-matematik",
+   "subject": "oabt-lise-matematik",
+   "name": "Uygulamalı Matematik",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-lise-matematik.alan-egitimi",
+   "subject": "oabt-lise-matematik",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-lise-matematik.diger",
+   "subject": "oabt-lise-matematik",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-fizik.mekanik",
+   "subject": "oabt-fizik",
+   "name": "Mekanik",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-fizik.elektrik-manyetizma",
+   "subject": "oabt-fizik",
+   "name": "Elektrik ve Manyetizma",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-fizik.optik-dalgalar",
+   "subject": "oabt-fizik",
+   "name": "Optik ve Dalgalar",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-fizik.termodinamik",
+   "subject": "oabt-fizik",
+   "name": "Termodinamik",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-fizik.modern-fizik",
+   "subject": "oabt-fizik",
+   "name": "Modern Fizik",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-fizik.alan-egitimi",
+   "subject": "oabt-fizik",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-fizik.diger",
+   "subject": "oabt-fizik",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-kimya.analitik",
+   "subject": "oabt-kimya",
+   "name": "Analitik Kimya",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-kimya.anorganik",
+   "subject": "oabt-kimya",
+   "name": "Anorganik Kimya",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-kimya.organik",
+   "subject": "oabt-kimya",
+   "name": "Organik Kimya",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-kimya.fizikokimya",
+   "subject": "oabt-kimya",
+   "name": "Fizikokimya",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-kimya.biyokimya",
+   "subject": "oabt-kimya",
+   "name": "Biyokimya",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-kimya.alan-egitimi",
+   "subject": "oabt-kimya",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-kimya.diger",
+   "subject": "oabt-kimya",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-biyoloji.hucre-molekuler",
+   "subject": "oabt-biyoloji",
+   "name": "Hücre ve Moleküler Biyoloji",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-biyoloji.bitki",
+   "subject": "oabt-biyoloji",
+   "name": "Bitki Biyolojisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-biyoloji.insan-hayvan",
+   "subject": "oabt-biyoloji",
+   "name": "İnsan ve Hayvan Biyolojisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-biyoloji.genetik-evrim",
+   "subject": "oabt-biyoloji",
+   "name": "Genetik ve Evrim",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-biyoloji.ekoloji",
+   "subject": "oabt-biyoloji",
+   "name": "Ekoloji ve Canlı Çeşitliliği",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-biyoloji.alan-egitimi",
+   "subject": "oabt-biyoloji",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-biyoloji.diger",
+   "subject": "oabt-biyoloji",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-din.kuran-tefsir",
+   "subject": "oabt-din",
+   "name": "Kur'an ve Tefsir",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-din.hadis",
+   "subject": "oabt-din",
+   "name": "Hadis",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-din.fikih",
+   "subject": "oabt-din",
+   "name": "Fıkıh",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-din.kelam-akaid",
+   "subject": "oabt-din",
+   "name": "Kelam ve Akaid",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-din.islam-tarihi",
+   "subject": "oabt-din",
+   "name": "İslam Tarihi ve Siyer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-din.dinler-tarihi",
+   "subject": "oabt-din",
+   "name": "Dinler Tarihi ve Din Felsefesi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-din.alan-egitimi",
+   "subject": "oabt-din",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-din.diger",
+   "subject": "oabt-din",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-ingilizce.dil-yeterligi",
+   "subject": "oabt-ingilizce",
+   "name": "Dil Yeterliği",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-ingilizce.dilbilim",
+   "subject": "oabt-ingilizce",
+   "name": "Dilbilim",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-ingilizce.edebiyat",
+   "subject": "oabt-ingilizce",
+   "name": "Edebiyat",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-ingilizce.alan-egitimi",
+   "subject": "oabt-ingilizce",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-ingilizce.diger",
+   "subject": "oabt-ingilizce",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-almanca.dil-yeterligi",
+   "subject": "oabt-almanca",
+   "name": "Dil Yeterliği",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-almanca.dilbilim",
+   "subject": "oabt-almanca",
+   "name": "Dilbilim",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-almanca.edebiyat",
+   "subject": "oabt-almanca",
+   "name": "Edebiyat",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-almanca.alan-egitimi",
+   "subject": "oabt-almanca",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-almanca.diger",
+   "subject": "oabt-almanca",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-rehberlik.kuramlar",
+   "subject": "oabt-rehberlik",
+   "name": "Psikolojik Danışma Kuram ve Teknikleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-rehberlik.grupla-danisma",
+   "subject": "oabt-rehberlik",
+   "name": "Grupla Psikolojik Danışma",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-rehberlik.kariyer",
+   "subject": "oabt-rehberlik",
+   "name": "Kariyer Danışmanlığı",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-rehberlik.olcme",
+   "subject": "oabt-rehberlik",
+   "name": "Bireyi Tanıma ve Ölçme",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-rehberlik.gelisim-ogrenme",
+   "subject": "oabt-rehberlik",
+   "name": "Gelişim ve Öğrenme Psikolojisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-rehberlik.psikopatoloji",
+   "subject": "oabt-rehberlik",
+   "name": "Psikopatoloji",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-rehberlik.arastirma-etik",
+   "subject": "oabt-rehberlik",
+   "name": "Araştırma Yöntemleri ve Mesleki Etik",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-rehberlik.rehberlik-programlari",
+   "subject": "oabt-rehberlik",
+   "name": "Okul Rehberlik Programları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-rehberlik.diger",
+   "subject": "oabt-rehberlik",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-sinif.turkce",
+   "subject": "oabt-sinif",
+   "name": "Türkçe ve İlk Okuma Yazma",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-sinif.matematik",
+   "subject": "oabt-sinif",
+   "name": "Matematik",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-sinif.fen",
+   "subject": "oabt-sinif",
+   "name": "Fen Bilimleri",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-sinif.sosyal",
+   "subject": "oabt-sinif",
+   "name": "Sosyal Bilgiler ve Hayat Bilgisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-sinif.sanat-muzik-beden",
+   "subject": "oabt-sinif",
+   "name": "Görsel Sanatlar, Müzik, Beden Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-sinif.cocuk-edebiyati",
+   "subject": "oabt-sinif",
+   "name": "Çocuk Edebiyatı",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-sinif.alan-egitimi",
+   "subject": "oabt-sinif",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-sinif.diger",
+   "subject": "oabt-sinif",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-okul-oncesi.gelisim",
+   "subject": "oabt-okul-oncesi",
+   "name": "Çocuk Gelişimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-okul-oncesi.egitim-yaklasimlari",
+   "subject": "oabt-okul-oncesi",
+   "name": "Okul Öncesi Eğitim Yaklaşımları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-okul-oncesi.etkinlikler",
+   "subject": "oabt-okul-oncesi",
+   "name": "Etkinlikler ve Program",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-okul-oncesi.ozel-egitim",
+   "subject": "oabt-okul-oncesi",
+   "name": "Özel Eğitim ve Çocuk Sağlığı",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-okul-oncesi.aile-cocuk-edebiyati",
+   "subject": "oabt-okul-oncesi",
+   "name": "Aile Katılımı ve Çocuk Edebiyatı",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-okul-oncesi.alan-egitimi",
+   "subject": "oabt-okul-oncesi",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-okul-oncesi.diger",
+   "subject": "oabt-okul-oncesi",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-beden.anatomi-fizyoloji",
+   "subject": "oabt-beden",
+   "name": "Anatomi ve Fizyoloji",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-beden.antrenman",
+   "subject": "oabt-beden",
+   "name": "Antrenman Bilgisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-beden.psiko-sosyal",
+   "subject": "oabt-beden",
+   "name": "Spor Psikolojisi ve Sosyolojisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-beden.motor-gelisim",
+   "subject": "oabt-beden",
+   "name": "Motor Gelişim ve Öğrenme",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-beden.spor-dallari",
+   "subject": "oabt-beden",
+   "name": "Spor Dalları",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-beden.alan-egitimi",
+   "subject": "oabt-beden",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-beden.diger",
+   "subject": "oabt-beden",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-imam-hatip.kuran-tecvid",
+   "subject": "oabt-imam-hatip",
+   "name": "Kur'an ve Tecvid",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-imam-hatip.tefsir",
+   "subject": "oabt-imam-hatip",
+   "name": "Tefsir",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-imam-hatip.hadis",
+   "subject": "oabt-imam-hatip",
+   "name": "Hadis",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-imam-hatip.fikih",
+   "subject": "oabt-imam-hatip",
+   "name": "Fıkıh",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-imam-hatip.kelam",
+   "subject": "oabt-imam-hatip",
+   "name": "Kelam ve Akaid",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-imam-hatip.islam-tarihi",
+   "subject": "oabt-imam-hatip",
+   "name": "İslam Tarihi ve Siyer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-imam-hatip.arapca",
+   "subject": "oabt-imam-hatip",
+   "name": "Arapça",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-imam-hatip.alan-egitimi",
+   "subject": "oabt-imam-hatip",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-imam-hatip.diger",
+   "subject": "oabt-imam-hatip",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  },
+  {
+   "id": "oabt-diger.alan-bilgisi",
+   "subject": "oabt-diger",
+   "name": "Alan Bilgisi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-diger.alan-egitimi",
+   "subject": "oabt-diger",
+   "name": "Alan Eğitimi",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   }
+  },
+  {
+   "id": "oabt-diger.diger",
+   "subject": "oabt-diger",
+   "name": "Diğer",
+   "stats": {
+    "total": 0,
+    "examsSeen": 0,
+    "avgPerFullExam": 0.0,
+    "share": 0.0,
+    "firstSeen": null,
+    "lastSeen": null,
+    "years": []
+   },
+   "importance": {
+    "level": 0,
+    "label": "Hiç Çıkmadı",
+    "note": "Yayımlanan ÖSYM sorularında bu konudan soru yok."
+   },
+   "catchAll": true
+  }
+ ]
+}
