@@ -1,0 +1,133 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-01",
+ "generatedAt": "2026-11-30T22:11:03Z",
+ "model": "claude-opus-5-5",
+ "questions": [
+  {
+   "id": "g-20261201-001",
+   "subject": "istatistik",
+   "topic": "istatistik.tanimlayici",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "istatistik"
+    }
+   ],
+   "passage": "Bir kırtasiyede art arda beş gün boyunca satılan hesap makinesi sayıları şöyledir:\n\n2, 4, 4, 5, 10\n\nBu veride örnek varyansı n − 1 bölenle hesaplanır; s örnek standart sapmasını gösterir. Değişim katsayısı s/X̄, Pearson asimetri katsayısı ise 3(X̄ − Medyan)/s formülüyle bulunur.",
+   "stem": "Bu veri kümesiyle ilgili aşağıdaki ifadelerden hangisi __yanlıştır__?",
+   "options": {
+    "A": "Aritmetik ortalama, medyandan büyüktür.",
+    "B": "Örnek varyansı 9'dur.",
+    "C": "Her gözleme 5 eklenirse değişim katsayısı değişmez.",
+    "D": "Pearson asimetri katsayısı 1'dir, dağılım sağa çarpıktır.",
+    "E": "Her gözlem 2 ile çarpılırsa örnek varyansı 36 olur."
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Her gözleme 5 eklendiğinde standart sapma 3 olarak kalır ama ortalama 10'a çıkar. Bu yüzden değişim katsayısı 0,6'dan 0,3'e düşer; ifade yanlıştır.",
+    "steps": [
+     "X̄ = (2 + 4 + 4 + 5 + 10)/5 = 25/5 = 5; sıralı verinin ortasındaki değer olan medyan 4'tür. Ortalama medyandan büyük olduğu için ortalamayla ilgili ifade doğrudur.",
+     "Ortalamadan sapmalar −3, −1, −1, 0, 5'tir; karelerinin toplamı 9 + 1 + 1 + 0 + 25 = 36 olur.",
+     "Örnek varyansı 36/(5 − 1) = 9 ve s = 3'tür; varyansla ilgili ifade doğrudur.",
+     "Pearson asimetri katsayısı 3(5 − 4)/3 = 1 > 0 olduğundan dağılım sağa çarpıktır; bu ifade doğrudur.",
+     "Her gözlem 2 ile çarpılınca varyans 2² katına çıkar: 4 × 9 = 36. Bu ifade de doğrudur.",
+     "Başlangıçtaki değişim katsayısı 3/5 = 0,6'dır. Her gözleme 5 eklenince s = 3 değişmez, ortalama ise 10 olur; yeni değişim katsayısı 3/10 = 0,3'tür.",
+     "Değişim katsayısı değiştiği için 'değişmez' diyen ifade yanlıştır."
+    ],
+    "tip": "Sabit eklemek ortalamayı kaydırır ama yayılımı (varyans, standart sapma) değiştirmez. Değişim katsayısı ortalamaya bölündüğü için değişir. Sabitle çarpmada ise değişim katsayısı korunur, varyans sabitin karesiyle çarpılır."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261201-002",
+   "subject": "ogretim-yontemleri",
+   "topic": "ogretim-yontemleri.materyal-teknoloji",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "eb",
+     "level": "lisans",
+     "area": "egitim-bilimleri"
+    }
+   ],
+   "passage": "Aşağıda iki öğretmenin derslerinde kullandıkları bilgisayar yazılımları anlatılmıştır.\n\nI. Öğretmen: Çarpma işlemini önceki derslerde öğrettikten sonra öğrencilerin işlem hızını ve doğruluğunu artırmak amacıyla bir yazılım kullanmaktadır. Yazılım, öğrencilere art arda çok sayıda çarpma sorusu yöneltmekte, her yanıttan hemen sonra doğru ya da yanlış olduğunu bildirmekte ve yanlış yanıtlanan soru türlerini yeniden sormaktadır. Yazılımda yeni bir konu anlatımı, puan tablosu ya da yarışma öğesi yoktur.\n\nII. Öğretmen: Sınıf ortamında yapılması tehlikeli olan bir kimyasal tepkimeyi öğrencilerin incelemesi için bir yazılım kullanmaktadır. Öğrenciler ekranda sıcaklık ve madde miktarı gibi değişkenleri kendileri ayarlamakta, bu değişikliklerin tepkimenin hızını ve sonucunu nasıl etkilediğini gerçeğe benzer bir model üzerinde gözlemlemektedir.",
+   "stem": "Bu öğretmenlerin kullandıkları yazılım türleri aşağıdakilerin hangisinde sırasıyla verilmiştir?",
+   "options": {
+    "A": "Özel ders - Benzetim",
+    "B": "Eğitsel oyun - Alıştırma-uygulama",
+    "C": "Alıştırma-uygulama - Eğitsel oyun",
+    "D": "Alıştırma-uygulama - Benzetim",
+    "E": "Benzetim - Özel ders"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Birinci öğretmen daha önce öğrenilen bilginin pekiştirilmesi için alıştırma-uygulama yazılımını, ikinci öğretmen gerçek bir sistemi model üzerinde denetimli olarak incelemek için benzetim yazılımını kullanmıştır.",
+    "steps": [
+     "I: Konu önceden öğretilmiştir; yazılım yalnızca çok sayıda soru, anında dönüt ve tekrar sunmaktadır. Bu, alıştırma-uygulama yazılımının belirleyici özelliğidir.",
+     "I'de yeni konu anlatımı olmadığı için özel ders yazılımı, puan ve yarışma öğesi olmadığı için eğitsel oyun yazılımı söz konusu değildir.",
+     "II: Öğrenciler tehlikeli ya da gerçekleştirilmesi güç bir olayı, değişkenleri değiştirerek gerçeğe benzer bir model üzerinde incelemektedir. Bu, benzetim (simülasyon) yazılımıdır.",
+     "II'de konu adım adım öğretilmediği için özel ders yazılımı da uygun değildir.",
+     "Sıralamaya uyan eşleşme Alıştırma-uygulama - Benzetim'dir; diğer seçenekler ya sırayı ters verir ya da bir durumu yanlış türle eşleştirir."
+    ],
+    "tip": "Yazılım yeni bilgi öğretiyorsa özel ders, öğrenilmiş bilgiyi tekrar ettiriyorsa alıştırma-uygulama, gerçek bir sistemi model üzerinde denetimli olarak deneyimletiyorsa benzetimdir."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261201-003",
+   "subject": "turkce",
+   "topic": "turkce.paragraf-yapisi",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Kış aylarında balkonda yetiştirilen saksı bitkileri, çoğu zaman soğuktan çok yanlış sulama yüzünden zarar görür. (I) Bu nedenle kökler, nem fazlalığı yüzünden çürümeye başlar. (II) Kökleri çürüyen bir bitki, ilkbahar gelse bile yeniden canlanmakta zorlanır. (III) Uzmanlar, kış boyunca sulamanın ancak toprağın üst katmanı tamamen kuruduğunda yapılmasını önerir. (IV) Saksıların altındaki tabaklarda biriken suyun düzenli olarak boşaltılması gerektiğini de vurgularlar. (V) Bu basit önlemler, bitkilerin baharı sağlıklı karşılamasını kolaylaştırır.\n\nPek çok kişi, yaz aylarındaki alışkanlıkla toprağı sık sık sulamayı sürdürür; oysa soğuk havada toprak çok daha geç kurur.",
+   "stem": "Yukarıdaki parçanın sonunda ayrı verilen cümle, parçada numaralanmış yerlerin hangisine getirilmelidir?",
+   "options": {
+    "A": "I",
+    "B": "II",
+    "C": "III",
+    "D": "IV",
+    "E": "V"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Ayrı verilen cümle, ilk cümledeki 'yanlış sulama'yı açıklar ve 'Bu nedenle' ile başlayan cümleye gerekçe oluşturur; bu yüzden I numaralı yere getirilir.",
+    "steps": [
+     "İlk cümle, bitkilerin yanlış sulama yüzünden zarar gördüğünü söyler ama bu yanlışlığın ne olduğunu açıklamaz.",
+     "I numaralı yerden sonraki cümle 'Bu nedenle' ile başlar ve 'nem fazlalığı'ndan söz eder; bu nedeni bildiren bir cümle önünde bulunmalıdır.",
+     "Ayrı verilen cümle, sık sulanan toprağın soğukta geç kuruduğunu belirterek hem yanlış sulamayı açıklar hem de nem fazlalığının nedenini verir.",
+     "II numaralı yerde kökler zaten çürümüş olur; III, IV ve V numaralı yerlerde ise sırasıyla uzman önerileri ve sonuç anlatılır. Sorunun nedenini açıklayan cümle bu bölümlere uymaz."
+    ],
+    "tip": "Cümle ekleme sorularında 'bu nedenle, bu yüzden' gibi gönderme sözcükleriyle başlayan cümleleri bul. Bu cümlelerin hemen önünde, gönderme yaptıkları açıklama bulunmalıdır."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  }
+ ]
+}
