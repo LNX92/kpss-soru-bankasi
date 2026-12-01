@@ -230,7 +230,9 @@ Kurallar:
 - `python scripts/validate.py` bunları denetler: index ve gün dosyası özetleri/sayıları, artan tarih, depo genelinde tekil kimlik, kimlik biçimi ve gün uyumu, ders/konu kimlikleri, `scopes` eşlemesi, 5 farklı seçenek, cevap harfi, çözüm biçimi, tablo sınırları, metin işaretleri; index'te olmayan gün dosyası da hatadır.
 - Telif denetimi üreticide yapılır: üretilen sorunun ÖSYM metinleriyle 8 sözcüklük diziler üzerinden örtüşmesi (ve son 60 günde yayımlanmış sorularla yakın kopya) engellenir. Sorunun kendisi ÖSYM'den kopya değildir.
 - Geri çekme: sonradan hatalı çıkan soru silinmez; kimliği `generated/retired.json` dosyasına eklenir:
-  `{"schemaVersion": 1, "ids": ["g-20261201-007"], "reasons": {"g-20261201-007": "kısa gerekçe"}}`.
+  `{"schemaVersion": 1, "ids": ["g-20261201-007"], "reasons": {"g-20261201-007": "yanlis-cevap"}}`.
+  `reasons` değeri yalnızca sabit bir kategori kodudur: `yanlis-cevap`, `hatali-soru`, `yazim`, `cozum-hatali`, `diger`
+  (serbest metin yok; `scripts/validate.py` denetler).
   Uygulama bu kimlikleri hiçbir listede göstermez (cevaplanmışsa istatistikte kalır). Dosya yoksa liste boştur;
   yalnızca yayımlanmış kimlikler yazılabilir (`validate.py` denetler).
 

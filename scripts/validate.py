@@ -278,9 +278,13 @@ def uretilen_hatalari(kok: Path, topics: dict) -> tuple[list[str], int, int]:
     return err, len(days), toplam
 
 
+GERI_CEKME_NEDENLERI = ("yanlis-cevap", "hatali-soru", "yazim", "cozum-hatali", "diger")
+
+
 def geri_cekilen_hatalari(yol: Path, ids: dict) -> list[str]:
-    """generated/retired.json (SCHEMA.md §5): {"schemaVersion": 1, "ids": [...], "reasons": {id: metin}}.
-    Yalnızca yayımlanmış kimlikler geri çekilebilir; dosya yoksa liste boştur."""
+    """generated/retired.json (SCHEMA.md §5): {"schemaVersion": 1, "ids": [...], "reasons": {id: neden kodu}}.
+    Gizlilik: herkese açık depoya serbest metin gerekçe girmez; `reasons` değerleri yalnızca GERI_CEKME_NEDENLERI
+    kodlarından biridir. Yalnızca yayımlanmış kimlikler geri çekilebilir; dosya yoksa liste boştur."""
     if not yol.is_file():
         return []
     try:
@@ -300,6 +304,11 @@ def geri_cekilen_hatalari(yol: Path, ids: dict) -> list[str]:
     nedenler = r.get("reasons", {})
     if not isinstance(nedenler, dict) or any(k not in gorulen or not isinstance(v, str) for k, v in nedenler.items()):
         h.append("generated/retired.json: reasons yalnızca listedeki kimlikler için metin olmalı")
+    else:
+        for k, v in nedenler.items():
+            if v not in GERI_CEKME_NEDENLERI:
+                h.append(f"generated/retired.json: reasons[{k}] bir neden kodu olmalı "
+                         f"({', '.join(GERI_CEKME_NEDENLERI)}); serbest metin yayımlanmaz")
     return h
 
 

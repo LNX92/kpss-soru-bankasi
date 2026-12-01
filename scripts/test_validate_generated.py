@@ -176,6 +176,26 @@ class GeneratedTest(unittest.TestCase):
         self.assertIsNotNone(validate.isaret_hatasi("a * b"))
         self.assertIsNotNone(validate.isaret_hatasi("**açık kalan"))
 
+    def test_geri_cekilen_neden_kodlari(self):
+        """retired.json: reasons değerleri yalnızca beş neden kodundan biri; serbest metin (gizlilik) reddedilir."""
+        self.depo.gun("2026-12-01", [soru(1), soru(2)])
+        self.depo.yaz()
+        yol = self.kok / "generated" / "retired.json"
+
+        def yaz(**ek):
+            yol.write_text(json.dumps({"schemaVersion": 1, "ids": ["g-20261201-001"], **ek}), encoding="utf-8")
+            return self.hatalar()
+        self.assertEqual(yaz(), [])                                                      # reasons yok: geçerli
+        for kod in validate.GERI_CEKME_NEDENLERI:
+            self.assertEqual(yaz(reasons={"g-20261201-001": kod}), [], kod)
+        self.assertEqual(sorted(validate.GERI_CEKME_NEDENLERI),
+                         ["cozum-hatali", "diger", "hatali-soru", "yanlis-cevap", "yazim"])
+        for kotu in ("Cevap anahtarı yanlış", "", "Diger", "yanlis cevap", "diger "):
+            h = yaz(reasons={"g-20261201-001": kotu})
+            self.assertTrue(any("neden kodu" in x for x in h), (kotu, h))
+        self.assertTrue(yaz(reasons={"g-20261201-002": "diger"}))                        # listede olmayan kimlik
+        self.assertTrue(yaz(reasons={"g-20261201-001": 5}))                              # metin değil
+
     def test_sunucu_json(self):
         yol = self.kok / "sunucu.json"
         self.assertEqual(validate.sunucu_hatalari(yol), [])      # dosya yok: hata yok
