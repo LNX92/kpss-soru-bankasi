@@ -1,0 +1,1873 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-03",
+ "generatedAt": "2026-12-03T01:50:35Z",
+ "model": "claude-opus-5-5",
+ "questions": [
+  {
+   "id": "g-20261203-001",
+   "subject": "calisma-ekonomisi",
+   "topic": "calisma-ekonomisi.endustri-iliskileri",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "calisma-ekonomisi"
+    }
+   ],
+   "stem": "Aşağıdakilerden hangisi toplu iş uyuşmazlıklarının barışçı çözüm yollarından biri __değildir__?",
+   "options": {
+    "A": "Uzlaştırma",
+    "B": "Arabuluculuk",
+    "C": "Lokavt",
+    "D": "Özel hakem",
+    "E": "Zorunlu tahkim"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Lokavt, işverenin baskı aracı olarak işçileri topluca işten uzaklaştırmasıdır. Bu nedenle barışçı yollar arasında değil, mücadele yolları arasında yer alır.",
+    "steps": [
+     "Toplu iş uyuşmazlıklarının çözüm yolları iki gruba ayrılır: barışçı çözüm yolları ve mücadele (baskı) yolları.",
+     "Barışçı çözüm yollarında üçüncü bir kişi ya da kurul anlaşmaya yardım eder ya da bağlayıcı karar verir. Bunlar uzlaştırma, arabuluculuk ve tahkimdir.",
+     "Özel hakem, tarafların kendi iradeleriyle başvurdukları isteğe bağlı tahkimdir. Zorunlu tahkimde ise uyuşmazlık kanun gereği bağlayıcı bir karara bağlanır.",
+     "Lokavt, işverenin işçileri topluca ve geçici olarak işten uzaklaştırmasıdır. Bu nedenle grev gibi bir mücadele yoludur.",
+     "Barışçı çözüm yollarına girmeyen tek seçenek lokavttır."
+    ],
+    "tip": "Üçüncü kişinin araya girdiği yollar (uzlaştırma, arabuluculuk, tahkim) barışçıdır. Tarafların karşı tarafa doğrudan baskı yaptığı yollar (grev, lokavt) ise mücadele yoludur."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-002",
+   "subject": "cografya",
+   "topic": "cografya.maden-enerji",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "stem": "Aşağıdakilerden hangisi yenilenebilir enerji kaynaklarından biri __değildir__?",
+   "options": {
+    "A": "Linyit",
+    "B": "Güneş",
+    "C": "Rüzgâr",
+    "D": "Jeotermal",
+    "E": "Biyokütle"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Linyit, milyonlarca yılda oluşan ve kullanıldıkça tükenen bir fosil yakıttır; yenilenebilir enerji kaynağı değildir.",
+    "steps": [
+     "Güneş ve rüzgâr, doğada sürekli var olan ve tükenmeyen enerji kaynaklarıdır.",
+     "Jeotermal enerji yer altındaki ısıdan elde edilir ve yenilenebilir kaynaklar arasında sayılır.",
+     "Biyokütle, bitkisel ve hayvansal atıklardan kısa sürede yeniden üretilebilir.",
+     "Linyit ise kömür türü bir fosil yakıttır; oluşumu çok uzun sürdüğü için yenilenemez kaynaklar arasındadır."
+    ],
+    "tip": "Fosil yakıtlar (kömür, petrol, doğal gaz) yenilenemez; doğada sürekli kendini yenileyen kaynaklar yenilenebilir enerji sayılır."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-003",
+   "subject": "cografya",
+   "topic": "cografya.tarim-hayvancilik",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "stem": "Aşağıdakilerden hangisi Erzurum-Kars Bölümü'nde büyükbaş hayvancılığın yaygın olmasının nedenlerinden biri __değildir__?",
+   "options": {
+    "A": "Yaz yağışlarının etkisiyle gür çayırların gelişmesi",
+    "B": "Yüksek plato ve yayla alanlarının geniş yer kaplaması",
+    "C": "Engebeli arazi nedeniyle tarım alanlarının sınırlı olması",
+    "D": "Uzun ve sert kışların tarımsal üretim süresini kısaltması",
+    "E": "Yaz kuraklığına bağlı olarak bozkır bitki örtüsünün yaygın olması"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Bozkır bitki örtüsü küçükbaş (koyun) hayvancılığını destekler; Erzurum-Kars yöresinde büyükbaş hayvancılık yaz yağışlarıyla gelişen gür çayırlara dayanır.",
+    "steps": [
+     "Erzurum-Kars yöresinde yaz yağışları çayırların gür olmasını sağlar; bu çayırlar büyükbaş hayvanlar için uygun otlaktır.",
+     "Geniş plato ve yaylalar otlak alanlarını artırır.",
+     "Engebe ve sert, uzun kışlar tarım alanlarını ve tarım süresini kısıtladığından halk geçimini hayvancılığa dayandırır.",
+     "Yaz kuraklığı ve bozkır, İç Anadolu gibi alanlarda küçükbaş hayvancılığın yaygınlaşmasının nedenidir; büyükbaş hayvancılığı açıklamaz."
+    ],
+    "tip": "Gür çayır büyükbaş hayvancılıkla, kurak bozkır ise küçükbaş hayvancılıkla ilişkilendirilir."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-004",
+   "subject": "cografya",
+   "topic": "cografya.maden-enerji",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "items": [
+    "I. Linyitin büyük bölümü düşük kalorili olduğundan çoğunlukla çıkarıldığı yere yakın termik santrallerde kullanılır.",
+    "II. Türkiye'deki taş kömürü yataklarının tamamına yakını Doğu Anadolu Bölgesi'nde bulunur.",
+    "III. Hidroelektrik potansiyeli, eğimi fazla ve debisi yüksek akarsuların dar vadilerinde yüksektir."
+   ],
+   "stem": "Türkiye'deki enerji kaynaklarıyla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "I ve III",
+    "E": "II ve III"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Linyitin yerinde termik santrallerde kullanılması ve hidroelektrik potansiyelinin eğimli, bol sulu dar vadilerde yüksek olması doğrudur; taş kömürü ise Zonguldak çevresinde toplanır.",
+    "steps": [
+     "Düşük kalorili linyitin uzak mesafelere taşınması ekonomik olmadığından santraller genellikle maden sahalarının yakınına kurulur; ifade doğrudur.",
+     "Türkiye'de taş kömürü yatakları Zonguldak ve çevresinde (Batı Karadeniz) toplanmıştır; ifade yanlıştır.",
+     "Akarsuyun eğimi ve debisi arttıkça elde edilebilecek enerji artar; dar vadiler baraj yapımına uygundur, ifade doğrudur.",
+     "Bu nedenle doğru ifadeler yalnızca I ve III'tür."
+    ],
+    "tip": "Taş kömürü sorularında Zonguldak havzasını, linyit sorularında maden sahasına yakın termik santralleri hatırla."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-005",
+   "subject": "dhbt",
+   "topic": "dhbt.dinler-tarihi",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "dhbt",
+     "level": "lisans",
+     "area": "dhbt"
+    },
+    {
+     "kind": "dhbt",
+     "level": "onlisans",
+     "area": "dhbt"
+    },
+    {
+     "kind": "dhbt",
+     "level": "ortaogretim",
+     "area": "dhbt"
+    }
+   ],
+   "passage": "Dinler tarihi dersinde öğretmen, öğrencilerinden bazı dinlerin kurucusunu ve temel kutsal metnini bir tabloda eşleştirmelerini istemiştir. Bir öğrencinin hazırladığı tablo aşağıda verilmiştir.",
+   "table": {
+    "columns": [
+     "Satır",
+     "Din",
+     "Kurucusu",
+     "Temel kutsal metni"
+    ],
+    "rows": [
+     [
+      "I",
+      "Zerdüştlük",
+      "Zerdüşt",
+      "Avesta"
+     ],
+     [
+      "II",
+      "Taoizm",
+      "Konfüçyüs",
+      "Tao Te Ching"
+     ],
+     [
+      "III",
+      "Sihizm",
+      "Guru Nanak",
+      "Guru Granth Sahib"
+     ],
+     [
+      "IV",
+      "Budizm",
+      "Siddhartha Gautama",
+      "Upanişadlar"
+     ],
+     [
+      "V",
+      "Caynizm",
+      "Mahavira",
+      "Agamalar"
+     ]
+    ]
+   },
+   "stem": "Bu öğrencinin tabloda yanlış eşleştirme yaptığı satırlar aşağıdakilerin hangisinde birlikte verilmiştir?",
+   "options": {
+    "A": "I ve III",
+    "B": "I ve IV",
+    "C": "II ve IV",
+    "D": "II ve V",
+    "E": "III ve V"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Taoizm'in kurucusu Konfüçyüs değil Lao Tzu'dur; Budizm'in kutsal metni Upanişadlar değil Tripitaka'dır. Bu nedenle II. ve IV. satırlar yanlıştır.",
+    "steps": [
+     "I. satır: Zerdüştlüğün kurucusu Zerdüşt, kutsal metni Avesta'dır; eşleştirme doğrudur.",
+     "II. satır: Tao Te Ching Taoizm'in temel metnidir ancak bu dinin kurucusu Lao Tzu'dur; Konfüçyüs, Konfüçyüsçülüğün kurucusudur. Satır yanlıştır.",
+     "III. satır: Sihizmin kurucusu Guru Nanak, kutsal kitabı Guru Granth Sahib'dir; eşleştirme doğrudur.",
+     "IV. satır: Budizmin kurucusu Siddhartha Gautama'dır ancak kutsal metni Tripitaka'dır; Upanişadlar Hinduizme ait metinlerdir. Satır yanlıştır.",
+     "V. satır: Caynizmin kurucusu kabul edilen Mahavira'dır, kutsal metinleri Agamalar'dır; eşleştirme doğrudur.",
+     "Yanlış satırlar II ve IV olduğundan I, III ve V'i içeren seçenekler elenir."
+    ],
+    "tip": "Çin dinlerinde Lao Tzu ile Taoizm, Konfüçyüs ile Konfüçyüsçülük; Hint dinlerinde Tripitaka ile Budizm, Upanişadlar ile Hinduizm eşleşir. Bu eşleşmeler sık karıştırılır."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-006",
+   "subject": "guncel",
+   "topic": "guncel.ekonomi-kurumlar",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "1994 yılında kabul edilen 4054 sayılı Kanun ile kurulan bu bağımsız kurum, mal ve hizmet piyasalarında rekabeti kısıtlayan anlaşmaları inceler. Piyasada hâkim durumda bulunan teşebbüslerin bu durumu kötüye kullanmasını önlemeye çalışır. Belirli büyüklüğü aşan birleşme ve devralmaları da izin şartına bağlar.",
+   "stem": "Hakkında bilgi verilen bu kurum aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Rekabet Kurumu",
+    "B": "Sermaye Piyasası Kurulu",
+    "C": "Bankacılık Düzenleme ve Denetleme Kurumu",
+    "D": "Enerji Piyasası Düzenleme Kurumu",
+    "E": "Kamu İhale Kurumu"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "4054 sayılı Rekabetin Korunması Hakkında Kanun ile 1994 yılında kurulan ve rekabeti koruma görevini üstlenen kurum Rekabet Kurumudur.",
+    "steps": [
+     "Tanıtımda verilen ipuçları birlikte değerlendirilir: 1994 yılında kabul edilen 4054 sayılı Kanun, rekabeti kısıtlayan anlaşmalar, hâkim durumun kötüye kullanılması ve birleşme ile devralmaların denetimi.",
+     "4054 sayılı Rekabetin Korunması Hakkında Kanun 1994 yılında kabul edilmiştir. Bu kanunla kurulan Rekabet Kurumu, söz konusu üç alanda denetim yapar.",
+     "Sermaye Piyasası Kurulu sermaye piyasalarını ve buradaki işlemleri düzenleyip denetler.",
+     "Bankacılık Düzenleme ve Denetleme Kurumu, bankaları ve finansal kuruluşları denetlemek amacıyla 4389 sayılı Bankalar Kanunu ile kurulmuştur.",
+     "Enerji Piyasası Düzenleme Kurumu elektrik, doğal gaz, petrol ve LPG piyasalarını düzenler.",
+     "Kamu İhale Kurumu kamu ihalelerini düzenler ve bu ihalelerle ilgili şikâyetleri inceler. Tanıtımdaki ipuçlarının hepsine uyan tek kurum Rekabet Kurumudur."
+    ],
+    "tip": "Kurum sorularında görev tanımındaki anahtar kavrama bakın. Hâkim durum, birleşme ve devralma ile rekabeti kısıtlayıcı anlaşma kavramları doğrudan Rekabet Kurumunu gösterir."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-007",
+   "subject": "hukuk",
+   "topic": "hukuk.idare",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "hukuk"
+    }
+   ],
+   "stem": "İdari işlemlerin özellikleri ve 2577 sayılı İdari Yargılama Usulü Kanunu'nun ilgili hükümleri birlikte değerlendirildiğinde aşağıdaki ifadelerden hangisi __yanlıştır__?",
+   "options": {
+    "A": "İdari işlem, ilgilinin rızası aranmaksızın idarenin tek yanlı iradesiyle hukuki sonuç doğurabilir.",
+    "B": "İdari işlem, aksi yargı kararıyla ortaya konuluncaya kadar hukuka uygunluk karinesinden yararlanır.",
+    "C": "İdari işleme karşı idari yargıda dava açılması, kural olarak işlemin yürütülmesini kendiliğinden durdurur.",
+    "D": "İdare, kurduğu işlemi uygulamak için kural olarak önceden bir yargı kararı almak zorunda değildir.",
+    "E": "Yetki unsurundaki sakatlık kamu düzenine ilişkin olduğundan yargı yerince kendiliğinden incelenir."
+   },
+   "answer": "C",
+   "solution": {
+    "short": "İYUK'a göre idari yargıda dava açılması, dava konusu işlemin yürütülmesini kural olarak durdurmaz; yürütme ancak mahkemenin yürütmeyi durdurma kararıyla durur.",
+    "steps": [
+     "İdari işlem tek yanlıdır; ilgilinin rızası aranmadan hukuki sonuç doğurur. Bu ifade doğrudur.",
+     "İdari işlemler, iptal edilinceye kadar hukuka uygun sayılır (hukuka uygunluk karinesi). Bu ifade doğrudur.",
+     "İdari işlemler icrai niteliktedir; idare, işlemini uygulamak için önceden mahkeme kararı almak zorunda değildir. Bu ifade doğrudur.",
+     "Yetki unsuru kamu düzenine ilişkindir; yetki sakatlığı taraflarca ileri sürülmese de yargı yerince kendiliğinden göz önünde bulundurulur. Bu ifade doğrudur.",
+     "2577 sayılı Kanun'a göre dava açılması, dava konusu idari işlemin yürütülmesini durdurmaz.",
+     "Yürütmenin durdurulması için mahkemenin ayrıca karar vermesi gerekir; bunun için telafisi güç veya imkânsız zarar ile idari işlemin açıkça hukuka aykırı olması koşulları birlikte aranır.",
+     "Vergi davalarında tahsil işlemlerinin durması gibi istisnalar kuralı değiştirmez. Bu nedenle dava açılmasının yürütmeyi kural olarak kendiliğinden durdurduğunu söyleyen ifade yanlıştır."
+    ],
+    "tip": "Hukuka uygunluk karinesi ile icrailik birlikte düşünülür: işlem iptal edilinceye kadar geçerlidir ve uygulanır. Dava açmak yürütmeyi durdurmaz, yürütmeyi ancak mahkemenin vereceği yürütmeyi durdurma kararı durdurur."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-008",
+   "subject": "iktisat",
+   "topic": "iktisat.mikro",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "iktisat"
+    }
+   ],
+   "stem": "Düşük mal niteliği taşıyan ve gelir etkisi ikame etkisinden güçlü olduğu için fiyatı yükseldiğinde talep edilen miktarı da artan mallara ne ad verilir?",
+   "options": {
+    "A": "Zorunlu mal",
+    "B": "Lüks mal",
+    "C": "Veblen malı",
+    "D": "Kamusal mal",
+    "E": "Giffen malı"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Fiyatı arttığında, gelir etkisi ikame etkisini aştığı için talep edilen miktarı da artan düşük mallara Giffen malı denir.",
+    "steps": [
+     "Fiyat artınca ikame etkisi her zaman talep edilen miktarı azaltır.",
+     "Düşük malda gelir etkisi ikame etkisine ters yönde çalışır. Fiyat artışı reel geliri düşürür, bu da düşük malın tüketimini artırır.",
+     "Gelir etkisi ikame etkisinden büyükse talep edilen miktar fiyatla birlikte artar ve talep eğrisi pozitif eğimli olur. Böyle bir mal Giffen malıdır.",
+     "Veblen malında da fiyat artınca talep artabilir. Ancak bunun nedeni gösteriş ve statü isteğidir, düşük mal olması değildir.",
+     "Zorunlu ve lüks mal ayrımı gelir esnekliğine dayanır. Kamusal mal ise tüketimde rakip olmama ve dışlanamama özellikleriyle tanımlanır."
+    ],
+    "tip": "Her Giffen malı düşük maldır, ancak her düşük mal Giffen malı değildir. Bunun için gelir etkisinin ikame etkisini aşması gerekir."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-009",
+   "subject": "isletme",
+   "topic": "isletme.uretim",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "isletme"
+    }
+   ],
+   "stem": "A İşletmesinin bir hammaddeye yıllık talebi 3.600 birimdir. Sipariş başına maliyet 200 TL, birim başına yıllık stok bulundurma maliyeti 16 TL'dir. Talep ve maliyetlerin yıl boyunca sabit olduğu, stoksuzluğa izin verilmediği varsayılmaktadır. İşletme ekonomik sipariş miktarı (EOQ) modeline göre sipariş verirse yılda kaç sipariş vermelidir?",
+   "options": {
+    "A": "6",
+    "B": "12",
+    "C": "15",
+    "D": "18",
+    "E": "24"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "EOQ = √(2 × 3.600 × 200 / 16) = 300 birim; yıllık sipariş sayısı 3.600 / 300 = 12'dir.",
+    "steps": [
+     "Ekonomik sipariş miktarı = √(2 × Yıllık talep × Sipariş maliyeti / Birim stok bulundurma maliyeti).",
+     "EOQ = √(2 × 3.600 × 200 / 16) = √90.000 = 300 birim.",
+     "Yıllık sipariş sayısı = Yıllık talep / EOQ = 3.600 / 300 = 12.",
+     "Yıllık talebi ortalama stoka (300 / 2 = 150) bölmek hatalı olarak 24 sonucunu verir."
+    ],
+    "tip": "Sipariş sayısı hesaplanırken talep, ortalama stoka değil ekonomik sipariş miktarına bölünür."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-010",
+   "subject": "isletme",
+   "topic": "isletme.yonetim-organizasyon",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "isletme"
+    }
+   ],
+   "stem": "Bir hastanenin ameliyat ekibinde cerrah, anestezi uzmanı ve ameliyat hemşiresi, işlem süresince birbirleriyle çok az konuşur. Yöneticiden talimat alınmaz, işin adımları hastane yönetimince yazılı prosedürlerle belirlenmemiştir. Her üye, uzun mesleki eğitimi sırasında edindiği bilgi ve yetenekler sayesinde diğerlerinin ne yapacağını önceden bilir. Mintzberg'e göre bu ekipte ağırlıklı olarak kullanılan koordinasyon mekanizması aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Karşılıklı uyum",
+    "B": "Doğrudan denetim",
+    "C": "İş süreçlerinin standartlaşması",
+    "D": "Becerilerin standartlaşması",
+    "E": "Çıktıların standartlaşması"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Koordinasyon, kurum dışında verilen mesleki eğitimle kazanılan ortak bilgi ve yeteneklere dayandığı için becerilerin standartlaşması söz konusudur.",
+    "steps": [
+     "Üyeler birbiriyle çok az konuştuğu için uyum anlık iletişime dayanmaz; karşılıklı uyum elenir.",
+     "Yöneticiden talimat alınmadığı için doğrudan denetim elenir.",
+     "İşin adımları örgüt tarafından yazılı prosedürlerle belirlenmediği için iş süreçlerinin standartlaşması elenir.",
+     "Ulaşılacak sonuçlar ya da performans hedefleri tanımlanmadığı için çıktıların standartlaşması da uymaz.",
+     "Uyumu sağlayan, mesleki eğitimle kazanılan ortak bilgi ve yeteneklerdir. Bu, becerilerin standartlaşmasıdır ve Mintzberg'in profesyonel bürokrasisinde temel mekanizmadır."
+    ],
+    "tip": "Mintzberg: Kurallar örgüt içinde yazılıyorsa iş süreçleri, eğitimle kişiye kazandırılıyorsa beceriler standartlaşır."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-011",
+   "subject": "istatistik",
+   "topic": "istatistik.ekonometri",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "istatistik"
+    }
+   ],
+   "stem": "Yₜ = β₀ + β₁Xₜ + uₜ modeli 48 aylık veriyle olağan en küçük kareler yöntemiyle tahmin edilmiş ve Durbin-Watson istatistiği d = 0,8 bulunmuştur. Hata terimlerinin uₜ = ρuₜ₋₁ + εₜ biçiminde birinci dereceden otokorelasyonlu olduğu kabul edilerek ρ, d ≈ 2(1 − ρ̂) yaklaşımıyla tahmin edilmiş ve genelleştirilmiş fark dönüşümü uygulanmıştır.\n\nBuna göre dönüştürülmüş modelin sabit terimi ve bağımlı değişkeni sırasıyla aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "0,6β₀ - Yₜ − 0,4Yₜ₋₁",
+    "B": "0,4β₀ - Yₜ − 0,6Yₜ₋₁",
+    "C": "0,6β₀ - Yₜ − 0,6Yₜ₋₁",
+    "D": "0,4β₀ - Yₜ − 0,4Yₜ₋₁",
+    "E": "0,2β₀ - Yₜ − 0,8Yₜ₋₁"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "ρ̂ = 1 − d/2 = 1 − 0,4 = 0,6 olur. Dönüştürülmüş modelde bağımlı değişken Yₜ − 0,6Yₜ₋₁, sabit terim ise β₀(1 − 0,6) = 0,4β₀ olur.",
+    "steps": [
+     "d ≈ 2(1 − ρ̂) ilişkisinden ρ̂ = 1 − d/2 = 1 − 0,8/2 = 0,6 bulunur.",
+     "Model bir dönem gecikmeli yazılıp ρ̂ ile çarpılır: ρ̂Yₜ₋₁ = ρ̂β₀ + ρ̂β₁Xₜ₋₁ + ρ̂uₜ₋₁.",
+     "Asıl modelden çıkarılınca Yₜ − ρ̂Yₜ₋₁ = β₀(1 − ρ̂) + β₁(Xₜ − ρ̂Xₜ₋₁) + εₜ elde edilir.",
+     "Bağımlı değişken Yₜ − 0,6Yₜ₋₁, sabit terim β₀(1 − 0,6) = 0,4β₀ olur.",
+     "Gecikmeli terimde 0,4 kullanmak ρ̂ yerine d/2 almaktır; 0,8 kullanmak ise d değerini doğrudan ρ̂ sanmaktır.",
+     "Sabit terimde 0,6β₀ yazmak, (1 − ρ̂) yerine ρ̂ ile çarpmaktan kaynaklanır."
+    ],
+    "tip": "Genelleştirilmiş fark dönüşümünde her değişkenden ρ̂ katı kadar gecikmeli değeri çıkarılır, sabit terim ise (1 − ρ̂) ile çarpılır. ρ̂'yı d'den bulurken ρ̂ = 1 − d/2 bağıntısını kullan."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-012",
+   "subject": "kamu-yonetimi",
+   "topic": "kamu-yonetimi.kentlesme-cevre",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "kamu-yonetimi"
+    }
+   ],
+   "items": [
+    "I. Tarımda makineleşmeyle birlikte tarımsal iş gücüne duyulan ihtiyacın azalması",
+    "II. Tarım topraklarının miras yoluyla küçük parçalara bölünmesi",
+    "III. Kentlerde eğitim ve sağlık hizmetlerine daha kolay ulaşılabilmesi"
+   ],
+   "stem": "Kırdan kente göçü açıklayan etkenlerden yukarıdakilerden hangileri kırsal alanın itici etkenleri arasında yer alır?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "I ve II",
+    "C": "I ve III",
+    "D": "II ve III",
+    "E": "I, II ve III"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Tarımda makineleşme ve toprağın miras yoluyla bölünmesi kırın itici etkenleridir; kentteki hizmet olanakları ise çekici etkendir. Doğru cevap I ve II'dir.",
+    "steps": [
+     "İtici etkenler, nüfusu kırsal alandan uzaklaştıran koşullardır.",
+     "Tarımda makineleşme, tarımda çalışan kişi ihtiyacını azaltarak işsizlik yaratır; I itici etkendir.",
+     "Toprakların miras yoluyla bölünmesi, aileyi geçindiremeyecek kadar küçük işletmeler doğurur; II itici etkendir.",
+     "Kentte eğitim ve sağlık hizmetlerine kolay ulaşılması, nüfusu kente doğru çeken bir etkendir; III çekici etkendir.",
+     "Bu nedenle yalnız I ve II itici etkenler arasında yer alır."
+    ],
+    "tip": "Etken kırdaki bir olumsuzluğu anlatıyorsa itici, kentteki bir olanağı anlatıyorsa çekici etkendir."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-013",
+   "subject": "kamu-yonetimi",
+   "topic": "kamu-yonetimi.yonetim-hukuku",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "kamu-yonetimi"
+    }
+   ],
+   "stem": "Kamu mallarının hukuki rejimiyle ilgili aşağıdaki ifadelerden hangisi __yanlıştır__?",
+   "options": {
+    "A": "Kamu malları kural olarak haczedilemez.",
+    "B": "Kamu malları üzerinde kural olarak özel hukuka göre rehin hakkı kurulamaz.",
+    "C": "Kamu malları kural olarak özel hukuk hükümlerine göre devredilemez.",
+    "D": "Orta mallar, herkesin doğrudan yararlanmasına açık olan kamu mallarıdır.",
+    "E": "Kamu malları üzerinde kural olarak zamanaşımı yoluyla mülkiyet kazanılabilir."
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Kamu malları kazandırıcı zamanaşımıyla edinilemez; bu nedenle zamanaşımı yoluyla mülkiyet kazanılabileceğini söyleyen ifade yanlıştır.",
+    "steps": [
+     "Kamu malları, kamu hizmetinin ya da kamunun ortak kullanımının sürekliliğini korumak için özel bir hukuki rejime bağlıdır.",
+     "Bu rejim gereğince kamu malları kural olarak haczedilemez ve üzerlerinde rehin kurulamaz; ilk iki ifade doğrudur.",
+     "Kamu malları, kamu malı niteliğini korudukları sürece özel hukuk hükümlerine göre devredilemez; üçüncü ifade doğrudur.",
+     "Yollar, meydanlar ve parklar gibi herkesin doğrudan yararlandığı mallar orta mallardır; dördüncü ifade doğrudur.",
+     "Kamu malları üzerinde kazandırıcı zamanaşımı işlemez; zilyetlik süresi ne kadar uzun olursa olsun mülkiyet kazanılamaz. Bu nedenle son ifade yanlıştır."
+    ],
+    "tip": "Kamu mallarının temel koruma ilkelerini birlikte hatırlayın: haczedilemezlik, devredilemezlik ve zamanaşımıyla kazanılamazlık."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-014",
+   "subject": "maliye",
+   "topic": "maliye.vergi-hukuku",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "maliye"
+    }
+   ],
+   "stem": "213 sayılı Vergi Usul Kanunu'na göre aşağıdaki ifadelerden hangisi doğrudur?",
+   "options": {
+    "A": "Vergi alacağı, tahakkuk etmiş verginin kanuni süresi içinde ödenmesiyle doğar.",
+    "B": "Tarh, verginin miktarını mükellefe resmî bir yazıyla bildirme işlemidir.",
+    "C": "Vergi sorumlusu, vergi kanunlarına göre kendisine vergi borcu düşen kişidir.",
+    "D": "Tarh ve tebliğ edilmiş verginin ödenebilir aşamaya gelmesine tahakkuk denir.",
+    "E": "Medeni hakları kullanma ehliyeti bulunmayan kişiler vergi mükellefi olamaz."
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Vergi Usul Kanunu'na göre tahakkuk, tarh ve tebliğ edilen verginin ödenmesi gereken aşamaya gelmesidir; diğer ifadeler kavramları karıştırmaktadır.",
+    "steps": [
+     "Vergi alacağı, vergi kanunlarının vergiyi bağladığı olayın meydana gelmesi ya da hukuki durumun tamamlanmasıyla doğar; ödemeyle doğmaz.",
+     "Tarh, vergi alacağının miktarının vergi dairesince hesaplanıp bu alacağın miktar olarak belirlenmesidir; resmî yazıyla bildirme işlemi tebliğdir.",
+     "Kendisine vergi borcu düşen kişi mükelleftir; vergi sorumlusu, verginin ödenmesi bakımından alacaklı vergi dairesine karşı muhatap olan kişidir.",
+     "Kanuna göre medeni hakları kullanma ehliyetinin bulunmaması vergi mükellefiyetine ve vergi sorumluluğuna engel olmaz.",
+     "Tahakkuk, tarh ve tebliğ edilmiş verginin ödenmesi gereken aşamaya gelmesidir; bu nedenle doğru ifade tahakkuk tanımıdır."
+    ],
+    "tip": "Vergilendirme sürecini sırayla hatırla: vergiyi doğuran olay → tarh (hesaplama) → tebliğ (bildirme) → tahakkuk (ödenebilir hâle gelme) → tahsil (ödeme). Mükellef borcu taşıyan, sorumlu ise ödemeden muhatap olan kişidir."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-015",
+   "subject": "matematik",
+   "topic": "matematik.uslu-koklu",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Bir laboratuvarda iki ayrı hücre kültürü aynı anda gözlemlenmeye başlanıyor. Başlangıçta birinci kültürde 2⁵, ikinci kültürde 2¹¹ hücre vardır. Birinci kültürdeki hücre sayısı her 3 saatte bir 4 katına, ikinci kültürdeki hücre sayısı ise her 3 saatte bir 2 katına çıkmaktadır.",
+   "stem": "Buna göre gözlemin başlamasından kaç saat sonra iki kültürdeki hücre sayıları birbirine eşit olur?",
+   "options": {
+    "A": "18",
+    "B": "24",
+    "C": "27",
+    "D": "33",
+    "E": "36"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "n tane 3 saatlik dönemden sonra 2⁵⁺²ⁿ = 2¹¹⁺ⁿ olur; n = 6 bulunur ve süre 6 · 3 = 18 saattir.",
+    "steps": [
+     "n tane 3 saatlik dönem geçtiğini kabul et.",
+     "Birinci kültür: 2⁵ · 4ⁿ = 2⁵ · 2²ⁿ = 2⁵⁺²ⁿ.",
+     "İkinci kültür: 2¹¹ · 2ⁿ = 2¹¹⁺ⁿ.",
+     "Tabanlar eşit olduğundan üsler eşitlenir: 5 + 2n = 11 + n, n = 6.",
+     "Geçen süre 6 · 3 = 18 saattir."
+    ],
+    "tip": "Farklı tabanları (4 ve 2) önce aynı tabana çevir, sonra üsleri eşitle. Bulduğun n dönem sayısıdır; saate geçmek için dönem süresiyle çarpmayı unutma. 36, 4ⁿ'yi 2ⁿ'nin iki katı sanıp n = 12 alanların bulduğu değerdir."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-016",
+   "subject": "matematik",
+   "topic": "matematik.basit-esitsizlik",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "x ve y gerçel sayıları için −3 < x < 2 ve 1 < y < 4 olduğuna göre 2x − y ifadesinin alabileceği tam sayı değerlerinin toplamı kaçtır?",
+   "options": {
+    "A": "−52",
+    "B": "−49",
+    "C": "−44",
+    "D": "−42",
+    "E": "−21"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "2x − y ifadesi −10 ile 3 arasında değer alır; −9'dan 2'ye kadar olan tam sayıların toplamı −42'dir.",
+    "steps": [
+     "−3 < x < 2 eşitsizliği 2 ile çarpılır: −6 < 2x < 4.",
+     "1 < y < 4 eşitsizliği −1 ile çarpılınca yön değişir: −4 < −y < −1.",
+     "Taraf tarafa toplanır: −10 < 2x − y < 3.",
+     "Alabileceği tam sayılar −9, −8, ..., 1, 2 olup 12 tanedir.",
+     "Toplam: (−9 + 2) · 12 / 2 = −42."
+    ],
+    "tip": "Eşitsizlikte çıkarma yapılmaz; önce −1 ile çarpıp yönü çevir, sonra topla. Uçlar açık aralık olduğundan −10 ve 3 dâhil edilmez; bunları ekleyenler −52 ya da −49'u, sınırları doğrudan çıkaranlar −21'i bulur."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-017",
+   "subject": "matematik",
+   "topic": "matematik.oran-oranti",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Bir miktar para, yaşları 3, 4 ve 6 olan üç kardeş arasında yaşlarıyla doğru orantılı olarak paylaştırılıyor. Bu para kardeşlerin yaşlarıyla ters orantılı olarak paylaştırılsaydı en küçük kardeş 300 TL daha fazla para alacaktı. Buna göre paylaştırılan paranın tamamı kaç TL'dir?",
+   "options": {
+    "A": "1170",
+    "B": "1300",
+    "C": "1404",
+    "D": "1560",
+    "E": "1755"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Doğru orantıda en küçük kardeşin payı 3T/13, ters orantıda 4T/9'dur; aradaki fark 25T/117 = 300 olduğundan T = 1404'tür.",
+    "steps": [
+     "Toplam paraya T diyelim. Doğru orantıda paylar 3 : 4 : 6 olup en küçük kardeşin payı 3T/13'tür.",
+     "Ters orantıda paylar 1/3 : 1/4 : 1/6 olur; 12 ile çarpılınca 4 : 3 : 2 bulunur.",
+     "Ters orantıda en küçük kardeşin payı 4T/9'dur.",
+     "Fark: 4T/9 − 3T/13 = (52T − 27T)/117 = 25T/117.",
+     "25T/117 = 300 eşitliğinden T = 1404 bulunur.",
+     "Kontrol: Doğru orantıda en küçük kardeş 324 TL, ters orantıda 624 TL alır; fark 300 TL'dir."
+    ],
+    "tip": "Ters orantılı paylaştırmada oranı sayıların sırasını çevirerek (6 : 4 : 3) yazmak yanlıştır; terslerin oranını 1/3 : 1/4 : 1/6 biçiminde kurup sadeleştir. Sırayı çevirenler 1300 sonucunu bulur."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-018",
+   "subject": "matematik",
+   "topic": "matematik.basamak-analizi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Üç basamaklı bir doğal sayının rakamlarının sırası tersine çevrilerek elde edilen sayıya bu sayının **tersi** denir. Örneğin 352 sayısının tersi 253'tür.",
+   "stem": "Tersi de üç basamaklı olan ve tersinden 297 büyük olan kaç farklı üç basamaklı doğal sayı vardır?",
+   "options": {
+    "A": "6",
+    "B": "36",
+    "C": "48",
+    "D": "54",
+    "E": "60"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "ABC − CBA = 99(A − C) = 297 olduğundan A − C = 3'tür; C 1'den 6'ya kadar 6 değer, B ise 10 değer alır ve 60 sayı bulunur.",
+    "steps": [
+     "Sayı ABC, tersi CBA olsun.",
+     "ABC − CBA = (100A + 10B + C) − (100C + 10B + A) = 99(A − C).",
+     "99(A − C) = 297 eşitliğinden A − C = 3.",
+     "Tersi üç basamaklı olduğundan C ≠ 0; C = 1, 2, 3, 4, 5, 6 için A = 4, 5, 6, 7, 8, 9 olur: 6 farklı (A, C) ikilisi.",
+     "Ortadaki B rakamı farka etki etmez; 0'dan 9'a kadar 10 değer alabilir.",
+     "Toplam 6 · 10 = 60 sayı vardır."
+    ],
+    "tip": "Bir sayı ile tersinin farkında ortadaki basamak sadeleşir; bu yüzden onu serbest bırakıp sayıma katmayı unutma. 6 yalnız (A, C) ikililerini sayanların, 54 ise B'ye 0 değerini vermeyenlerin bulduğu sonuçtur."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-019",
+   "subject": "matematik",
+   "topic": "matematik.hareket-problemleri",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Bir kargo aracı, aralarındaki yol 240 km olan K ve L depoları arasında gidip dönmektedir. Araç K deposundan L deposuna saatte 80 km sabit hızla gidiyor, L deposunda yük boşaltmak için 1 saat bekliyor ve aynı yoldan saatte 60 km sabit hızla K deposuna geri dönüyor.",
+   "stem": "Buna göre aracın K deposundan çıkışından K deposuna geri dönüşüne kadar geçen süre kaç saattir?",
+   "options": {
+    "A": "3",
+    "B": "4",
+    "C": "6",
+    "D": "7",
+    "E": "8"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Gidiş 3 saat, bekleme 1 saat, dönüş 4 saat sürdüğünden toplam süre 8 saattir.",
+    "steps": [
+     "Gidiş süresi: 240 / 80 = 3 saat.",
+     "Dönüş süresi: 240 / 60 = 4 saat.",
+     "L deposundaki bekleme 1 saattir.",
+     "Toplam süre: 3 + 1 + 4 = 8 saat."
+    ],
+    "tip": "Süre = yol / hız bağıntısını her bölüm için ayrı uygula ve beklemeleri de ekle. 7, bekleme süresini unutanların; 6 ise dönüşü de 80 km hızla hesaplayanların bulduğu değerdir."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-020",
+   "subject": "muhasebe",
+   "topic": "muhasebe.bilanco-analiz",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "muhasebe"
+    }
+   ],
+   "passage": "Bir işletmenin dönem sonu bilançosuna ilişkin bilgiler şöyledir:\n\nToplam aktifler 2.000.000 TL, uzun vadeli yabancı kaynaklar 400.000 TL'dir. İşletmenin kaldıraç oranı (Yabancı Kaynaklar / Toplam Kaynaklar) 0,60; cari oranı (Dönen Varlıklar / Kısa Vadeli Yabancı Kaynaklar) 1,60 ve asit-test oranı ((Dönen Varlıklar − Stoklar) / Kısa Vadeli Yabancı Kaynaklar) 1,10'dur.",
+   "stem": "Bu bilgilere göre işletmenin stokları kaç TL'dir?",
+   "options": {
+    "A": "400.000",
+    "B": "480.000",
+    "C": "600.000",
+    "D": "720.000",
+    "E": "880.000"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "KVYK 800.000 TL bulunur; dönen varlıklar 1.280.000 TL, asit-test payı 880.000 TL olduğundan stoklar 400.000 TL'dir.",
+    "steps": [
+     "Toplam kaynaklar = toplam aktifler = 2.000.000 TL.",
+     "Yabancı kaynaklar = 0,60 × 2.000.000 = 1.200.000 TL.",
+     "Kısa vadeli yabancı kaynaklar = 1.200.000 − 400.000 = 800.000 TL.",
+     "Dönen varlıklar = 1,60 × 800.000 = 1.280.000 TL.",
+     "Dönen varlıklar − stoklar = 1,10 × 800.000 = 880.000 TL.",
+     "Stoklar = 1.280.000 − 880.000 = 400.000 TL.",
+     "480.000 TL net işletme sermayesi, 720.000 TL duran varlıklar, 880.000 TL asit-test payıdır; 600.000 TL ise uzun vadeli yabancı kaynakları düşmeden tüm yabancı kaynakları payda almanın sonucudur."
+    ],
+    "tip": "Oranlardan geriye kalem bulurken önce ortak paydayı (KVYK) kesinleştir; kaldıraç oranı tüm yabancı kaynakları verir, uzun vadeli kısmı düşmeyi unutma."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-021",
+   "subject": "muhasebe",
+   "topic": "muhasebe.maliyet",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "muhasebe"
+    }
+   ],
+   "table": {
+    "columns": [
+     "Bilgi",
+     "Tutar / Miktar"
+    ],
+    "rows": [
+     [
+      "Tahmini dönem genel üretim giderleri",
+      "480.000 TL"
+     ],
+     [
+      "Tahmini dönem makine saati",
+      "16.000 saat"
+     ],
+     [
+      "Fiilî dönem genel üretim giderleri",
+      "525.000 TL"
+     ],
+     [
+      "Fiilî dönem makine saati",
+      "15.000 saat"
+     ],
+     [
+      "Siparişin direkt ilk madde ve malzeme gideri",
+      "22.000 TL"
+     ],
+     [
+      "Siparişin direkt işçilik gideri",
+      "14.000 TL"
+     ],
+     [
+      "Sipariş için kullanılan makine saati",
+      "300 saat"
+     ],
+     [
+      "Sipariş için harcanan direkt işçilik saati",
+      "500 saat"
+     ]
+    ]
+   },
+   "stem": "Normal maliyet yöntemini uygulayan ve genel üretim giderlerini dönem başında makine saatine göre belirlediği yükleme oranıyla siparişlere yükleyen bir işletmenin verileri tabloda verilmiştir. Buna göre siparişin maliyeti kaç TL'dir?",
+   "options": {
+    "A": "36.000",
+    "B": "45.000",
+    "C": "46.500",
+    "D": "51.000",
+    "E": "53.500"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Yükleme oranı 480.000 / 16.000 = 30 TL; siparişe 300 × 30 = 9.000 TL GÜG yüklenir ve maliyet 22.000 + 14.000 + 9.000 = 45.000 TL olur.",
+    "steps": [
+     "Normal maliyette GÜG, tahmini verilerden hesaplanan oranla yüklenir: 480.000 / 16.000 = 30 TL/makine saati.",
+     "Siparişe yüklenen GÜG = 300 × 30 = 9.000 TL.",
+     "Sipariş maliyeti = 22.000 + 14.000 + 9.000 = 45.000 TL.",
+     "Fiilî oranı (525.000 / 15.000 = 35 TL) kullanmak 46.500 TL'ye, direkt işçilik saatini esas almak 51.000 TL'ye götürür; GÜG'ü hiç yüklememek 36.000 TL verir."
+    ],
+    "tip": "Normal maliyet yönteminde direkt giderler fiilî, genel üretim giderleri ise önceden belirlenmiş (tahmini) oranla yüklenir; fiilî GÜG verisi çeldirici amaçlıdır."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-022",
+   "subject": "oabt-edebiyat",
+   "topic": "oabt-edebiyat.yeni-turk-dili",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "oabt",
+     "level": "lisans",
+     "area": "oabt-edebiyat"
+    }
+   ],
+   "stem": "Aşağıdaki sözcüklerin hangisinde ünsüz benzeşmesi (sertleşme) vardır?",
+   "options": {
+    "A": "Kitapçı",
+    "B": "Gözcü",
+    "C": "Evde",
+    "D": "Yolcu",
+    "E": "Kalemlik"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Kitapçı sözcüğünde sert ünsüz p ile biten köke gelen -cı eki -çı olmuştur; bu bir ünsüz benzeşmesidir.",
+    "steps": [
+     "Ünsüz benzeşmesinde sert ünsüzle (f, s, t, k, ç, ş, h, p) biten sözcüğe c, d, g ile başlayan bir ek gelince bu ünsüzler ç, t, k olur.",
+     "Kitap + -cı birleşiminde kök sert ünsüz p ile bittiği için ek -çı olmuş ve kitapçı biçimi oluşmuştur.",
+     "Gözcü sözcüğünde kök yumuşak z ünsüzüyle bittiği için ek değişmemiştir.",
+     "Evde ve yolcu sözcüklerinde de kökler yumuşak ünsüzle (v, l) biter; ek ünsüzü d ve c olarak kalmıştır.",
+     "Kalemlik sözcüğüne gelen -lik ekinin ilk ünsüzü sertleşen ünsüzlerden değildir; bu nedenle benzeşme yoktur."
+    ],
+    "tip": "Sertleşmeyi bulmak için kökün son sesine bakın: \"Fe Sa Tı Ke Ç Şa H Pa\" ünsüzlerinden biri varsa c, d, g ile başlayan ek ç, t, k olur."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-023",
+   "subject": "oabt-sinif",
+   "topic": "oabt-sinif.alan-egitimi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "oabt",
+     "level": "lisans",
+     "area": "oabt-sinif"
+    }
+   ],
+   "stem": "Sınıf öğretmeni Nermin Hanım, 4. sınıf öğrencileriyle köyün çobanı Yusuf'un sürüyü bir süreliğine başka birine emanet edip kaybolan kuzuyu aramak için dağa çıktığı bir hikâye okur. Ardından Derya'dan Yusuf rolüne girmesini ve sınıfın önüne konan sandalyeye oturmasını ister. Diğer öğrenciler Derya'ya \"Sürüyü neden başkasına bıraktın?\", \"Kuzuyu bulamasaydın köylülere ne söyleyecektin?\" gibi sorular yöneltir. Derya, rolünden çıkmadan soruları Yusuf'un duyguları ve bakış açısıyla yanıtlar. Buna göre öğretmenin kullandığı drama tekniği aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Donuk imge",
+    "B": "Sıcak sandalye",
+    "C": "Duvardaki rol",
+    "D": "Düşünce izleme",
+    "E": "Toplantı düzenleme"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Bir öğrencinin karakter rolünde sandalyeye oturup sınıfın sorularını karakterin bakış açısıyla yanıtlaması sıcak sandalye tekniğidir.",
+    "steps": [
+     "Senaryoda bir öğrenci hikâye karakterinin rolüne giriyor ve grubun önünde oturuyor.",
+     "Diğer öğrenciler karaktere davranışlarının nedenlerini soruyor; rol alan öğrenci rolden çıkmadan yanıtlıyor. Bu, sıcak sandalye tekniğinin temel özelliğidir.",
+     "Donuk imgede öğrenciler bir anı hareketsiz bir görüntüyle canlandırır; soru-cevap yoktur.",
+     "Duvardaki rolde karakterin çizilen silüetine özellikleri ve duyguları yazılır.",
+     "Düşünce izlemede donmuş bir görüntüdeki karaktere dokunulunca o kişi iç sesini söyler; sınıfın sorularına yanıt verilmez.",
+     "Toplantı düzenlemede tüm grup rol içinde bir araya gelip ortak bir sorunu tartışır; tek bir karakter sorgulanmaz."
+    ],
+    "tip": "Drama tekniği sorularında 'tek karakter + grubun soruları + rol içinde yanıt' üçlüsünü görürseniz sıcak sandalyeyi düşünün; donmuş görüntüye dokunarak düşünceyi söyletmek ise düşünce izlemedir."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-024",
+   "subject": "tarih",
+   "topic": "tarih.ataturk-donemi-dis-politika",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Lozan Konferansı'nda çözüme kavuşturulamayan Musul sorunu, 1926'da Türkiye, İngiltere ve Irak arasında imzalanan Ankara Antlaşması ile sonuçlanmıştır.",
+   "items": [
+    "I. Sorunun Türkiye ile İngiltere arasında ikili görüşmelerle çözülmesi denenmiştir.",
+    "II. Sorun, çözüm için Milletler Cemiyeti'ne götürülmüştür.",
+    "III. Ankara Antlaşması ile Musul, Türkiye sınırları içine katılmıştır."
+   ],
+   "stem": "Musul sorunu ile ilgili yukarıdakilerden hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "Yalnız III",
+    "D": "I ve II",
+    "E": "I, II ve III"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Musul sorunu önce Türkiye ile İngiltere arasında ikili görüşmelerle, ardından Milletler Cemiyeti aracılığıyla ele alınmış; Ankara Antlaşması ile Musul Irak'a bırakılmıştır.",
+    "steps": [
+     "I. öncül: Lozan'da sorunun Türkiye ile İngiltere arasında ikili görüşmelerle çözülmesi kararlaştırılmış, 1924'teki Haliç Konferansı'ndan sonuç çıkmamıştır. Doğru.",
+     "II. öncül: İkili görüşmeler sonuç vermeyince sorun Milletler Cemiyeti'ne götürülmüştür. Doğru.",
+     "III. öncül: 1926 Ankara Antlaşması ile Musul Irak'a bırakılmış, Türkiye'ye bölgenin petrol gelirinden 25 yıl süreyle %10 pay verilmiştir. Yanlış.",
+     "Doğru öncüller I ve II'dir."
+    ],
+    "tip": "Musul sorununun yolu: Lozan → ikili görüşme (Haliç Konferansı) → Milletler Cemiyeti → 1926 Ankara Antlaşması (Musul Irak'a, petrol gelirinden pay Türkiye'ye)."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-025",
+   "subject": "tarih",
+   "topic": "tarih.kurtulus-savasi-hazirlik",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "20-22 Ekim 1919 tarihlerinde Amasya'da, Temsil Heyeti adına Mustafa Kemal Paşa ile İstanbul Hükûmeti adına Bahriye Nazırı Salih Paşa arasında görüşmeler yapılmıştır. Görüşmelerde Sivas Kongresi kararlarının tanınması ve Meclis-i Mebusan'ın toplanması gibi konular ele alınmıştır.",
+   "stem": "Bu görüşmelerin Millî Mücadele açısından taşıdığı önem aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "İstanbul Hükûmeti'nin Temsil Heyeti'ni resmî muhatap olarak kabul etmesi",
+    "B": "Manda ve himaye düşüncesinin ilk kez açıkça reddedilmesi",
+    "C": "Ulusal egemenliğe dayalı yeni bir meclisin Ankara'da açılması",
+    "D": "Kuvâ-yı Milliye birliklerinin düzenli orduya dönüştürülmesi",
+    "E": "İtilaf Devletleri'nin Temsil Heyeti'ni hukuken tanıması"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Amasya Görüşmeleri'nde İstanbul Hükûmeti, Temsil Heyeti'ni muhatap alarak bu kurulun varlığını hukuken tanımış oldu.",
+    "steps": [
+     "Görüşmeler, İstanbul Hükûmeti'nin bir nazırı ile Temsil Heyeti arasında yapılmıştır; bu durum İstanbul Hükûmeti'nin Temsil Heyeti'ni resmî muhatap saydığını gösterir.",
+     "Manda ve himayenin reddi Erzurum ve Sivas kongrelerinde dile getirilmiştir; Amasya Görüşmeleri'nin özgün önemi değildir.",
+     "Ulusal egemenliğe dayalı meclis 23 Nisan 1920'de açılan TBMM'dir; görüşmelerden sonraki bir gelişmedir.",
+     "Düzenli ordunun kurulması TBMM döneminde gerçekleşmiştir.",
+     "Görüşmeler İtilaf Devletleri ile yapılmamıştır; bu nedenle onların tanıması söz konusu değildir."
+    ],
+    "tip": "Amasya Görüşmeleri = İstanbul Hükûmeti'nin Temsil Heyeti'ni tanıması; Amasya Genelgesi ile karıştırma."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-026",
+   "subject": "tarih",
+   "topic": "tarih.osmanli-siyasi",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "stem": "II. Viyana Kuşatması'nın ardından Kutsal İttifak devletleriyle sürdürülen savaşları sona erdiren ve Osmanlı Devleti'nin ilk kez büyük çapta toprak kaybettiği antlaşma aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Zitvatorok",
+    "B": "Pasarofça",
+    "C": "Prut",
+    "D": "Karlofça",
+    "E": "Küçük Kaynarca"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "1699'da imzalanan Karlofça Antlaşması, Osmanlı Devleti'nin ilk büyük toprak kaybını yaşadığı antlaşmadır.",
+    "steps": [
+     "1683 II. Viyana Kuşatması'nın başarısızlığından sonra Kutsal İttifak ile yapılan savaşlar 1699 Karlofça Antlaşması ile sona ermiştir.",
+     "Bu antlaşmayla Macaristan'ın büyük bölümü, Mora ve Podolya gibi topraklar kaybedilmiş; duraklama dönemi sona ermiş, gerileme dönemi başlamıştır.",
+     "Zitvatorok (1606) Avusturya ile eşitlik sağlayan, Pasarofça (1718) Avusturya ve Venedik ile yapılan, Prut (1711) Rusya'ya karşı kazanılan, Küçük Kaynarca (1774) ise Rusya ile imzalanan antlaşmalardır; hiçbiri ilk büyük toprak kaybı değildir."
+    ],
+    "tip": "Karlofça = ilk büyük toprak kaybı ve gerileme döneminin başlangıcı."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-027",
+   "subject": "tarih",
+   "topic": "tarih.osmanli-yenilesme",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "23 Aralık 1876'da ilan edilen Kanunuesasi ile Osmanlı Devleti'nde ilk kez anayasal düzene geçilmiş ve I. Meşrutiyet dönemi başlamıştır.",
+   "items": [
+    "I. Padişaha meclisi açma ve kapatma yetkisi tanınmıştır.",
+    "II. Bakanlar, yaptıkları işlerden dolayı meclise karşı sorumlu tutulmuştur.",
+    "III. Meclis-i Mebusan üyeleri seçimle, Ayan Meclisi üyeleri padişah tarafından belirlenmiştir."
+   ],
+   "stem": "Kanunuesasi ile ilgili yukarıdakilerden hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız III",
+    "C": "I ve II",
+    "D": "I ve III",
+    "E": "II ve III"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Kanunuesasi'de padişah meclisi açıp kapatabilir, Ayan üyelerini atar; Mebusan seçimle gelir. Bakanlar ise padişaha karşı sorumludur.",
+    "steps": [
+     "I. öncül: Meclisi açma ve kapatma yetkisi padişaha verilmiştir. Doğru.",
+     "II. öncül: Kanunuesasi'de bakanlar meclise değil padişaha karşı sorumludur; hükûmetin meclise karşı sorumluluğu 1909 değişiklikleriyle getirilmiştir. Yanlış.",
+     "III. öncül: Meclis-i Umumi iki kanatlıdır; Mebusan üyeleri seçimle gelir, Ayan üyelerini padişah atar. Doğru.",
+     "Doğru öncüller I ve III'tür."
+    ],
+    "tip": "1876 Kanunuesasi'de yetkinin ağırlığı padişahtadır; hükûmetin meclise karşı sorumluluğu II. Meşrutiyet'teki 1909 değişiklikleriyle gelmiştir."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-028",
+   "subject": "tarih",
+   "topic": "tarih.inkilaplar",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "1925 yılında çıkarılan bir kanunla tekke, zaviye ve türbeler kapatılmıştır. Aynı kanunla şeyhlik, dervişlik, müritlik gibi unvanların kullanılması ve bunlara bağlı hizmetlerin yürütülmesi yasaklanmıştır.",
+   "stem": "Bu düzenlemeyle aşağıdakilerden hangisinin amaçlandığı söylenebilir?",
+   "options": {
+    "A": "Eğitim ve öğretimin tek çatı altında toplanması",
+    "B": "Ölçü ve tartıda uluslararası birliğin sağlanması",
+    "C": "Toplumda dinî unvanlara dayalı otoritenin kaldırılması",
+    "D": "Okur yazar oranının kısa sürede artırılması",
+    "E": "Kadınlara seçme ve seçilme hakkının tanınması"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Tekke ve zaviyelerin kapatılması ve dinî unvanların yasaklanması, toplum yaşamında bu unvanlara dayanan otoritenin ortadan kaldırılmasını amaçlamıştır.",
+    "steps": [
+     "Kanun, tekke ve zaviyeleri kapatıp şeyhlik, dervişlik gibi unvanları yasaklamıştır; bu unvanların toplumda kurduğu nüfuz böylece ortadan kaldırılmak istenmiştir.",
+     "Eğitimin tek çatı altında toplanması 1924 Tevhid-i Tedrisat Kanunu ile ilgilidir.",
+     "Ölçü birliği 1931'deki düzenlemeyle, okur yazar oranının artırılması 1928 Harf İnkılabı ve Millet Mektepleri ile ilgilidir.",
+     "Kadınlara siyasi haklar 1930 ve 1934 düzenlemeleriyle tanınmıştır; parçadaki düzenlemeyle ilgisi yoktur."
+    ],
+    "tip": "İnkılabı amacıyla eşleştir: tekke ve zaviyelerin kapatılması toplumsal alandaki laikleşmeyi hedefler, eğitim ya da hukuk birliğini değil."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-029",
+   "subject": "tarih",
+   "topic": "tarih.ataturk-donemi-ic-politika",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "TBMM, 3 Mart 1924'te halifeliği kaldıran kanunu kabul etmiştir. Meclis aynı oturumda devlet yapısını ve toplum hayatını etkileyecek başka önemli kanunları da kabul etmiştir.",
+   "items": [
+    "I. Şeriye ve Evkaf Vekâletinin kaldırılması",
+    "II. Öğretim birliğini sağlayan Tevhid-i Tedrisat Kanunu'nun kabulü",
+    "III. Tekke, zaviye ve türbelerin kapatılması"
+   ],
+   "stem": "Yukarıdakilerden hangileri bu tarihte TBMM'nin kabul ettiği düzenlemelerdendir?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "I ve II",
+    "C": "I ve III",
+    "D": "II ve III",
+    "E": "I, II ve III"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "3 Mart 1924'te halifelikle birlikte Şeriye ve Evkaf Vekâleti kaldırılmış, Tevhid-i Tedrisat Kanunu da kabul edilmiştir. Tekke ve zaviyeler ise 30 Kasım 1925'te kapatılmıştır.",
+    "steps": [
+     "I. öncül: Şeriye ve Evkaf Vekâleti 3 Mart 1924'te kaldırılmış, yerine Diyanet İşleri Reisliği ve Evkaf Umum Müdürlüğü kurulmuştur. Bu öncül doğrudur.",
+     "II. öncül: Bütün eğitim ve öğretim kurumlarını Maarif Vekâletine bağlayan Tevhid-i Tedrisat Kanunu da 3 Mart 1924'te kabul edilmiştir. Bu öncül de doğrudur.",
+     "III. öncül: Tekke, zaviye ve türbeler 30 Kasım 1925'te kapatılmıştır. Bu düzenleme 1924'e ait olmadığı için öncül yanlıştır.",
+     "Doğru öncüller I ve II olduğundan III'ü içeren seçenekler elenir. Cevap \"I ve II\" seçeneğidir."
+    ],
+    "tip": "3 Mart 1924'te kabul edilen düzenlemeleri birlikte öğrenin: halifeliğin kaldırılması, Şeriye ve Evkaf Vekâletinin kaldırılması, Tevhid-i Tedrisat Kanunu ve Erkân-ı Harbiye Vekâletinin kaldırılması. Şapka Kanunu ile tekke ve zaviyelerin kapatılması ise 1925'e aittir."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-030",
+   "subject": "turkce",
+   "topic": "turkce.yapi-bilgisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "__Yolcu__ (I), sabahın ilk ışıklarıyla __evlerimizin__ (II) önünden geçip __dağların__ (III) eteğindeki __bağlara__ (IV) doğru ağır adımlarla __yürüyordu__ (V).",
+   "stem": "Bu cümlede numaralanmış sözcüklerden hangisi yapım eki almıştır?",
+   "options": {
+    "A": "I",
+    "B": "II",
+    "C": "III",
+    "D": "IV",
+    "E": "V"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "\"Yolcu\" sözcüğü \"yol\" ismine isimden isim yapım eki \"-cu\" getirilerek türetilmiştir; öteki sözcükler yalnızca çekim eki almıştır.",
+    "steps": [
+     "Yolcu: yol (isim kökü) + -cu (isimden isim yapım eki); sözcük türemiştir.",
+     "Evlerimizin: ev + -ler (çoğul) + -imiz (iyelik) + -in (tamlayan); yalnızca çekim ekleri vardır.",
+     "Dağların: dağ + -lar + -ın; yalnızca çekim ekleri vardır.",
+     "Bağlara: bağ + -lar + -a (yönelme); yalnızca çekim ekleri vardır.",
+     "Yürüyordu: yürü- + -yor + -du; kip ve zaman ekleri çekim ekidir.",
+     "Ek sayısının çok olması sözcüğü türemiş yapmaz; yapım eki alan tek sözcük \"yolcu\"dur."
+    ],
+    "tip": "Ek sayısına aldanma: çoğul, iyelik, hâl, kip ve kişi ekleri ne kadar çok olursa olsun sözcüğün yapısını değiştirmez."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-031",
+   "subject": "turkce",
+   "topic": "turkce.yapi-bilgisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Aşağıdakilerin hangisinde sözcüğün yapısıyla ilgili verilen bilgi __yanlıştır__?",
+   "options": {
+    "A": "\"gözlük\" sözcüğü, isim köküne isimden isim yapım eki getirilerek türetilmiştir.",
+    "B": "\"yazdık\" sözcüğünde fiil kökü yalnızca çekim ekleri almıştır.",
+    "C": "\"durgun\" sözcüğü, isim köküne isimden isim yapım eki getirilerek türetilmiştir.",
+    "D": "\"evlerimizden\" sözcüğünde isim kökü yalnızca çekim ekleri almıştır.",
+    "E": "\"başladık\" sözcüğünde isim köküne isimden fiil yapım eki getirilmiştir."
+   },
+   "answer": "C",
+   "solution": {
+    "short": "\"Durgun\" sözcüğünün kökü isim değil, \"dur-\" fiilidir. Bu köke gelen \"-gun\" de fiilden isim yapım ekidir. Bu yüzden verilen bilgi yanlıştır.",
+    "steps": [
+     "\"gözlük\": göz (isim kökü) + -lük (isimden isim yapım eki). Verilen bilgi doğrudur.",
+     "\"yazdık\": yaz- (fiil kökü) + -dı (bilinen geçmiş zaman eki) + -k (1. çoğul kişi eki). Bu eklerin ikisi de çekim ekidir. Bilgi doğrudur.",
+     "\"durgun\": dur- (fiil kökü) + -gun (fiilden isim yapım eki). Kök isim değil fiildir, ek de isimden isim yapım eki değildir. Bilgi yanlıştır.",
+     "\"evlerimizden\": ev (isim kökü) + -ler (çokluk eki) + -imiz (iyelik eki) + -den (ayrılma hâli eki). Bu eklerin hepsi çekim ekidir. Bilgi doğrudur.",
+     "\"başladık\": baş (isim kökü) + -la (isimden fiil yapım eki) + -dı + -k. Gövde, isim köküne isimden fiil yapım eki getirilerek kurulmuştur. Bilgi doğrudur."
+    ],
+    "tip": "Kökü bulmak için sözcüğün sonundan ekleri tek tek at. Kalan anlamlı en küçük parçanın \"-mak\" alıp alamadığına bak: alabiliyorsa fiil kökü, alamıyorsa isim köküdür. Ekin türünü de kökün ve eklendikten sonra oluşan sözcüğün türüne göre belirle."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-032",
+   "subject": "turkce",
+   "topic": "turkce.yapi-bilgisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Yaşlı __ustanın__ (I) __bakışı__ (II), tezgâhtaki __tahtalara__ (III) takıldı; o, __demirciden__ (IV) aldığı çekici __sessizce__ (V) yere bıraktı.",
+   "stem": "Bu cümlede numaralanmış sözcüklerden hangisinin kökü fiildir?",
+   "options": {
+    "A": "I",
+    "B": "II",
+    "C": "III",
+    "D": "IV",
+    "E": "V"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "\"Bakışı\" sözcüğü \"bak-\" fiil köküne \"-ış\" fiilden isim yapım eki getirilerek türetilmiştir; kökü fiildir.",
+    "steps": [
+     "Ustanın: usta (isim kökü) + -nın; kök isimdir.",
+     "Bakışı: bak- (fiil kökü) + -ış (fiilden isim yapım eki) + -ı; kök fiildir.",
+     "Tahtalara: tahta (isim kökü) + -lar + -a; kök isimdir.",
+     "Demirciden: demir (isim kökü) + -ci + -den; türemiş olsa da kök isimdir.",
+     "Sessizce: ses (isim kökü) + -siz + -ce; türemiş olsa da kök isimdir."
+    ],
+    "tip": "Sözcüğün bugünkü türü (isim, zarf vb.) kökün türünü göstermez; ekleri ayıklayıp yalnızca köke bak."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-033",
+   "subject": "turkce",
+   "topic": "turkce.yapi-bilgisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Aşağıdaki sözcüklerden hangisinin kökü isim __değildir__?",
+   "options": {
+    "A": "gözlemci",
+    "B": "başarı",
+    "C": "yapıt",
+    "D": "yaşlanmak",
+    "E": "tuzluk"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "\"Yapıt\" sözcüğü \"yap-\" fiil köküne \"-ıt\" eki getirilerek türetilmiştir; kökü fiildir.",
+    "steps": [
+     "Gözlemci: göz (isim kökü) + -le + -m + -ci; araya fiil gövdesi girse de kök isimdir.",
+     "Başarı: baş (isim kökü) + -ar + -ı; kök isimdir.",
+     "Yapıt: yap- (fiil kökü) + -ıt (fiilden isim yapım eki); kök fiildir.",
+     "Yaşlanmak: yaş (isim kökü) + -la + -n + -mak; kök isimdir.",
+     "Tuzluk: tuz (isim kökü) + -luk; kök isimdir."
+    ],
+    "tip": "Gövdesi fiil olan bir sözcüğün kökü isim olabilir; \"başar-, gözle-, yaşlan-\" gibi gövdelerde en baştaki isim köke dikkat et."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-034",
+   "subject": "turkce",
+   "topic": "turkce.yapi-bilgisi",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Aşağıdaki sözcüklerden hangisi yapıca türemiş bir sözcüktür?",
+   "options": {
+    "A": "ağaçlar",
+    "B": "kuşlarımız",
+    "C": "bahçede",
+    "D": "evlerden",
+    "E": "balıkçı"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "\"Balıkçı\" sözcüğü \"balık\" ismine isimden isim yapım eki \"-çı\" getirilerek türetilmiştir.",
+    "steps": [
+     "Ağaçlar: ağaç + -lar (çoğul eki); basittir.",
+     "Kuşlarımız: kuş + -lar + -ımız (iyelik eki); basittir.",
+     "Bahçede: bahçe + -de (bulunma hâli eki); basittir.",
+     "Evlerden: ev + -ler + -den (ayrılma hâli eki); basittir.",
+     "Balıkçı: balık + -çı (isimden isim yapım eki); yeni anlamlı bir sözcük türediği için türemiştir."
+    ],
+    "tip": "Ek, sözcüğe yeni bir anlam kazandırıp yeni bir sözcük oluşturuyorsa yapım ekidir; yalnızca görev yüklüyorsa çekim ekidir."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-035",
+   "subject": "turkce",
+   "topic": "turkce.yapi-bilgisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "items": [
+    "I. Çocuklar __denizde__ saatlerce yüzüp kumsalda dinlendi.",
+    "II. Kasabanın __yolcuları__ istasyonda trenin gelmesini bekliyordu.",
+    "III. Dedem __gözlüğünü__ yine bahçedeki masada unutmuş."
+   ],
+   "stem": "Bu cümlelerin hangilerinde altı çizili sözcük yapım eki almıştır?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "I ve III",
+    "E": "II ve III"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "\"Yolcuları\" ve \"gözlüğünü\" sözcüklerinde yapım eki vardır; \"denizde\" yalnızca çekim eki almıştır.",
+    "steps": [
+     "I: \"deniz-de\" sözcüğünde \"-de\" bulunma hâli ekidir, yani çekim ekidir; kök anlamını değiştirmez. Sözcük basit yapılıdır.",
+     "II: \"yol-cu-lar-ı\" sözcüğünde \"-cu\" ekli \"yol\" adından yeni bir ad türetir; bu ek yapım ekidir. \"-lar\" ve \"-ı\" ise çekim ekidir.",
+     "III: \"göz-lük-ü-n-ü\" sözcüğünde \"-lük\" ekli \"göz\" adından yeni anlamlı bir ad türetir; bu ek yapım ekidir.",
+     "Yapım eki alan sözcükler yalnızca II ve III'tedir; I'i içeren kümeler elenir."
+    ],
+    "tip": "Eki atınca kalan sözcüğün anlamı korunup yalnızca durumu, sayısı ya da iyeliği değişiyorsa çekim eki; yeni bir kavram ortaya çıkıyorsa yapım eki vardır."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-036",
+   "subject": "turkce",
+   "topic": "turkce.yapi-bilgisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Pazardaki __satıcılar__ (I), __renkli__ (II) tezgâhlarına __domatesleri__ (III) özenle dizerken müşterilere __sevgiyle__ (IV) __gülümsüyordu__ (V).",
+   "stem": "Bu cümlede numaralanmış sözcüklerden hangisi yapı bakımından ötekilerden farklıdır?",
+   "options": {
+    "A": "I",
+    "B": "II",
+    "C": "III",
+    "D": "IV",
+    "E": "V"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "\"Domatesleri\" yalnızca çekim ekleri almış basit bir sözcüktür; diğerleri yapım eki almış türemiş sözcüklerdir.",
+    "steps": [
+     "I: \"sat-ıcı-lar\" sözcüğünde \"-ıcı\" fiilden ad türeten yapım ekidir; sözcük türemiştir.",
+     "II: \"renk-li\" sözcüğünde \"-li\" addan ad türeten yapım ekidir; sözcük türemiştir.",
+     "III: \"domates-ler-i\" sözcüğünde \"-ler\" çoğul eki, \"-i\" belirtme hâli ekidir; ikisi de çekim ekidir, sözcük basittir.",
+     "IV: \"sev-gi-yle\" sözcüğünde \"-gi\" fiilden ad türeten yapım ekidir; sözcük türemiştir.",
+     "V: \"gül-ümse-yor-du\" sözcüğünde \"-ümse\" fiilden fiil türeten yapım ekidir; sözcük türemiştir.",
+     "Dört sözcük türemiş, yalnızca \"domatesleri\" basit yapılı olduğundan ötekilerden ayrılır."
+    ],
+    "tip": "Yapı sorularında sözcüğün sonundaki çekim eklerini ayıkla, kalan gövdede yapım eki olup olmadığına bak; sözcüğün uzunluğu yapısı hakkında ipucu vermez."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-037",
+   "subject": "uluslararasi-iliskiler",
+   "topic": "uluslararasi-iliskiler.turk-dis-politikasi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "uluslararasi-iliskiler"
+    }
+   ],
+   "stem": "1936 tarihli Montrö Boğazlar Sözleşmesi ile ilgili aşağıdaki ifadelerden hangisi __yanlıştır__?",
+   "options": {
+    "A": "Türkiye'ye Boğazlar bölgesini yeniden silahlandırma hakkı tanınmıştır.",
+    "B": "Lozan'da kurulan Uluslararası Boğazlar Komisyonu varlığını sürdürmüş, başkanlığı Türkiye'ye verilmiştir.",
+    "C": "Barış zamanında ticaret gemileri, bayrağı ve yükü ne olursa olsun geçiş serbestliğine sahiptir.",
+    "D": "Karadeniz'e kıyısı olmayan devletlerin savaş gemilerinin bu denizde kalış süresi sınırlandırılmıştır.",
+    "E": "Türkiye'nin savaşan taraf olduğu durumda savaş gemilerinin geçişi Türk Hükûmetinin takdirine bırakılmıştır."
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Montrö Sözleşmesi, Lozan'da kurulan Uluslararası Boğazlar Komisyonu'nu kaldırmış ve görevlerini Türkiye'ye devretmiştir; komisyonun sürdüğünü söyleyen ifade yanlıştır.",
+    "steps": [
+     "Lozan Antlaşması (1923) Boğazlar bölgesini silahtan arındırmış ve geçişi denetlemek için Uluslararası Boğazlar Komisyonu kurmuştu.",
+     "Montrö Sözleşmesi (1936) bu komisyonu kaldırmış, görevlerini Türk Hükûmetine devretmiştir; bu nedenle komisyonun sürdüğünü ve başkanlığının Türkiye'ye verildiğini söyleyen ifade yanlıştır.",
+     "Türkiye, sözleşmeyle Boğazlar bölgesini yeniden silahlandırma hakkını kazanmıştır.",
+     "Barış zamanında ticaret gemilerine bayrak ve yük ayrımı gözetilmeden tam geçiş serbestliği tanınmıştır.",
+     "Karadeniz'e kıyısı olmayan devletlerin savaş gemilerinin bu denizde kalış süresi sınırlıdır (21 gün).",
+     "Türkiye savaşta ise savaş gemilerinin geçişi tamamen Türk Hükûmetinin takdirindedir."
+    ],
+    "tip": "Lozan = silahsızlandırma ve uluslararası komisyon; Montrö = komisyonun kaldırılması, egemenliğin ve silahlandırma hakkının Türkiye'ye geçmesi."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-038",
+   "subject": "vatandaslik",
+   "topic": "vatandaslik.hukuka-giris",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "stem": "Aşağıdakilerden hangisi tek taraflı bir hukuki işleme örnektir?",
+   "options": {
+    "A": "Bir konutun kiralanması için sözleşme yapılması",
+    "B": "Bir çocuğun sağ olarak dünyaya gelmesi",
+    "C": "Trafik kazasında başkasının aracına zarar verilmesi",
+    "D": "Bir kişinin malını bağışlama sözleşmesiyle devretmesi",
+    "E": "Bir kişinin mirasına ilişkin vasiyetname düzenlemesi"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Vasiyetname, tek bir kişinin irade açıklamasıyla hukuki sonuç doğuran tek taraflı bir hukuki işlemdir.",
+    "steps": [
+     "Hukuki işlem, hukuki sonuç doğurmaya yönelik irade açıklamasıdır; tek kişinin iradesiyle doğuyorsa tek taraflıdır.",
+     "Vasiyetname yalnızca miras bırakanın iradesiyle kurulur; karşı tarafın kabulü gerekmez.",
+     "Kira ve bağışlama sözleşmeleri karşılıklı ve birbirine uygun irade açıklamalarıyla kurulduğundan iki taraflı hukuki işlemdir.",
+     "Doğum, iradeye bağlı olmadan hukuki sonuç doğuran bir hukuki olaydır.",
+     "Trafik kazasında zarar verme, sonucu kişinin iradesine bağlı olmayan bir hukuki fiildir (haksız fiil)."
+    ],
+    "tip": "Bağışlama yalnız bir tarafa borç yükler ama yine de sözleşmedir; tek tarafa borç yükleyen sözleşmeyi tek taraflı hukuki işlemle karıştırma."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-039",
+   "subject": "vatandaslik",
+   "topic": "vatandaslik.yargi",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Bir devlet üniversitesinde memur olarak çalışan Elif, başka bir ile atanmasına ilişkin işlemin hukuka aykırı olduğunu düşünmektedir. Elif, bu atama işleminin iptal edilmesi için dava açmaya karar vermiştir.",
+   "stem": "Buna göre Elif'in davasını hangi mahkemede açması gerekir?",
+   "options": {
+    "A": "İdare mahkemesi",
+    "B": "İş mahkemesi",
+    "C": "Asliye hukuk mahkemesi",
+    "D": "Vergi mahkemesi",
+    "E": "Asliye ceza mahkemesi"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Memurun atanması bir idari işlemdir; idari işlemin iptali için açılan dava idare mahkemesinde görülür.",
+    "steps": [
+     "Atama işlemi, idarenin kamu gücüne dayanarak tek taraflı yaptığı bir idari işlemdir.",
+     "İdari işlemlere karşı açılan iptal davaları idari yargının genel görevli ilk derece mahkemesi olan idare mahkemesinde görülür.",
+     "İş mahkemesi işçi ile işveren arasındaki uyuşmazlıklara bakar; Elif işçi değil memurdur.",
+     "Vergi mahkemesi idari yargıdadır ama yalnızca vergi ve benzeri mali uyuşmazlıklara bakar.",
+     "Asliye hukuk ve asliye ceza mahkemeleri adli yargıda yer alır; idari işlemin iptalini görmez."
+    ],
+    "tip": "Davalı taraf idare ve konu bir idari işlemin iptali ise yol idari yargıdır; konu vergi değilse görevli mahkeme idare mahkemesidir."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261203-040",
+   "subject": "vatandaslik",
+   "topic": "vatandaslik.uluslararasi-kuruluslar",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "stem": "Aşağıdaki uluslararası kuruluş ve kuruluş yılı eşleştirmelerinden hangisi __yanlıştır__?",
+   "options": {
+    "A": "Birleşmiş Milletler - 1945",
+    "B": "Kuzey Atlantik Antlaşması Örgütü (NATO) - 1949",
+    "C": "Ekonomik İşbirliği ve Kalkınma Örgütü (OECD) - 1961",
+    "D": "Dünya Ticaret Örgütü (DTÖ) - 1985",
+    "E": "Şanghay İşbirliği Örgütü - 2001"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Dünya Ticaret Örgütü 1985'te değil, 1995'te kurulmuştur.",
+    "steps": [
+     "Birleşmiş Milletler, İkinci Dünya Savaşı'nın ardından 1945'te kurulmuştur.",
+     "NATO, ortak savunma amacıyla 1949'da kurulmuştur.",
+     "OECD, 1961'de kurulmuştur.",
+     "Şanghay İşbirliği Örgütü 2001'de kurulmuştur.",
+     "Dünya Ticaret Örgütü, GATT görüşmelerinin Uruguay Turu sonunda 1995'te kurulmuştur; verilen 1985 yılı yanlıştır."
+    ],
+    "tip": "DTÖ'yü kendinden önceki GATT düzeniyle karıştırma; GATT'ın yerini alan örgüt 1995'te çalışmaya başlamıştır."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  }
+ ]
+}
