@@ -1,0 +1,1896 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T01:53:31Z",
+ "model": "claude-opus-5-5",
+ "questions": [
+  {
+   "id": "g-20261205-001",
+   "subject": "calisma-ekonomisi",
+   "topic": "calisma-ekonomisi.sosyal-guvenlik",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "calisma-ekonomisi"
+    }
+   ],
+   "stem": "Zorunlu sosyal sigortayı ilk kez 1880'li yıllarda Almanya'da uygulayan bir sosyal güvenlik modeli vardır. Bu modelde finansman çalışan ve işveren primleriyle sağlanır, koruma çalışma ilişkisine bağlanır ve yardımlar sigortalının kazancıyla orantılı olarak belirlenir.\n\nBu özellikleri taşıyan sosyal güvenlik modeli aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Bismarck modeli",
+    "B": "Beveridge modeli",
+    "C": "Evrensel vatandaşlık modeli",
+    "D": "Bireysel tasarruf modeli",
+    "E": "Kamu yardımı modeli"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Primle finanse edilen, mesleğe dayalı ve kazançla orantılı yardım veren, ilk kez Almanya'da uygulanan model Bismarck modelidir.",
+    "steps": [
+     "Almanya'da 1883-1889 yılları arasında hastalık, iş kazası, yaşlılık ve malullük sigortaları zorunlu hâle getirilmiştir; bu düzenleme Bismarck modeli diye anılır.",
+     "Bismarck modelinde finansman işçi ve işveren primlerinden gelir, yardımlar ise kazançla orantılıdır.",
+     "Beveridge modeli ise İngiltere'de ortaya çıkmıştır; bütün yurttaşları kapsamayı ve eşit (sabit) miktarda yardım vermeyi amaçlar.",
+     "Evrensel vatandaşlık modeli ve kamu yardımı modeli vergiyle finanse edilir, prim ödemeye bağlı değildir. Bireysel tasarruf modeli de kişinin kendi hesabına dayanır; işveren primiyle kurulan kolektif bir sigorta değildir."
+    ],
+    "tip": "Bismarck modeli: prim, çalışma ilişkisi ve kazançla orantılı yardım. Beveridge modeli: bütün yurttaşlar, sabit yardım ve vergiyle finansman. İkisini bu üç ölçüte göre karşılaştırarak ayırt edebilirsin."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-002",
+   "subject": "cografya",
+   "topic": "cografya.iklim-bitki",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Türkiye'de Akdeniz ikliminin görüldüğü kıyı kuşağında yaygın olan bir bitki topluluğu, yaz kuraklığına dayanıklı ve kışın yaprağını dökmeyen çalılardan oluşur. Boyları genellikle 1-3 metre arasında değişen bu çalılar, özellikle kızılçam ormanlarının tahrip edildiği alanlarda yayılır.",
+   "stem": "Bu parçada özellikleri verilen bitki topluluğu aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Bozkır",
+    "B": "Maki",
+    "C": "Alpin çayır",
+    "D": "Kayın ormanı",
+    "E": "Kızılçam ormanı"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Akdeniz ikliminde görülen, yaz kuraklığına dayanıklı, her dem yeşil ve ormanların tahrip edildiği alanlarda yayılan çalı topluluğu makidir.",
+    "steps": [
+     "Parçadaki ipuçları şunlardır: Akdeniz kıyı kuşağı, yaz kuraklığına dayanıklılık, kışın yaprağını dökmeme, 1-3 metre boy, kızılçam ormanlarının tahrip edildiği alanlar.",
+     "Bozkır, İç Anadolu gibi yarı kurak alanlarda ilkbahar yağışlarıyla yeşeren ve yazın kuruyan otlardan oluşur, çalı topluluğu değildir.",
+     "Alpin çayır, yüksek dağlarda orman sınırının üstünde yazın yeşeren otlardan oluşur.",
+     "Kayın ormanı ve kızılçam ormanı ağaç topluluklarıdır; çalı formasyonu değildir.",
+     "Tüm özellikler maki ile uyuşur."
+    ],
+    "tip": "Bitki örtüsü sorularında önce iklimi, sonra bitkinin boyunu (ağaç, çalı, ot) belirle."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-003",
+   "subject": "cografya",
+   "topic": "cografya.cografi-konum",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Türkiye, 36° ile 42° kuzey paralelleri ve 26° ile 45° doğu meridyenleri arasında yer alır.",
+   "items": [
+    "I. 36° kuzey paraleli ile 42° kuzey paraleli üzerindeki iki nokta arasında, aynı gün içinde öğle güneşinin geliş açısı farkı yıl boyunca 6°'dir.",
+    "II. 45° doğu meridyeni üzerindeki bir noktada yerel saat 14.00 iken 26° doğu meridyeni üzerindeki bir noktada yerel saat 15.16'dır.",
+    "III. 21 Haziran'da 42° kuzey paraleli üzerindeki bir noktada gündüz süresi, 36° kuzey paraleli üzerindeki bir noktadakinden daha uzundur."
+   ],
+   "stem": "Bu bilgiye göre yukarıdaki ifadelerden hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "I ve III",
+    "E": "I, II ve III"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Öğle güneşi açısı farkı enlem farkına (6°) eşittir ve 21 Haziran'da kuzeye gidildikçe gündüz uzar; doğu-batı saat farkında yön ise ters verilmiştir. Doğru ifadeler I ve III'tür.",
+    "steps": [
+     "Dönenceler dışında aynı yarım kürede kalan iki nokta arasında, aynı gün öğle güneşinin geliş açısı farkı enlem farkına eşittir: 42 − 36 = 6°. Bu fark yıl boyunca değişmez; I doğrudur.",
+     "İki meridyen arasında 45 − 26 = 19° fark vardır; 19 × 4 = 76 dakika, yani 1 saat 16 dakika yerel saat farkı oluşur.",
+     "Doğudaki nokta Güneş'i önce gördüğü için saati ileridir; 45° D'de saat 14.00 iken 26° D'de 14.00 − 1.16 = 12.44 olur. İfadede saat ileri alınmış, II yanlıştır.",
+     "21 Haziran'da Kuzey Yarım Küre'de kuzeye gidildikçe gündüz süresi uzar; bu nedenle 42° K'deki gündüz 36° K'dekinden uzundur. III doğrudur."
+    ],
+    "tip": "Yerel saat sorularında önce boylam farkını 4 dakikayla çarp, sonra 'doğu ileri, batı geri' kuralıyla yönü belirle."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-004",
+   "subject": "cografya",
+   "topic": "cografya.iklim-bitki",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Kuzey Anadolu Dağları'nın Karadeniz'e bakan yamaçlarında kayın, gürgen ve kestane gibi geniş yapraklı türlerden oluşan gür ormanlar yer alır. Aynı dağların iç kesimlere bakan yamaçlarında ise karaçam ve meşe gibi kuraklığa daha dayanıklı türler görülür, dağ eteklerinden sonra bozkır başlar.",
+   "stem": "Bu farklılığın ortaya çıkmasında aşağıdakilerden hangisi diğerlerine göre daha etkilidir?",
+   "options": {
+    "A": "Yamaçlar arasındaki enlem farkının güneş ışınlarının geliş açısını değiştirmesi",
+    "B": "Yamaçlardaki toprakların birbirinden farklı ana kayalar üzerinde oluşması",
+    "C": "Yamaçların farklı jeolojik zamanlarda yükselmiş olması",
+    "D": "İç kesimlere bakan yamaçlarda tarım alanlarının daha geniş yer kaplaması",
+    "E": "Nemli hava kütlelerinin dağları aşarken denize bakan yamaçlara yağış bırakması"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Denizden gelen nemli hava, dağların kuzey yamaçlarında yükselerek yağış bırakır; iç kesimlere bakan yamaçlar yağış gölgesinde kalır. Bu nedenle bitki örtüsü farklılaşır.",
+    "steps": [
+     "Aynı sıra dağın iki yamacı arasında çok kısa mesafe vardır; enlem farkı bitki örtüsünü bu ölçüde değiştiremez.",
+     "Ana kaya ve toprak farkı yerel ayrıntıları etkileyebilir, ancak kıyı boyunca süren düzenli bir farkı açıklamaz.",
+     "Dağların hangi jeolojik zamanda yükseldiği bugünkü bitki örtüsünü doğrudan belirlemez.",
+     "Tarım alanlarının genişliği beşerî bir etkendir; bozkırın oluşmasını açıklayamaz.",
+     "Karadeniz'den gelen nemli hava denize bakan yamaçlarda yükselir, soğur ve yağış bırakır. Yağışı azalan hava iç kesimlere bakan yamaçlara kuru iner. Böylece nemli ormanlardan kuraklığa dayanıklı türlere ve bozkıra geçilir."
+    ],
+    "tip": "Bir dağın iki yamacı arasındaki bitki örtüsü farkında önce dağın nemli hava kütlelerine göre konumunu düşün."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-005",
+   "subject": "cografya",
+   "topic": "cografya.cografi-konum",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Türkiye, Kuzey Yarım Küre'de 36° ile 42° kuzey paralelleri ve 26° ile 45° doğu meridyenleri arasında yer alır.",
+   "stem": "Bu bilgiye göre aşağıdakilerden hangisi __söylenemez__?",
+   "options": {
+    "A": "Kuzeye bakan yamaçlar güneye bakan yamaçlara göre daha az güneş enerjisi alır.",
+    "B": "Öğle vakti güneş ışınları yılın hiçbir gününde dik açıyla gelmez.",
+    "C": "Güneyden kuzeye gidildikçe iki meridyen arasındaki uzaklık kısalır.",
+    "D": "Yıl içinde sıcaklık farklarına bağlı olarak dört mevsim belirgin biçimde yaşanır.",
+    "E": "Güneyden kuzeye gidildikçe öğle vakti cisimlerin gölge boyu kısalır."
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Kuzeye gidildikçe güneş ışınlarının geliş açısı küçülür, bu nedenle öğle vakti gölge boyu kısalmaz, uzar.",
+    "steps": [
+     "Kuzey Yarım Küre'de öğle güneşi güneyden gelir; bu yüzden kuzeye bakan yamaçlar daha az güneş alır. Bu ifade doğrudur.",
+     "Güneş ışınları yalnızca dönenceler arasında dik gelebilir; Türkiye Yengeç Dönencesi'nin (23°27' K) kuzeyinde kaldığı için dik gelmez.",
+     "Meridyenler kutuplarda birleşir; kuzeye gidildikçe aralarındaki uzaklık kısalır.",
+     "Türkiye orta kuşakta yer aldığı için ışınların geliş açısı yıl içinde belirgin biçimde değişir ve dört mevsim yaşanır.",
+     "Kuzeye gidildikçe ışınların geliş açısı küçülür ve öğle vakti gölge boyu uzar. Gölge boyunun kısaldığını söyleyen ifade bu bilgiyle çelişir."
+    ],
+    "tip": "Geliş açısı küçüldükçe gölge uzar. Enlem arttıkça geliş açısının küçüldüğünü unutma."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-006",
+   "subject": "guncel",
+   "topic": "guncel.kultur-sanat",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Arap harflerinin belirli ölçü ve oranlara göre estetik biçimde yazılmasına dayanan bu geleneksel sanatta sanatkâr, genellikle kamıştan yontulmuş kalem ve is mürekkebiyle aharlı kâğıt üzerinde çalışır. Usta-çırak ilişkisiyle aktarılan ve öğrenimi icazetle tamamlanan bu sanat, Türkiye'nin tek başına yaptığı başvuru sonucunda 2021 yılında UNESCO İnsanlığın Somut Olmayan Kültürel Mirası Temsilî Listesi'ne alınmıştır.",
+   "stem": "Hakkında bilgi verilen bu geleneksel sanat aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Ebru",
+    "B": "Çinicilik",
+    "C": "Minyatür",
+    "D": "Hüsn-i hat",
+    "E": "Tezhip"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Arap harflerinin kamış kalemle estetik biçimde yazılmasına dayanan ve 2021 yılında UNESCO listesine giren sanat hüsn-i hattır.",
+    "steps": [
+     "İpuçları: Arap harflerinin estetik biçimde yazılması, kamış kalem, is mürekkebi, icazet geleneği ve 2021 yılında Türkiye'nin tek başına yaptığı başvuru.",
+     "Ebru, kitre ile koyulaştırılmış su üzerine boyaların serpilmesiyle yapılır; listeye 2014 yılında girmiştir.",
+     "Çinicilik, seramik yüzeylerde yapılan bir el sanatıdır; listeye 2016 yılında girmiştir.",
+     "Minyatür bir resim sanatıdır; 2020 yılında çok uluslu bir başvuruyla listeye alınmıştır.",
+     "Tezhip, yazma eserlerin altın ve boyayla bezenmesidir; 2023 yılında çok uluslu bir başvuruyla listeye girmiştir.",
+     "Yazı sanatı olup 2021 yılında Türkiye'nin tek başına başvurusuyla listeye giren sanat hüsn-i hattır."
+    ],
+    "tip": "Geleneksel sanat sorularında önce sanatın neyle uğraştığını (yazı, boya, seramik, resim) ayırt et; ardından UNESCO listesine giriş yılıyla doğrula."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-007",
+   "subject": "hukuk",
+   "topic": "hukuk.idari-yargi",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "hukuk"
+    }
+   ],
+   "stem": "2577 sayılı İdari Yargılama Usulü Kanunu'na göre aşağıdakilerden hangisi, iptal davasında idari işlemin hukuka aykırı olabileceği yönler arasında __yer almaz__?",
+   "options": {
+    "A": "Yetki",
+    "B": "Şekil",
+    "C": "Kusur",
+    "D": "Konu",
+    "E": "Maksat"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "İYUK, iptal davasında idari işlemin yetki, şekil, sebep, konu ve maksat yönlerinden biriyle hukuka aykırılığını arar; kusur bu yönler arasında yer almaz.",
+    "steps": [
+     "Kanun, iptal davasını idari işlemlerin yetki, şekil, sebep, konu ve maksat yönlerinden biriyle hukuka aykırı olması nedeniyle menfaati ihlal edilenlerce açılan dava olarak tanımlar.",
+     "Seçeneklerdeki yetki, şekil, konu ve maksat bu beş yönden dördüdür.",
+     "Kusur, idarenin sorumluluğuyla ilgili bir kavramdır ve daha çok tam yargı davalarında (hizmet kusuru) gündeme gelir; iptal davasında hukuka aykırılık yönü sayılmaz."
+    ],
+    "tip": "İptal davasında hukuka aykırılık yönleri için 'yetki, şekil, sebep, konu, maksat' beşlisini ezberle; 'kusur' kavramını tam yargı davasıyla ilişkilendir."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-008",
+   "subject": "iktisat",
+   "topic": "iktisat.buyume-kalkinma",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "iktisat"
+    }
+   ],
+   "stem": "Emeği artıran teknolojik ilerlemenin yer aldığı Solow büyüme modelinde nüfus (emek) büyüme hızı %2, teknolojik ilerleme hızı %3, sermayenin aşınma oranı %1 ve tasarruf oranı %25'tir. Ekonomi durağan duruma ulaştığında toplam üretimin büyüme hızı yüzde kaçtır?",
+   "options": {
+    "A": "0",
+    "B": "1",
+    "C": "2",
+    "D": "3",
+    "E": "5"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Durağan durumda etkin işçi başına üretim sabittir; bu nedenle toplam üretim, nüfus ve teknoloji büyüme hızlarının toplamı olan %5 oranında büyür.",
+    "steps": [
+     "Solow modelinde durağan durumda etkin işçi başına sermaye ve etkin işçi başına üretim sabit kalır; bunların büyüme hızı 0'dır.",
+     "İşçi başına üretim, teknolojik ilerleme hızı kadar, yani %3 büyür.",
+     "Toplam üretim = işçi başına üretim × emek miktarı olduğundan büyüme hızı 3 + 2 = %5 olur.",
+     "Aşınma oranı (%1) ve tasarruf oranı yalnızca durağan durumdaki düzeyleri belirler, uzun dönem büyüme hızını etkilemez.",
+     "0 etkin işçi başına, 3 işçi başına, 2 yalnız nüfus büyümesi için geçerlidir; 1 ise aşınma oranıyla karıştırılmasıdır."
+    ],
+    "tip": "Solow modelinde durağan durumda büyüme hızları: etkin işçi başına 0, işçi başına g, toplam n + g. Tasarruf oranı büyüme hızını değil, gelir düzeyini değiştirir."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-009",
+   "subject": "iktisat",
+   "topic": "iktisat.turkiye-ekonomisi",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "iktisat"
+    }
+   ],
+   "stem": "Türkiye'de karma ekonomi anlayışıyla planlı kalkınma döneminin başlangıcı sayılan Birinci Beş Yıllık Kalkınma Planı hangi yıl uygulamaya konmuştur?",
+   "options": {
+    "A": "1934",
+    "B": "1963",
+    "C": "1973",
+    "D": "1980",
+    "E": "1989"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Birinci Beş Yıllık Kalkınma Planı 1963-1967 dönemini kapsar; planlı dönem 1963'te başlar.",
+    "steps": [
+     "1960'ta kurulan Devlet Planlama Teşkilatının hazırladığı Birinci Beş Yıllık Kalkınma Planı 1963'te uygulamaya konmuştur.",
+     "1934, devletçilik döneminde uygulamaya konan Birinci Beş Yıllık Sanayi Planının yılıdır; bu plan kalkınma planı değil, sanayi planıdır.",
+     "1973, Üçüncü Beş Yıllık Kalkınma Planının başladığı yıldır.",
+     "1980, dışa açık büyümeye geçişi başlatan 24 Ocak Kararlarının yılıdır.",
+     "1989, sermaye hareketlerinin serbestleştirildiği yıldır."
+    ],
+    "tip": "Sanayi planı (1934) ile kalkınma planını (1963) karıştırmayın; planlı kalkınma dönemi 1960 Anayasası ve DPT'nin kurulmasının ardından başlar."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-010",
+   "subject": "isletme",
+   "topic": "isletme.genel-isletme",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "isletme"
+    }
+   ],
+   "stem": "Aynı üretim aşamasında faaliyet gösteren işletmelerin yazılı bir sözleşme imzalayarak hukuki bağımsızlıklarını korudukları, buna karşılık fiyat, üretim miktarı ya da satış bölgesi konularında ekonomik bağımsızlıklarını sınırlayıp aralarındaki rekabeti azalttıkları işletme birleşmesi türü aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Tröst",
+    "B": "Holding",
+    "C": "Konsorsiyum",
+    "D": "Centilmenlik anlaşması",
+    "E": "Kartel"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Yazılı sözleşmeyle hukuki bağımsızlığın korunup rekabeti sınırlamak için ekonomik bağımsızlığın kısıtlandığı birleşme karteldir.",
+    "steps": [
+     "Kökteki ipuçları şunlardır: yazılı sözleşme, hukuki bağımsızlığın korunması, ekonomik bağımsızlığın kısıtlanması ve rekabetin azaltılması.",
+     "Tröstte işletmeler hem hukuki hem ekonomik bağımsızlıklarını yitirerek tek bir yönetim altında birleşir.",
+     "Holdingde bir şirket, başka işletmelerin hisselerine sahip olarak onları yönetir ve denetler.",
+     "Konsorsiyum, belirli bir büyük işi gerçekleştirmek için kurulan geçici bir birliktir; amacı rekabeti sınırlamak değildir.",
+     "Centilmenlik anlaşması yazılı değil, sözlüdür ve güvene dayanır. Bu nedenle kökteki tanıma kartel uyar."
+    ],
+    "tip": "Bağımsızlık ölçütünü kullan: kartelde hukuki bağımsızlık sürer, ekonomik bağımsızlık sınırlanır; tröstte ikisi de ortadan kalkar."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-011",
+   "subject": "istatistik",
+   "topic": "istatistik.hipotez",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "istatistik"
+    }
+   ],
+   "stem": "Bir araştırmacı, yeni bir çalışma yönteminin bir sınavdaki ortalama puanı 49'un üzerine çıkardığını öne sürmektedir. Bu yöntemi uygulayan 16 öğrenciden oluşan rastgele bir örneklemde ortalama puan 52, örnek standart sapması 6 bulunmuştur. Puanların normal dağıldığı varsayılmaktadır. H₀: μ = 49 hipotezi H₁: μ > 49 hipotezine karşı α = 0,05 düzeyinde sınanacaktır (t₀,₀₅;₁₅ = 1,753 ve t₀,₀₂₅;₁₅ = 2,131 alınız).\n\nBuna göre hesaplanan test istatistiği ve verilecek karar sırasıyla aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "0,5 - H₀ reddedilemez",
+    "B": "2 - H₀ reddedilir",
+    "C": "2 - H₀ reddedilemez",
+    "D": "8 - H₀ reddedilir",
+    "E": "8 - H₀ reddedilemez"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "t = (52 − 49) / (6/√16) = 2; tek yönlü testte 2 > 1,753 olduğundan H₀ reddedilir.",
+    "steps": [
+     "Anakütle varyansı bilinmediği ve örneklem küçük olduğu için tek örneklem t testi kullanılır; serbestlik derecesi 16 − 1 = 15'tir.",
+     "Ortalamanın standart hatası: s/√n = 6/4 = 1,5.",
+     "Test istatistiği: t = (52 − 49) / 1,5 = 2.",
+     "H₁: μ > 49 olduğundan test sağ kuyruklu tek yönlüdür; kritik değer t₀,₀₅;₁₅ = 1,753'tür.",
+     "2 > 1,753 olduğundan H₀ reddedilir; ortalamanın 49'dan büyük olduğu sonucuna varılır.",
+     "Çift yönlü kritik değer 2,131 alınırsa H₀ yanlış biçimde reddedilemez; standart hata yerine s kullanılırsa 0,5, s/n kullanılırsa 8 bulunur."
+    ],
+    "tip": "Kritik değeri seçerken önce alternatif hipotezin yönüne bak: tek yönlü testte α kuyruğun tamamına, çift yönlü testte α/2 her bir kuyruğa düşer."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-012",
+   "subject": "kamu-yonetimi",
+   "topic": "kamu-yonetimi.siyasi-tarih",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "kamu-yonetimi"
+    }
+   ],
+   "stem": "Cumhuriyetin ilk yıllarında kurulan Terakkiperver Cumhuriyet Fırkası ve Serbest Cumhuriyet Fırkası ile ilgili aşağıdaki ifadelerden hangisi __yanlıştır__?",
+   "options": {
+    "A": "Terakkiperver Cumhuriyet Fırkası, Cumhuriyet döneminin ilk muhalefet partisi olarak 1924 yılında kurulmuştur.",
+    "B": "Terakkiperver Cumhuriyet Fırkasının kurucuları arasında Millî Mücadele'nin önde gelen komutanları yer almıştır.",
+    "C": "Serbest Cumhuriyet Fırkası, Takrir-i Sükûn Kanunu'na dayanılarak alınan bir hükûmet kararıyla kapatılmıştır.",
+    "D": "Serbest Cumhuriyet Fırkası, Mustafa Kemal'in teşvikiyle Ali Fethi Okyar tarafından kurulmuştur.",
+    "E": "Serbest Cumhuriyet Fırkası, kurulduğu yıl yapılan belediye seçimlerine katılmıştır."
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Takrir-i Sükûn Kanunu'na dayanılarak kapatılan parti Terakkiperver Cumhuriyet Fırkasıdır; Serbest Cumhuriyet Fırkası 1930'da kendini feshetmiştir.",
+    "steps": [
+     "Terakkiperver Cumhuriyet Fırkası Kasım 1924'te kurulan ilk muhalefet partisidir; kurucuları arasında Kâzım Karabekir ve Ali Fuat Cebesoy gibi komutanlar vardır.",
+     "Şeyh Said İsyanı'nın ardından 1925'te Takrir-i Sükûn Kanunu çıkarılmış ve Terakkiperver Cumhuriyet Fırkası bu dönemde hükûmet kararıyla kapatılmıştır.",
+     "Serbest Cumhuriyet Fırkası Ağustos 1930'da Mustafa Kemal'in teşvikiyle Ali Fethi Okyar tarafından kurulmuş, aynı yılki belediye seçimlerine katılmıştır.",
+     "Serbest Cumhuriyet Fırkası Kasım 1930'da kurucularınca feshedilmiştir; kapatma kararıyla kapatılmamıştır.",
+     "Bu nedenle Serbest Cumhuriyet Fırkasının Takrir-i Sükûn Kanunu'na dayanılarak kapatıldığını söyleyen ifade yanlıştır."
+    ],
+    "tip": "Bu iki partinin nasıl sona erdiğini karıştırmayın: Terakkiperver Cumhuriyet Fırkası hükûmet kararıyla kapatıldı (1925), Serbest Cumhuriyet Fırkası ise kendini feshetti (1930)."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-013",
+   "subject": "kamu-yonetimi",
+   "topic": "kamu-yonetimi.turk-idare-yapisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "kamu-yonetimi"
+    }
+   ],
+   "stem": "1982 Anayasası'na göre illerin idaresinde benimsenen, bazı konularda merkezin karar alma yetkisinin valiye bırakıldığı, ancak valinin merkezin hiyerarşik denetimi altında kalmayı sürdürdüğü ilke aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "İdari vesayet",
+    "B": "Yetki genişliği",
+    "C": "Hizmet yerinden yönetim",
+    "D": "Yer yönünden yerinden yönetim",
+    "E": "İmza yetkisinin devri"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Anayasa, illerin idaresinin yetki genişliği esasına dayandığını öngörür; bu ilkede vali karar alır ama merkezin hiyerarşisi içinde kalır.",
+    "steps": [
+     "Anayasa'nın 126. maddesine göre illerin idaresi yetki genişliği esasına dayanır.",
+     "Yetki genişliğinde merkezî idare bazı kararları taşradaki temsilcisi valiye bırakır; vali ayrı bir tüzel kişilik oluşturmaz ve hiyerarşik denetim altında kalır.",
+     "İdari vesayet, ayrı tüzel kişilikler arasındaki istisnai denetimdir; hiyerarşiyle karıştırılmamalıdır.",
+     "Hizmet ve yer yönünden yerinden yönetim, merkezden ayrı tüzel kişilik taşıyan kuruluşları anlatır.",
+     "İmza yetkisinin devrinde karar yetkisi devredenden ayrılmaz; yalnızca belgeyi imzalama işi bırakılır."
+    ],
+    "tip": "Ayrı bir tüzel kişilik yoksa ve hiyerarşi sürüyorsa yetki genişliği söz konusudur. Ayrı tüzel kişilik ve vesayet varsa yerinden yönetim söz konusudur."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-014",
+   "subject": "maliye",
+   "topic": "maliye.kamu-gelirleri",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "maliye"
+    }
+   ],
+   "table": {
+    "columns": [
+     "Matrah (TL)",
+     "Vergi oranı (%)"
+    ],
+    "rows": [
+     [
+      "0 - 20.000",
+      "10"
+     ],
+     [
+      "20.001 - 50.000",
+      "15"
+     ],
+     [
+      "50.001 ve üzeri",
+      "25"
+     ]
+    ]
+   },
+   "stem": "Bir ülkede gelir vergisi tabloda verilen artan oranlı tarifeye göre alınmaktadır. Bu tarife sınıf usulüne göre uygulandığında, 60.000 TL matrahı olan bir mükellefin ödeyeceği vergi, dilim usulüne göre uygulandığında ödeyeceği vergiden kaç TL fazladır?",
+   "options": {
+    "A": "2.500",
+    "B": "4.500",
+    "C": "6.000",
+    "D": "9.000",
+    "E": "15.000"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Sınıf usulünde vergi 15.000 TL, dilim usulünde 9.000 TL olduğundan fark 6.000 TL'dir.",
+    "steps": [
+     "Sınıf usulünde matrahın tamamı, matrahın girdiği sınıfın oranıyla vergilenir: 60.000 × %25 = 15.000 TL.",
+     "Dilim usulünde ilk 20.000 TL için: 20.000 × %10 = 2.000 TL.",
+     "Sonraki 30.000 TL için: 30.000 × %15 = 4.500 TL.",
+     "Kalan 10.000 TL için: 10.000 × %25 = 2.500 TL.",
+     "Dilim usulünde toplam vergi: 2.000 + 4.500 + 2.500 = 9.000 TL.",
+     "Fark: 15.000 − 9.000 = 6.000 TL.",
+     "9.000 TL ve 15.000 TL tek bir usuldeki vergi tutarlarıdır; 4.500 TL ile 2.500 TL ise yalnız birer dilime düşen vergidir, fark değildir."
+    ],
+    "tip": "Sınıf usulünde matrahın tamamı en yüksek ulaşılan oranla, dilim usulünde ise her dilim kendi oranıyla vergilenir; bu nedenle aynı matrahta sınıf usulü daha fazla vergi doğurur."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-015",
+   "subject": "matematik",
+   "topic": "matematik.yuzde-kar-zarar-faiz",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Bir mağazada etiket fiyatı 800 TL olan bir montun fiyatına önce %15 indirim uygulanmış, ardından indirimli fiyat üzerinden %10 indirim daha yapılmıştır. Buna göre montun son satış fiyatı kaç TL'dir?",
+   "options": {
+    "A": "560",
+    "B": "600",
+    "C": "612",
+    "D": "640",
+    "E": "680"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Önce 800 · 0,85 = 680 TL, sonra 680 · 0,90 = 612 TL bulunur.",
+    "steps": [
+     "%15 indirimden sonra fiyat 800 · 85/100 = 680 TL olur.",
+     "İkinci indirim 680 TL üzerinden yapılır: 680 · 90/100 = 612 TL.",
+     "Son satış fiyatı 612 TL'dir."
+    ],
+    "tip": "Art arda yapılan indirimlerde yüzdeler toplanmaz; ikinci indirim yeni fiyat üzerinden hesaplanır. 600 TL, iki indirimi toplayıp %25 indirim yapanların cevabıdır. 680 TL ise yalnızca ilk indirimi uygulayanların cevabıdır."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-016",
+   "subject": "matematik",
+   "topic": "matematik.rasyonel-ondalik",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "a = 19/23, b = 15/19, c = 23/27 olduğuna göre aşağıdaki sıralamalardan hangisi doğrudur?",
+   "options": {
+    "A": "a < b < c",
+    "B": "a < c < b",
+    "C": "b < a < c",
+    "D": "b < c < a",
+    "E": "c < b < a"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Her kesir 1'den 4/payda kadar eksiktir; eksik ne kadar küçükse kesir o kadar büyüktür. Bu nedenle b < a < c olur.",
+    "steps": [
+     "a = 1 − 4/23, b = 1 − 4/19, c = 1 − 4/27 biçiminde yazılır.",
+     "Payları eşit olan kesirlerden paydası büyük olan daha küçüktür: 4/27 < 4/23 < 4/19.",
+     "1'den daha az çıkarılan sayı daha büyük olur. Buna göre c en büyük, b en küçüktür.",
+     "Sıralama b < a < c olarak bulunur."
+    ],
+    "tip": "Pay ile payda arasındaki fark sabitse kesirleri 1'e olan uzaklıklarına göre karşılaştır. Paydası büyük olan kesrin daha küçük olduğunu düşünmek, sıralamayı tersine çevirmeye yol açar."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-017",
+   "subject": "matematik",
+   "topic": "matematik.temel-kavramlar",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "x ve y pozitif tam sayılar olmak üzere 3x + 5y = 64 eşitliği sağlanmaktadır. Buna göre x + y toplamının alabileceği en büyük değer kaçtır?",
+   "options": {
+    "A": "14",
+    "B": "16",
+    "C": "18",
+    "D": "20",
+    "E": "22"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "x + y toplamının en büyük olması için y en küçük seçilmelidir. y = 2 ve x = 18 için toplam 20 olur.",
+    "steps": [
+     "3x = 64 − 5y ifadesinin 3'e bölünmesi gerekir. Bunun için y, 3'e bölündüğünde 2 kalanını veren bir sayı olmalıdır.",
+     "Uygun pozitif değerler y = 2, 5, 8, 11'dir. Bunlara karşılık x = 18, 13, 8, 3 bulunur.",
+     "Bu çiftler için x + y toplamları sırasıyla 20, 18, 16 ve 14 olur.",
+     "x'in katsayısı daha küçük olduğundan y küçüldükçe toplam büyür. En büyük değer 20'dir."
+    ],
+    "tip": "Katsayısı küçük olan değişken büyüdükçe toplam artar. 14, toplamın en küçük değeridir. 22 ise y'nin uygun olmayan bir değeriyle elde edilir."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-018",
+   "subject": "matematik",
+   "topic": "matematik.rasyonel-ondalik",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Bu soruda devirli ondalık sayıların devreden kısmı parantez içinde gösterilmiştir. Örneğin 0,(36) = 0,363636... ve 0,3(6) = 0,3666... sayılarını belirtir.",
+   "stem": "a ve b birer rakam olmak üzere 0,(ab) − 0,a(b) = 1/165 eşitliği sağlanmaktadır. a çift sayı ve b asal sayı olduğuna göre 0,a(b) sayısı kaçtır?",
+   "options": {
+    "A": "3/5",
+    "B": "32/45",
+    "C": "41/50",
+    "D": "37/45",
+    "E": "82/99"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Fark (a − b)/990'a eşittir, bu nedenle a − b = 6 olur. Koşullar a = 8 ve b = 2 değerlerini verir. Buna göre 0,8(2) = 37/45 bulunur.",
+    "steps": [
+     "0,(ab) = (10a + b)/99 ve 0,a(b) = (10a + b − a)/90 = (9a + b)/90 olarak yazılır.",
+     "Ortak payda 990 alınır: [10(10a + b) − 11(9a + b)]/990 = (a − b)/990.",
+     "(a − b)/990 = 1/165 = 6/990 olduğundan a − b = 6 bulunur.",
+     "Olası rakam çiftleri (6, 0), (7, 1), (8, 2) ve (9, 3)'tür.",
+     "b asal olduğundan b = 2 ya da b = 3 olabilir. a çift olduğundan yalnızca a = 8, b = 2 çifti uygundur.",
+     "0,8(2) = (82 − 8)/90 = 74/90 = 37/45 bulunur."
+    ],
+    "tip": "Devirli sayıyı kesre çevirirken payda, virgülden sonraki devreden basamak sayısı kadar 9 ve devretmeyen basamak sayısı kadar 0 içerir. 82/99, 0,(ab) sayısının değeridir. 41/50 ise devri yok sayıp 0,82 alanların cevabıdır."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-019",
+   "subject": "matematik",
+   "topic": "matematik.kumeler",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "A kümesi 20'den küçük asal sayıların, B kümesi ise 15'ten küçük tek doğal sayıların kümesidir. Buna göre s(A ∪ B) kaçtır?",
+   "options": {
+    "A": "8",
+    "B": "10",
+    "C": "11",
+    "D": "12",
+    "E": "15"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "s(A) = 8, s(B) = 7 ve s(A ∩ B) = 5 olduğundan s(A ∪ B) = 8 + 7 − 5 = 10 bulunur.",
+    "steps": [
+     "A = {2, 3, 5, 7, 11, 13, 17, 19} olduğundan s(A) = 8'dir.",
+     "B = {1, 3, 5, 7, 9, 11, 13} olduğundan s(B) = 7'dir.",
+     "A ∩ B = {3, 5, 7, 11, 13} olduğundan s(A ∩ B) = 5'tir.",
+     "s(A ∪ B) = 8 + 7 − 5 = 10 bulunur."
+    ],
+    "tip": "Birleşimin eleman sayısını bulurken ortak elemanları bir kez say. 15, ortak elemanları çıkarmadan eleman sayılarını toplayanların cevabıdır. 8 ise yalnızca A kümesinin eleman sayısıdır."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-020",
+   "subject": "matematik",
+   "topic": "matematik.tablo-grafik",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Bir fabrikada çalışanların tamamı işe aşağıdaki beş yoldan yalnızca biriyle gelmektedir. Çalışanların işe geliş biçimlerine göre dağılımını gösteren daire grafiğindeki dilimlerin merkez açıları aşağıdaki tabloda verilmiştir.",
+   "table": {
+    "columns": [
+     "İşe geliş biçimi",
+     "Merkez açı (°)"
+    ],
+    "rows": [
+     [
+      "Otobüs",
+      "120"
+     ],
+     [
+      "Metro",
+      "90"
+     ],
+     [
+      "Servis",
+      "72"
+     ],
+     [
+      "Özel araç",
+      "48"
+     ],
+     [
+      "Yürüyerek",
+      "30"
+     ]
+    ]
+   },
+   "stem": "Bu fabrikada işe servisle gelen çalışanların sayısı, metroyla gelenlerin sayısından 27 eksiktir.\n\nBuna göre işe otobüsle ya da özel araçla gelen çalışanların toplam sayısı kaçtır?",
+   "options": {
+    "A": "180",
+    "B": "225",
+    "C": "243",
+    "D": "252",
+    "E": "315"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "18°'lik fark 27 çalışana karşılık geldiğinden 1° 1,5 çalışandır; otobüs ve özel araç dilimleri toplam 168° olduğundan 168 · 1,5 = 252 çalışan bulunur.",
+    "steps": [
+     "Metro ile servis dilimleri arasındaki açı farkı 90° − 72° = 18°'dir.",
+     "Bu fark 27 çalışana karşılık geldiğinden 1° için 27 / 18 = 1,5 çalışan düşer.",
+     "Otobüs ve özel araç dilimlerinin toplamı 120° + 48° = 168°'dir.",
+     "Bu iki gruptaki çalışan sayısı 168 · 1,5 = 252 olur.",
+     "180 yalnız otobüsle gelenlerin, 243 metro ile servisle gelenlerin, 315 ise otobüs ile metroyla gelenlerin toplamıdır."
+    ],
+    "tip": "Daire grafiğinde iki dilim arasındaki kişi farkı verildiğinde önce 1°'nin kaç kişiye karşılık geldiğini bul; sonra istenen dilimlerin açılarını toplayıp bu değerle çarp. Toplam çalışan sayısını hesaplaman gerekmez."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-021",
+   "subject": "muhasebe",
+   "topic": "muhasebe.maliyet",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "muhasebe"
+    }
+   ],
+   "table": {
+    "columns": [
+     "Kalem",
+     "Tutar / Miktar"
+    ],
+    "rows": [
+     [
+      "Üretim miktarı",
+      "10.000 birim"
+     ],
+     [
+      "Satış miktarı",
+      "8.000 birim"
+     ],
+     [
+      "Direkt ilk madde ve malzeme giderleri",
+      "150.000 TL"
+     ],
+     [
+      "Direkt işçilik giderleri",
+      "90.000 TL"
+     ],
+     [
+      "Değişken genel üretim giderleri",
+      "60.000 TL"
+     ],
+     [
+      "Sabit genel üretim giderleri",
+      "120.000 TL"
+     ],
+     [
+      "Değişken pazarlama giderleri",
+      "40.000 TL"
+     ]
+    ]
+   },
+   "stem": "Faaliyetine yeni başlayan bir işletmenin ilk dönemine ait üretim ve satış bilgileri tabloda verilmiştir. Dönem başında ve dönem sonunda yarı mamul stoku bulunmadığına göre değişken maliyet yöntemine göre dönem sonu mamul stokunun maliyeti kaç TL'dir?",
+   "options": {
+    "A": "60.000",
+    "B": "68.000",
+    "C": "75.000",
+    "D": "84.000",
+    "E": "105.000"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Birim değişken üretim maliyeti 300.000 / 10.000 = 30 TL; stok 2.000 birim olduğundan maliyeti 2.000 × 30 = 60.000 TL'dir.",
+    "steps": [
+     "Değişken maliyet yönteminde mamul maliyetine yalnızca değişken üretim maliyetleri girer: 150.000 + 90.000 + 60.000 = 300.000 TL.",
+     "Sabit genel üretim giderleri ve pazarlama giderleri dönem gideri sayılır, mamul maliyetine eklenmez.",
+     "Birim maliyet = 300.000 / 10.000 = 30 TL.",
+     "Dönem sonu mamul stoku = 10.000 − 8.000 = 2.000 birim; maliyeti 2.000 × 30 = 60.000 TL.",
+     "Değişken pazarlama gideri eklenirse 68.000 TL, birim maliyet satış miktarına bölünürse 75.000 TL, sabit genel üretim giderleri de eklenirse (tam maliyet) 84.000 TL bulunur.",
+     "Hem sabit giderler eklenip hem de satış miktarına bölünürse 105.000 TL çıkar; bunların hiçbiri değişken maliyet yöntemine uymaz."
+    ],
+    "tip": "Değişken maliyet yönteminde sabit genel üretim giderleri dönem gideridir; pazarlama giderleri ise hangi yöntem kullanılırsa kullanılsın mamul maliyetine girmez."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-022",
+   "subject": "oabt-cografya",
+   "topic": "oabt-cografya.turkiye",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "oabt",
+     "level": "lisans",
+     "area": "oabt-cografya"
+    }
+   ],
+   "passage": "Türkiye'deki bir gölle ilgili bazı bilgiler şunlardır:\n\n• Göl, tektonik kökenli bir çukurluğun batı tarafının, yakınındaki volkanik bir dağdan çıkan lavlarla kapanması sonucu oluşmuştur.\n• Gölün denize akışı yoktur; bulunduğu havza kapalı havzadır.\n• Şiddetli buharlaşma nedeniyle suları sodalı (alkali) özelliktedir. Bu yüzden gölde yaşayabilen balık türü çok azdır.",
+   "stem": "Özellikleri verilen bu göl aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Van Gölü",
+    "B": "Çıldır Gölü",
+    "C": "Tuz Gölü",
+    "D": "Salda Gölü",
+    "E": "Hazar Gölü"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Lav seti ile oluşan, kapalı havzada bulunan ve suları sodalı olan göl Van Gölü'dür.",
+    "steps": [
+     "Lav seti gölü olma özelliği Van Gölü ve Çıldır Gölü'nde görülür. Van Gölü'nün batıdan akışını Nemrut Dağı'nın lavları kesmiştir.",
+     "Çıldır Gölü de lav seti gölüdür ancak sularını akarsu yoluyla boşalttığı için tatlı sulu bir göldür. Kapalı havzada bulunma ve sodalı su ipuçlarına uymaz.",
+     "Tuz Gölü kapalı havzada bulunur ve tuzludur ama tektonik kökenlidir. Volkanik set ipucuna uymaz.",
+     "Salda Gölü'nün suları da alkalidir ancak lav setiyle oluşmamıştır.",
+     "Hazar Gölü tektonik bir çukurlukta oluşmuştur. Volkanik set ve sodalı su ipuçlarını karşılamaz.",
+     "Üç ipucunu birlikte karşılayan tek göl Van Gölü'dür."
+    ],
+    "tip": "Göl sorularında önce oluşum tipine (tektonik, volkanik set, karstik) bak. Sonra kalan seçenekleri gölün akışı olup olmadığına ve suyunun tatlı, tuzlu ya da sodalı olmasına göre ele."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-023",
+   "subject": "oabt-lise-matematik",
+   "topic": "oabt-lise-matematik.geometri",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "oabt",
+     "level": "lisans",
+     "area": "oabt-lise-matematik"
+    }
+   ],
+   "stem": "Uzayda P(2, −1, 3) noktasının 2x − y + 2z − 4 = 0 düzlemine uzaklığı kaç birimdir?",
+   "options": {
+    "A": "7/9",
+    "B": "4/3",
+    "C": "5/3",
+    "D": "7/3",
+    "E": "11/3"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Noktanın düzleme uzaklığı formülünden |4 + 1 + 6 − 4| / √(4 + 1 + 4) = 7/3 birim bulunur.",
+    "steps": [
+     "ax + by + cz + d = 0 düzlemine P(x₀, y₀, z₀) noktasının uzaklığı |ax₀ + by₀ + cz₀ + d| / √(a² + b² + c²) formülüyle hesaplanır.",
+     "Pay: |2·2 − (−1) + 2·3 − 4| = |4 + 1 + 6 − 4| = 7 olur.",
+     "Payda: √(2² + (−1)² + 2²) = √9 = 3 olur.",
+     "Uzaklık 7/3 birimdir. Paydada karekök alınmazsa 7/9, −y teriminin işareti yanlış alınırsa 5/3, sabit terim unutulursa 11/3 elde edilir."
+    ],
+    "tip": "Paydada normal vektörün uzunluğu, yani katsayıların karelerinin toplamının karekökü yer alır; y katsayısı negatifken işarete dikkat edin."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-024",
+   "subject": "rehberlik",
+   "topic": "rehberlik.bireyi-tanima",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "eb",
+     "level": "lisans",
+     "area": "egitim-bilimleri"
+    }
+   ],
+   "table": {
+    "columns": [
+     "Öğrenci",
+     "1. tercih",
+     "2. tercih"
+    ],
+    "rows": [
+     [
+      "Ali",
+      "Banu",
+      "Cem"
+     ],
+     [
+      "Banu",
+      "Cem",
+      "Ali"
+     ],
+     [
+      "Cem",
+      "Banu",
+      "Deniz"
+     ],
+     [
+      "Deniz",
+      "Cem",
+      "Banu"
+     ],
+     [
+      "Ece",
+      "Banu",
+      "Cem"
+     ],
+     [
+      "Fatih",
+      "Cem",
+      "Ece"
+     ]
+    ]
+   },
+   "stem": "Okul psikolojik danışmanı, altı kişilik bir öğrenci grubunda sosyometri uygulamış; öğrencilerden proje ödevinde birlikte çalışmak istedikleri iki arkadaşını yazmalarını istemiştir. Tabloda verilen tercihlere göre aşağıdakilerden hangisi söylenebilir?",
+   "options": {
+    "A": "Fatih, gruptaki hiçbir arkadaşı tarafından seçilmeyen soyutlanmış öğrencidir.",
+    "B": "Banu, grupta en çok seçilen öğrenci olduğundan grubun yıldızı konumundadır.",
+    "C": "Ece ile Fatih, birbirlerini karşılıklı olarak seçen bir öğrenci çiftidir.",
+    "D": "Deniz, gruptaki karşılıklı seçimlerin hiçbirinde yer almayan öğrencidir.",
+    "E": "Ali, Banu ve Cem, birbirini karşılıklı seçen üç kişilik bir klik oluşturur."
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Fatih'i hiçbir öğrenci tercih etmediği için o, grubun soyutlanmış öğrencisidir.",
+    "steps": [
+     "Aldığı seçimleri sayın: Cem 5 (Ali, Banu, Deniz, Ece, Fatih), Banu 4 (Ali, Cem, Deniz, Ece), Ali 1, Deniz 1, Ece 1, Fatih 0.",
+     "Hiç seçilmeyen tek öğrenci Fatih olduğundan Fatih soyutlanmış öğrencidir.",
+     "En çok seçilen Banu değil Cem'dir; bu yüzden yıldız Cem'dir.",
+     "Fatih Ece'yi seçmiş, ama Ece Fatih'i seçmemiştir; aralarında karşılıklı seçim yoktur.",
+     "Cem ile Deniz birbirini seçmiştir; yani Deniz karşılıklı bir seçimde yer alır.",
+     "Ali Cem'i seçmiş, ama Cem Ali'yi seçmemiştir; bu nedenle Ali, Banu ve Cem tam karşılıklı bir klik oluşturmaz."
+    ],
+    "tip": "Sosyometri tablosunda önce her öğrencinin aldığı seçimleri sayın, sonra karşılıklı seçimleri tek tek iki yönden kontrol edin."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-025",
+   "subject": "tarih",
+   "topic": "tarih.kurtulus-savasi-cepheler",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Büyük Taarruz'un ardından TBMM Hükûmeti ile İngiltere, Fransa ve İtalya temsilcileri arasında 11 Ekim 1922'de Mudanya Ateşkes Antlaşması imzalanmıştır.",
+   "items": [
+    "I. Doğu Trakya'nın Meriç Nehri'ne kadar Yunanlarca boşaltılarak TBMM Hükûmeti'ne bırakılması",
+    "II. Kapitülasyonların bütün sonuçlarıyla birlikte kaldırılması",
+    "III. Boğazlar'ın yönetimi için uluslararası bir komisyon kurulması"
+   ],
+   "stem": "Yukarıdakilerden hangileri bu antlaşmanın hükümleri arasında yer alır?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "II ve III",
+    "E": "I, II ve III"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Mudanya Ateşkes Antlaşması ile Doğu Trakya savaş yapılmadan TBMM'ye bırakılmıştır. Kapitülasyonların kaldırılması ve Boğazlar Komisyonu ise Lozan Barış Antlaşması'nın konularıdır.",
+    "steps": [
+     "I. öncül: Mudanya'da Yunanların Doğu Trakya'yı Meriç Nehri'ne kadar boşaltması ve bölgenin TBMM Hükûmeti'ne teslim edilmesi kararlaştırılmıştır. Doğru.",
+     "II. öncül: Kapitülasyonlar 24 Temmuz 1923'te imzalanan Lozan Barış Antlaşması ile kaldırılmıştır. Mudanya bir ateşkes antlaşmasıdır, kapitülasyonlara dair hüküm içermez. Yanlış.",
+     "III. öncül: Başkanı Türk olan uluslararası Boğazlar Komisyonu Lozan'da kurulmuştur. Yanlış.",
+     "Yalnızca I. öncül Mudanya'nın hükmüdür."
+    ],
+    "tip": "Mudanya'yı ateşkes (Doğu Trakya, İstanbul ve Boğazlar'ın teslimi), Lozan'ı ise barış (kapitülasyonlar, borçlar, Boğazlar Komisyonu) diye ayır."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-026",
+   "subject": "tarih",
+   "topic": "tarih.cagdas-turk-dunya",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "1947'de ABD yönetimi, Sovyetler Birliği'nin yayılmacı politikasına karşı yalnızca Türkiye ile Yunanistan'ı kapsayan bir askerî ve ekonomik yardım programını duyurmuştur. Sovyetlerin Boğazlar ve Doğu Anadolu'ya yönelik taleplerine karşı destek arayan Türkiye, bu yardımla Batı Bloku'na yakınlaşmıştır.",
+   "stem": "Sözü edilen yardım programı aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Marshall Planı",
+    "B": "Truman Doktrini",
+    "C": "Eisenhower Doktrini",
+    "D": "Molotov Planı",
+    "E": "Brejnev Doktrini"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "1947'de yalnızca Türkiye ve Yunanistan'a Sovyet yayılmacılığına karşı askerî ve ekonomik yardım öngören program Truman Doktrini'dir.",
+    "steps": [
+     "Programın tarihi 1947'dir, kapsamında yalnızca Türkiye ve Yunanistan vardır ve amacı Sovyet yayılmacılığını durdurmaktır.",
+     "Bu özelliklerin hepsi Truman Doktrini'ne uyar.",
+     "Marshall Planı (1948'de uygulamaya konuldu) savaştan yıkılmış Batı Avrupa ülkelerinin ekonomik kalkınmasına yönelik geniş kapsamlı bir yardımdır.",
+     "Eisenhower Doktrini 1957'de Orta Doğu'ya yönelik ilan edilmiştir. Molotov Planı ise Sovyetlerin Doğu Bloku ülkeleri için hazırladığı karşı programdır.",
+     "Brejnev Doktrini 1968'de Sovyetlerin Doğu Bloku ülkelerine müdahale hakkını savunan bir anlayıştır."
+    ],
+    "tip": "Truman (1947) = Türkiye ile Yunanistan'a askerî ağırlıklı yardım; Marshall (1948) = Avrupa'ya ekonomik yardım."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-027",
+   "subject": "tarih",
+   "topic": "tarih.kurtulus-savasi-cepheler",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Batı Cephesi'nde yapılan bir savaşın ardından TBMM, Mustafa Kemal Paşa'ya mareşal rütbesi ve gazi unvanı vermiştir. Bu savaşla Türk ordusunun 1683 Viyana bozgunundan beri süren geri çekilişi sona ermiştir.",
+   "items": [
+    "I. Fransa ile Ankara Antlaşması'nın imzalanması",
+    "II. Kafkas cumhuriyetleriyle Kars Antlaşması'nın imzalanması",
+    "III. İtilaf devletlerinin Londra Konferansı'nı toplaması"
+   ],
+   "stem": "Yukarıdakilerden hangileri sözü edilen savaşın ardından gerçekleşmiştir?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "I ve II",
+    "C": "I ve III",
+    "D": "II ve III",
+    "E": "I, II ve III"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Sözü edilen savaş Sakarya Meydan Muharebesi'dir (23 Ağustos-13 Eylül 1921). Kars ve Ankara antlaşmaları bu savaştan sonra imzalanmıştır, Londra Konferansı ise savaştan önce toplanmıştır.",
+    "steps": [
+     "İlk adımda savaşı belirle: Mareşal rütbesi ile gazi unvanının verilmesi ve 1683'ten beri süren geri çekilişin sona ermesi Sakarya Meydan Muharebesi'ni gösterir.",
+     "I. öncül: Fransa ile Ankara Antlaşması 20 Ekim 1921'de imzalanmıştır, yani savaştan sonradır. Doğru.",
+     "II. öncül: Ermenistan, Gürcistan ve Azerbaycan ile Sovyet Rusya'nın katılımıyla Kars Antlaşması 13 Ekim 1921'de imzalanmıştır, bu da savaştan sonradır. Doğru.",
+     "III. öncül: Londra Konferansı Şubat-Mart 1921'de, Birinci İnönü Muharebesi'nin ardından toplanmıştır, yani Sakarya'dan öncedir. Yanlış.",
+     "Sakarya'dan sonra gerçekleşen gelişmeler I ve II'dir."
+    ],
+    "tip": "1921'i sırala: Birinci İnönü, Londra Konferansı, İkinci İnönü, Kütahya-Eskişehir, Sakarya, Kars, Ankara."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-028",
+   "subject": "tarih",
+   "topic": "tarih.cagdas-turk-dunya",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "1962'de Sovyetler Birliği'nin Küba'ya nükleer füze yerleştirmesi, ABD ile Sovyetler Birliği'ni doğrudan bir çatışmanın eşiğine getirmiştir. Kriz, iki süper gücün karşılıklı ödünleriyle sona ermiştir.",
+   "items": [
+    "I. ABD'nin Türkiye'deki Jüpiter füzelerini sökmesi",
+    "II. Sovyetler Birliği'nin Türkiye'den Boğazlar'da üs istemesi",
+    "III. Türkiye'nin Bağdat Paktı'na katılması"
+   ],
+   "stem": "Yukarıdakilerden hangileri bu krizin sonuçları arasında gösterilebilir?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "I ve III",
+    "E": "I, II ve III"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Küba Füze Krizi'nin çözümünde ABD, Türkiye'deki Jüpiter füzelerini sökmeyi kabul etmiştir. Diğer iki gelişme krizden yıllar önce yaşanmıştır.",
+    "steps": [
+     "I. öncül: Sovyetler füzelerini Küba'dan çekerken ABD de Türkiye'deki Jüpiter füzelerini sökmüştür. Bu ödün, krizin Türkiye'yi doğrudan ilgilendiren sonucudur. Doğru.",
+     "II. öncül: Sovyetlerin Boğazlar'da üs talebi 1945'te dile getirilmiştir, krizden öncedir. Yanlış.",
+     "III. öncül: Türkiye Bağdat Paktı'na 1955'te katılmıştır, bu da krizden öncedir. Yanlış.",
+     "Krizin sonuçları arasında yalnızca I. öncül yer alır."
+    ],
+    "tip": "Küba Krizi (1962) Türkiye'ye Jüpiter füzelerinin sökülmesiyle yansımıştır. Sonuç sorularında önce olayların yılını kontrol et."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-029",
+   "subject": "tarih",
+   "topic": "tarih.kurtulus-savasi-cepheler",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Batı Cephesi'nde kazanılan bir başarının hemen ardından TBMM, devletin temel yapısını düzenleyen ilk anayasayı kabul etmiştir. Aynı dönemde İtilaf devletleri, Sevr Antlaşması'nı bazı değişikliklerle kabul ettirmek amacıyla bir konferans düzenlemiş ve İstanbul Hükûmeti'nin yanında TBMM temsilcilerini de davet etmiştir.",
+   "stem": "Bu gelişmelere zemin hazırlayan askerî başarı aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "İkinci İnönü Muharebesi",
+    "B": "Sakarya Meydan Muharebesi",
+    "C": "Kütahya-Eskişehir Muharebeleri",
+    "D": "Birinci İnönü Muharebesi",
+    "E": "Büyük Taarruz"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Birinci İnönü Muharebesi'nin (Ocak 1921) ardından Teşkilat-ı Esasiye Kanunu kabul edilmiş (20 Ocak 1921) ve TBMM'nin de davet edildiği Londra Konferansı toplanmıştır.",
+    "steps": [
+     "İlk anayasa Teşkilat-ı Esasiye Kanunu'dur ve 20 Ocak 1921'de kabul edilmiştir.",
+     "Sevr'i değiştirerek kabul ettirmek amacıyla TBMM temsilcilerinin de çağrıldığı konferans, Şubat-Mart 1921'de toplanan Londra Konferansı'dır.",
+     "Bu iki gelişme, Ocak 1921'deki Birinci İnönü Muharebesi'nin sonuçlarıdır.",
+     "İkinci İnönü Muharebesi, Londra Konferansı'nın sonuçsuz kalmasından sonra Mart-Nisan 1921'de yapılmıştır. Bu yüzden konferansa zemin hazırlamış olamaz.",
+     "Kütahya-Eskişehir, Sakarya ve Büyük Taarruz da bu gelişmelerden sonra yaşanmıştır."
+    ],
+    "tip": "Birinci İnönü = Teşkilat-ı Esasiye ve Londra Konferansı; İkinci İnönü = İtalyanların çekilmeye başlaması."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-030",
+   "subject": "tarih",
+   "topic": "tarih.cagdas-turk-dunya",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "İkinci Dünya Savaşı'ndan sonra ABD ve SSCB'nin önderliğinde iki blok oluşmuş ve Soğuk Savaş dönemi başlamıştır. Bu dönemde Türkiye, SSCB'den gelen baskılar nedeniyle Batı Bloku'na yakınlaşmıştır.",
+   "stem": "Aşağıdakilerden hangisi, Soğuk Savaş döneminde Türkiye'nin dış politikasında yaşanan gelişmelerden biri __değildir__?",
+   "options": {
+    "A": "Kore'deki Birleşmiş Milletler gücüne asker gönderilmesi",
+    "B": "Kuzey Atlantik Antlaşması Örgütüne (NATO) üye olunması",
+    "C": "Marshall Planı kapsamında ekonomik yardım alınması",
+    "D": "Irak ile birlikte Bağdat Paktı'nın kurucuları arasında yer alınması",
+    "E": "İran, Irak ve Afganistan ile Sadabat Paktı'nın imzalanması"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Sadabat Paktı 1937'de, yani Atatürk döneminde ve İkinci Dünya Savaşı'ndan önce imzalanmıştır. Bu nedenle Soğuk Savaş dönemi gelişmelerinden biri değildir.",
+    "steps": [
+     "Soğuk Savaş, İkinci Dünya Savaşı'nın 1945'te sona ermesinden sonra başlamıştır. Bu nedenle sorudaki gelişmelerin bu tarihten sonra yaşanmış olması gerekir.",
+     "Türkiye, 1948'den itibaren Marshall Planı kapsamında ABD'den ekonomik yardım almıştır.",
+     "1950'de Kore'deki Birleşmiş Milletler gücüne asker gönderilmiş, 1952'de de NATO'ya üye olunmuştur.",
+     "1955'te Irak ile imzalanan antlaşma Bağdat Paktı'nın temelini oluşturmuştur. Türkiye bu paktın kurucuları arasındadır.",
+     "İran, Irak ve Afganistan ile imzalanan Sadabat Paktı ise 1937 tarihlidir. Atatürk döneminin bölgesel güvenlik girişimlerinden biri olduğu için Soğuk Savaş döneminin gelişmeleri arasında gösterilemez."
+    ],
+    "tip": "Doğu'da kurulan iki ittifakı karıştırma: Sadabat Paktı (1937) Atatürk dönemine, Bağdat Paktı (1955) Soğuk Savaş dönemine aittir."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-031",
+   "subject": "turkce",
+   "topic": "turkce.sozcukte-anlam",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Aşağıdaki cümlelerin hangisinde altı çizili deyim, ayraç içinde verilen anlamı __karşılamamaktadır__?",
+   "options": {
+    "A": "Yeni müdür, toplantıdan önce çalışanların __ağzını aradı__. (birinin düşüncesini dolaylı yoldan öğrenmeye çalışmak)",
+    "B": "Kardeşi sınavı kazandığını duyunca __etekleri zil çaldı__. (çok sevinmek)",
+    "C": "Verdiği sözü tutmayınca arkadaşlarının __gözünden düştü__. (değerini, saygınlığını yitirmek)",
+    "D": "Yan masadakilerin konuşmasına __kulak kabarttı__ ama bir şey anlamadı. (söyleneni duymazlıktan gelmek)",
+    "E": "Beklediği fırsatı bulunca hiç vakit kaybetmeden __kolları sıvadı__. (bir işe girişmeye hazırlanmak)"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "'Kulak kabartmak', çaktırmadan dinlemeye çalışmak demektir; 'duymazlıktan gelmek' anlamını karşılamaz.",
+    "steps": [
+     "'Ağzını aramak', birinin düşüncesini dolaylı yoldan anlamaya çalışmaktır; açıklama doğrudur.",
+     "'Etekleri zil çalmak' çok sevinmek, 'gözünden düşmek' saygınlığını yitirmek anlamındadır; açıklamalar uyar.",
+     "'Kolları sıvamak' bir işe başlamaya hazırlanmaktır; açıklama uyar.",
+     "'Kulak kabartmak' gizlice dinlemeye çalışmaktır; cümledeki 'ama bir şey anlamadı' da dinleme çabasını gösterir. Verilen 'duymazlıktan gelmek' anlamı ise 'kulak asmamak' deyimine yakındır, bu yüzden uyuşmaz."
+    ],
+    "tip": "Aynı organ adıyla kurulan deyimleri (kulak kabartmak, kulak asmamak, kulak vermek) birbirine karıştırma; cümlenin bağlamı da deyimin anlamını doğrular."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-032",
+   "subject": "turkce",
+   "topic": "turkce.ses-bilgisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Aşağıdaki cümlelerin hangisinde hem ünsüz yumuşaması hem de ünsüz benzeşmesi vardır?",
+   "options": {
+    "A": "Bahçedeki ağaçlar bu yıl erkenden çiçek açtı.",
+    "B": "Kitabı okuyunca düşüncelerini deftere yazdı.",
+    "C": "Kanadı kırılan kuşu sokaktan alıp eve getirdi.",
+    "D": "Annesinin hazırladığı yemeği masaya koydu.",
+    "E": "Sabah erkenden kalkıp otobüsle işe gitti."
+   },
+   "answer": "C",
+   "solution": {
+    "short": "'Kanadı' sözcüğünde ünsüz yumuşaması, 'sokaktan' sözcüğünde ünsüz benzeşmesi vardır.",
+    "steps": [
+     "'Kanat + ı' → 'kanadı': sözcük sonundaki t, ünlüyle başlayan ek alınca d olmuştur (ünsüz yumuşaması).",
+     "'Sokak + dan' → 'sokaktan': sert ünsüzden sonra gelen ekin d'si t olmuştur (ünsüz benzeşmesi). Bu cümlede iki olay da vardır.",
+     "İlk cümlede yalnız 'açtı'da benzeşme, son cümlede yalnız 'gitti'de benzeşme vardır; yumuşama yoktur.",
+     "'Kitabı' cümlesinde ve 'hazırladığı, yemeği' sözcüklerinin geçtiği cümlede yalnız yumuşama vardır; benzeşme yoktur."
+    ],
+    "tip": "Yumuşama için ünlüyle başlayan ek alan p, ç, t, k ile biten sözcüklere; benzeşme için sert ünsüzden sonra gelen c, d, g ile başlayan eklere bak."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-033",
+   "subject": "turkce",
+   "topic": "turkce.sozel-mantik",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Bir kütüphanede düzenlenen söyleşi haftasında Kaan, Leyla, Mert, Nihan ve Oya adlı beş yazar, pazartesiden cumaya kadar her gün bir yazar olmak üzere birer söyleşi yapacaktır. Söyleşilerin düzenine ilişkin şunlar bilinmektedir:\n\n- Oya, cuma günü söyleşi yapacaktır.\n- Mert, Leyla'nın söyleşisinden hemen sonraki gün söyleşi yapacaktır.\n- Kaan, Nihan'dan daha önceki bir günde söyleşi yapacaktır.\n- Kaan, pazartesi günü söyleşi yapmayacaktır.",
+   "stem": "Bu bilgilere göre Kaan hangi gün söyleşi yapacaktır?",
+   "options": {
+    "A": "Pazartesi",
+    "B": "Salı",
+    "C": "Çarşamba",
+    "D": "Perşembe",
+    "E": "Cuma"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Kurallar tek bir düzene izin verir: Leyla pazartesi, Mert salı, Kaan çarşamba, Nihan perşembe, Oya cuma.",
+    "steps": [
+     "Oya cuma günündedir; Kaan, Leyla, Mert ve Nihan pazartesi-perşembe arasındaki dört güne yerleşir.",
+     "Leyla-Mert ardışık iki gün olmalıdır: pazartesi-salı, salı-çarşamba ya da çarşamba-perşembe.",
+     "Salı-çarşamba durumunda Kaan ile Nihan'a pazartesi ve perşembe kalır; Kaan, Nihan'dan önce olacağı için pazartesiye düşer. Bu, son kuralla çelişir.",
+     "Çarşamba-perşembe durumunda Kaan pazartesi, Nihan salı olur; bu da son kuralla çelişir.",
+     "Pazartesi-salı durumunda Kaan çarşamba, Nihan perşembe olur ve bütün kurallar sağlanır. Kaan çarşamba günü söyleşi yapar."
+    ],
+    "tip": "Ardışık olması gereken çiftin bütün olası yerlerini sırayla dene; her durumda geriye kalan kişileri kurallarla sına."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-034",
+   "subject": "turkce",
+   "topic": "turkce.sozcukte-anlam",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Aşağıdaki cümlelerin hangisinde altı çizili sözcükler arasında zıt anlam ilişkisi __yoktur__?",
+   "options": {
+    "A": "Köydeki yaşlılar, gelen __konuğu__ kapıda karşılar, __misafiri__ hiç aç göndermezdi.",
+    "B": "Kış boyunca süren __soğuk__ günler, yerini yavaş yavaş __sıcak__ havalara bıraktı.",
+    "C": "Aynı haber karşısında kimi __umutlu__, kimi de oldukça __umutsuz__ görünüyordu.",
+    "D": "Bahçıvan, bahçedeki __yaşlı__ ağaçları kesip yerlerine __genç__ fidanlar dikti.",
+    "E": "Yolun __dar__ kısmını geçince önümüzde __geniş__ ve yemyeşil bir ova açıldı."
+   },
+   "answer": "A",
+   "solution": {
+    "short": "'Konuk' ile 'misafir' eş anlamlıdır; aralarında zıtlık yoktur.",
+    "steps": [
+     "'Konuk' ve 'misafir' aynı kavramı karşılayan sözcüklerdir; bu çift eş anlam ilişkisi taşır.",
+     "'Soğuk - sıcak' sıcaklık bakımından karşıt iki durumu bildirir; zıt anlamlıdır.",
+     "'Umutlu - umutsuz' olumlu-olumsuz karşıtlığı taşır; zıt anlamlıdır.",
+     "'Yaşlı - genç' ve 'dar - geniş' çiftleri de karşıt nitelikleri bildirir; zıt anlamlıdır."
+    ],
+    "tip": "Altı çizili çifti tek tek tartıp ilişkiyi adlandır: aynı anlamdaysa eş, karşıt anlamdaysa zıt anlamlıdır."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-035",
+   "subject": "turkce",
+   "topic": "turkce.sozcukte-anlam",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Aşağıdaki cümlelerin hangisinde \"çekmek\" sözcüğü \"katlanmak, dayanmak\" anlamında kullanılmıştır?",
+   "options": {
+    "A": "Çocuk, ağır kapıyı kendine doğru __çekerek__ açtı.",
+    "B": "Fotoğrafçı, gün batımında koyun fotoğrafını __çekti__.",
+    "C": "Bu kadar gürültüyü artık __çekemem__, taşınacağım.",
+    "D": "Bayram alışverişi için bankadan biraz para __çekti__.",
+    "E": "Yeni aldığı yün kazak, ilk yıkamada epey __çekmiş__."
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Gürültüyü 'çekememek', ona daha fazla katlanamamak demektir.",
+    "steps": [
+     "Kapıyı kendine doğru çekmek, bir şeyi kendine yaklaştırmak anlamındadır.",
+     "Fotoğraf çekmek, görüntüyü kaydetmek; bankadan para çekmek, hesaptan para almak anlamındadır.",
+     "Kazağın çekmesi, kumaşın kısalıp daralmasını anlatır.",
+     "Gürültüyü artık çekememek ise ona dayanamamayı, katlanamamayı anlatır; verilen anlam bu cümlede karşılanır."
+    ],
+    "tip": "Verilen anlamı sözcüğün yerine koyarak dene: 'Bu kadar gürültüye artık katlanamam' cümlesi anlamı bozmuyorsa doğru cümleyi bulmuşsun demektir."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-036",
+   "subject": "turkce",
+   "topic": "turkce.sozel-mantik",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Bir şirkette çalışan Ayla, Bora, Ceren ve Doruk; iletişim, bütçe, proje yönetimi ve ilk yardım eğitimlerinden birine katılmıştır. Her eğitime bu kişilerden yalnızca biri katılmış, her kişi de yalnızca bir eğitime gitmiştir. Katılımla ilgili şunlar bilinmektedir:\n- Ayla, bütçe ya da ilk yardım eğitimine katılmıştır.\n- Bora'nın katıldığı eğitim, iletişim ya da bütçe eğitimidir.\n- Ceren, ilk yardım ve iletişim eğitimlerine katılmamıştır.\n- Doruk, iletişim eğitimine katılmıştır.",
+   "items": [
+    "I. Ceren, proje yönetimi eğitimine katılmıştır.",
+    "II. Ayla, bütçe eğitimine katılmıştır.",
+    "III. Proje yönetimi eğitimine Bora katılmıştır."
+   ],
+   "stem": "Bu bilgilere göre yukarıdaki ifadelerden hangileri __yanlıştır__?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "I ve III",
+    "E": "II ve III"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Kurallara göre Doruk iletişim, Bora bütçe, Ayla ilk yardım, Ceren proje yönetimi eğitimine katılmıştır; bu yüzden II ve III yanlıştır.",
+    "steps": [
+     "Doruk'un iletişim eğitimine katıldığı kesindir.",
+     "Bora iletişim ya da bütçe eğitimine katılabilir; iletişime Doruk katıldığına göre Bora bütçe eğitimine katılmıştır.",
+     "Ayla bütçe ya da ilk yardım eğitimine katılabilir; bütçeye Bora katıldığına göre Ayla ilk yardım eğitimine katılmıştır.",
+     "Geriye proje yönetimi eğitimi kalır ve buna Ceren katılmıştır. Ceren'in ilk yardım ve iletişime katılmaması bu sonuçla çelişmez.",
+     "I doğrudur: Ceren proje yönetimi eğitimine katılmıştır.",
+     "II yanlıştır: Ayla bütçe değil, ilk yardım eğitimine katılmıştır.",
+     "III yanlıştır: Bora proje yönetimi değil, bütçe eğitimine katılmıştır.",
+     "Yanlış olan ifadeler II ve III'tür."
+    ],
+    "tip": "Eşleştirme sorularında önce kesin bilgiyi yerleştir, sonra iki seçenekli kuralları bu bilgiye göre daralt; kalan kişiye kalan seçenek düşer."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-037",
+   "subject": "uluslararasi-iliskiler",
+   "topic": "uluslararasi-iliskiler.siyasi-tarih",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "uluslararasi-iliskiler"
+    }
+   ],
+   "stem": "1814-1815 Viyana Kongresi ile ilgili aşağıdaki ifadelerden hangisi __yanlıştır__?",
+   "options": {
+    "A": "Kongre, Napolyon Savaşları sonrasında Avrupa'nın siyasi düzenini yeniden kurmayı amaçlamıştır.",
+    "B": "Kongrede devrilen hanedanların yeniden tahta çıkarılmasını öngören meşruiyet ilkesi benimsenmiştir.",
+    "C": "Kongrenin ardından büyük güçlerin periyodik toplantılarına dayanan Avrupa Uyumu sistemi doğmuştur.",
+    "D": "İsviçre'nin sürekli tarafsızlığı kongre sürecinde büyük güçler tarafından tanınmıştır.",
+    "E": "Osmanlı Devleti kongreye katılarak toprak bütünlüğünü büyük güçlerin güvencesi altına almıştır."
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Osmanlı Devleti Viyana Kongresi'ne katılmamıştır; toprak bütünlüğünün büyük güçlerin güvencesine alınması 1856 Paris Antlaşması ile gerçekleşmiştir.",
+    "steps": [
+     "Viyana Kongresi, Napolyon Savaşları sonrasında Avrupa düzenini yeniden kurmak için toplanmıştır.",
+     "Fransa'da Bourbon hanedanının geri dönmesi gibi uygulamalar meşruiyet ilkesine dayanır.",
+     "Kongre sonrasında büyük güçlerin düzenli toplantılarıyla Avrupa Uyumu (Concert of Europe) dönemi başlamıştır.",
+     "İsviçre'nin sürekli tarafsızlığı 1815'te büyük güçlerce tanınmıştır.",
+     "Osmanlı Devleti kongreye katılmamıştır; toprak bütünlüğünün güvenceye alınması ve Avrupa devletler sistemine kabul 1856 Paris Antlaşması'yla olmuştur. Bu nedenle Osmanlı'ya ilişkin ifade yanlıştır."
+    ],
+    "tip": "Osmanlı'nın Avrupa Uyumu'na kabulü ve toprak bütünlüğünün güvenceye alınması = 1856 Paris; Viyana 1815 ile karıştırma."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-038",
+   "subject": "uluslararasi-iliskiler",
+   "topic": "uluslararasi-iliskiler.siyasi-tarih",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "uluslararasi-iliskiler"
+    }
+   ],
+   "stem": "Birinci Dünya Savaşı'nı İtilaf Devletleri ile Almanya arasında hukuken sona erdiren barış antlaşması aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Saint-Germain Antlaşması",
+    "B": "Versay Antlaşması",
+    "C": "Trianon Antlaşması",
+    "D": "Neuilly Antlaşması",
+    "E": "Sevr Antlaşması"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Almanya ile İtilaf Devletleri arasındaki barış 1919'da imzalanan Versay Antlaşması ile sağlanmıştır.",
+    "steps": [
+     "Paris Barış Konferansı sonrasında yenilen her devletle ayrı antlaşma imzalanmıştır.",
+     "Saint-Germain Avusturya, Trianon Macaristan, Neuilly Bulgaristan, Sevr ise Osmanlı Devleti ile imzalanmıştır.",
+     "Almanya ile imzalanan antlaşma 1919 tarihli Versay Antlaşması'dır."
+    ],
+    "tip": "Paris banliyösü antlaşmalarını devletlerle eşleştir: Versay-Almanya, Saint-Germain-Avusturya, Trianon-Macaristan, Neuilly-Bulgaristan, Sevr-Osmanlı."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-039",
+   "subject": "vatandaslik",
+   "topic": "vatandaslik.idare-hukuku",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Bir il müdürlüğünde çalışan memur Kerem, birim amiriyle kişisel bir anlaşmazlık yaşamıştır. Atama yetkisine sahip amir, mevzuatta öngörülen usul ve biçim kurallarına uyarak Kerem'i başka bir ile naklen atamıştır. İşlemde gerekçe olarak hizmet gereği gösterilmiş; ancak yargılama sırasında nakil işleminin aslında Kerem'i cezalandırmak amacıyla yapıldığı ve birimde hizmet ihtiyacı bulunmadığı anlaşılmıştır.",
+   "stem": "Yukarıdaki olayda yapılan nakil işlemi için aşağıdakilerden hangisi söylenebilir?",
+   "options": {
+    "A": "Maksat unsuru yönünden hukuka aykırıdır; çünkü işlemle kamu yararı dışında kişisel bir amaç güdülmüştür.",
+    "B": "Yetki unsuru yönünden hukuka aykırıdır; çünkü atama yetkisi amirin takdirine hiçbir şekilde bırakılamaz.",
+    "C": "Şekil unsuru yönünden hukuka aykırıdır; çünkü memurların nakli yalnızca yargı kararıyla yapılabilir.",
+    "D": "Yok hükmündedir; bu nedenle herhangi bir süreye bağlı olmaksızın her zaman dava konusu edilebilir.",
+    "E": "Hukuka uygundur; çünkü usul ve biçim kurallarına uyulan işlemin amacı yargı denetimine konu olamaz."
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Yetkili amir usule uygun işlem yapmış, fakat kamu yararı yerine kişisel bir amaç gütmüştür; bu, maksat unsurunda sakatlık (yetki saptırması) olup işlemi hukuka aykırı kılar.",
+    "steps": [
+     "2577 sayılı İdari Yargılama Usulü Kanunu'na göre iptal davası; yetki, şekil, sebep, konu ve maksat yönlerinden hukuka aykırı idari işlemlere karşı açılır.",
+     "Her idari işlemin maksadı kamu yararıdır; kişisel husumet, cezalandırma gibi amaçlarla yapılan işlem maksat yönünden sakattır.",
+     "Olayda işlemi yapan makam yetkilidir; bu nedenle yetki unsuruna dayanan seçenek elenir.",
+     "Usul ve biçim kurallarına uyulduğu belirtildiğinden şekil unsuruna dayanan seçenek de elenir; ayrıca nakil idari bir işlemdir, yargı kararı gerektirmez.",
+     "Yokluk ağır ve açık yetki veya şekil sakatlıklarında söz konusudur; maksat sakatlığı iptal sebebidir.",
+     "İdari işlemin amacı da yargı denetimine tabidir; bu yüzden işlemin hukuka uygun olduğunu söyleyen seçenek yanlıştır."
+    ],
+    "tip": "İşlemi yapan yetkili ve usul doğruysa ama amaç kamu yararı değilse, aranacak unsur maksattır (yetki saptırması)."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261205-040",
+   "subject": "vatandaslik",
+   "topic": "vatandaslik.yasama",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "stem": "1982 Anayasası'na göre kanun teklif etmeye aşağıdakilerden hangisi yetkilidir?",
+   "options": {
+    "A": "Cumhurbaşkanı",
+    "B": "Cumhurbaşkanı yardımcıları",
+    "C": "Bakanlar",
+    "D": "Danıştay",
+    "E": "Milletvekilleri"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "2017 Anayasa değişikliğinden sonra kanun teklif etme yetkisi yalnızca milletvekillerine aittir.",
+    "steps": [
+     "Anayasa'nın 88. maddesine göre kanun teklif etmeye milletvekilleri yetkilidir.",
+     "Cumhurbaşkanı kanun teklif edemez; yalnızca bütçe kanun teklifini TBMM'ye sunar.",
+     "Cumhurbaşkanı yardımcıları ve bakanlar yürütme organında yer alır; kanun teklif etme yetkileri yoktur.",
+     "Danıştay bir yüksek mahkemedir ve yasama sürecinde teklif yetkisi bulunmaz."
+    ],
+    "tip": "2018 sonrası sistemde \"kanun tasarısı\" kalktı; yalnızca milletvekillerinin verdiği \"kanun teklifi\" var."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  }
+ ]
+}
