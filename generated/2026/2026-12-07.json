@@ -1,0 +1,1838 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T01:51:31Z",
+ "model": "claude-opus-5-5",
+ "questions": [
+  {
+   "id": "g-20261207-001",
+   "subject": "calisma-ekonomisi",
+   "topic": "calisma-ekonomisi.endustri-iliskileri",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "calisma-ekonomisi"
+    }
+   ],
+   "items": [
+    "I. On beş yaşını doldurmuş olanlar işçi sendikalarına üye olabilir.",
+    "II. Bir işçi aynı zamanda ve aynı işkolunda birden çok işçi sendikasına üye olabilir.",
+    "III. Sendika üyeliği, işçinin noterde onaylattığı üye kayıt fişini sendikaya teslim etmesiyle kazanılır."
+   ],
+   "stem": "6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu'na göre işçi sendikası üyeliği ile ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "I ve III",
+    "E": "II ve III"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Yalnız I doğrudur: 15 yaşını dolduran kişi işçi sendikasına üye olabilir. Aynı anda aynı işkolunda birden çok sendikaya üye olunamaz, üyelik de noter yoluyla değil e-Devlet kapısı üzerinden kazanılır.",
+    "steps": [
+     "I: 6356 sayılı Kanun'a göre on beş yaşını doldurmuş olanlar işçi sendikalarına üye olabilir; ifade doğrudur.",
+     "II: Aynı zamanda ve aynı işkolunda birden çok sendikaya üye olunamaz. Böyle bir durumda sonraki üyelikler geçersizdir; ifade yanlıştır.",
+     "III: Noter onaylı üye kayıt fişi eski mevzuatın usulüdür. 6356 sayılı Kanun'da üyelik, e-Devlet kapısı üzerinden işçinin başvurusu ve sendikanın kabulüyle kazanılır; ifade yanlıştır.",
+     "Doğru olan yalnızca I'dir."
+    ],
+    "tip": "6356'da üyelik usulü elektroniktir: işçi e-Devlet üzerinden başvurur, sendika kabul eder. Noter şartı eski mevzuattan kalan yaygın bir çeldiricidir."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-002",
+   "subject": "cografya",
+   "topic": "cografya.maden-enerji",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "stem": "Aşağıdaki illerden hangisi Türkiye'de bor mineralleri yataklarının bulunduğu iller arasında __yer almaz__?",
+   "options": {
+    "A": "Balıkesir",
+    "B": "Kütahya",
+    "C": "Eskişehir",
+    "D": "Elazığ",
+    "E": "Bursa"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Elazığ, Guleman (Alacakaya) çevresindeki krom yataklarıyla bilinir; bor yatakları arasında sayılmaz.",
+    "steps": [
+     "Türkiye'deki bor yatakları büyük ölçüde Batı Anadolu'da toplanır.",
+     "Balıkesir'de Bigadiç, Kütahya'da Emet, Eskişehir'de Kırka ve Bursa'da Mustafakemalpaşa (Kestelek) bor yatakları bulunur.",
+     "Elazığ ise Guleman çevresindeki krom yataklarıyla tanınır; bor üretim alanları arasında değildir."
+    ],
+    "tip": "Bor sorularında Batı Anadolu'daki Kırka, Emet, Bigadiç ve Kestelek dörtlüsünü hatırla; Doğu Anadolu'daki iller genellikle krom, bakır ya da demirle anılır."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-003",
+   "subject": "cografya",
+   "topic": "cografya.maden-enerji",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Türkiye'de yerli linyitle çalışan termik santrallerin çoğu, Soma, Afşin-Elbistan ve Seyitömer gibi linyit havzalarının hemen yakınına kurulmuştur.",
+   "stem": "Bu santrallerin yer seçiminde etkili olan temel neden aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Linyit havzalarında santral için gereken iş gücünün bulunmaması",
+    "B": "Linyitin ısı değeri düşük olduğundan uzağa taşınmasının ekonomik olmaması",
+    "C": "Linyitin yanınca diğer kömürlere göre daha az kül bırakması",
+    "D": "Üretilen elektriğin havza dışına iletilmesinin mümkün olmaması",
+    "E": "Linyit yataklarının yalnızca kıyı kesimlerinde yer alması"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Linyitin ısı değeri düşük ve nem-kül oranı yüksektir; bu nedenle uzak mesafeye taşınması maliyetlidir ve santraller havzanın yakınına kurulur.",
+    "steps": [
+     "Linyit, taşkömürüne göre daha düşük ısı değerine sahip, nem ve kül oranı yüksek bir kömürdür.",
+     "Birim enerji başına taşıma maliyeti yüksek olduğundan linyitin çıkarıldığı yerde kullanılması ekonomiktir.",
+     "Elektrik iletim hatlarıyla uzaklara taşınabildiği için iletim olanaksızlığı bir neden değildir.",
+     "Linyit fazla kül bırakır; Afşin-Elbistan ve Seyitömer gibi havzalar iç kesimlerde yer alır; iş gücü yokluğu ise yer seçimini kolaylaştıran değil zorlaştıran bir etkendir."
+    ],
+    "tip": "Hammaddesi ağır, hacimli ya da değeri düşük olan tesisler hammaddeye yakın kurulur; linyitli termik santraller bu kuralın tipik örneğidir."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-004",
+   "subject": "cografya",
+   "topic": "cografya.maden-enerji",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "stem": "Türkiye'de taşkömürünün çıkarıldığı başlıca havza aşağıdaki illerden hangisinde yer alır?",
+   "options": {
+    "A": "Manisa",
+    "B": "Kütahya",
+    "C": "Zonguldak",
+    "D": "Muğla",
+    "E": "Sivas"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Türkiye'nin başlıca taşkömürü havzası Batı Karadeniz'de, Zonguldak çevresindedir.",
+    "steps": [
+     "Taşkömürü, Türkiye'de ağırlıklı olarak Zonguldak ve çevresinde (Ereğli-Amasra arası) çıkarılır.",
+     "Manisa (Soma), Kütahya (Seyitömer) ve Muğla (Yatağan) linyit havzalarıyla bilinir.",
+     "Sivas ise Divriği çevresindeki demir yataklarıyla tanınır."
+    ],
+    "tip": "Taşkömürü denince Zonguldak'ı düşün; Ege'deki kömür havzalarının linyit olduğunu unutma."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-005",
+   "subject": "gelisim",
+   "topic": "gelisim.kisilik-gelisimi",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "eb",
+     "level": "lisans",
+     "area": "egitim-bilimleri"
+    }
+   ],
+   "stem": "İki buçuk yaşındaki Ela, ayakkabılarını kendisi giymek ve yemeğini kaşıkla kendisi yemek ister; annesi yardım etmeye çalıştığında \"Ben yapacağım!\" diyerek itiraz eder. Annesi ise yemek etrafa dökülse de Ela'nın bu çabalarını sabırla destekler. Erikson'ın psikososyal gelişim kuramına göre Ela'nın içinde bulunduğu psikososyal kriz aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Özerkliğe karşı utanç ve kuşku",
+    "B": "Temel güvene karşı güvensizlik",
+    "C": "Girişimciliğe karşı suçluluk",
+    "D": "Çalışkanlığa karşı aşağılık duygusu",
+    "E": "Kimlik kazanmaya karşı rol karmaşası"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Kendi işini kendi yapma isteği gösteren iki buçuk yaşındaki çocuk, özerkliğe karşı utanç ve kuşku krizini yaşamaktadır.",
+    "steps": [
+     "Ela'nın yaşı (2,5), Erikson'ın 1,5-3 yaş arasındaki dönemine denk gelir.",
+     "Giyinme, yemek yeme gibi öz bakım işlerini tek başına yapma isteği ve \"Ben yapacağım!\" itirazı özerklik arayışını gösterir.",
+     "Annenin bu çabaları desteklemesi, çocuğun özerklik duygusu kazanmasını kolaylaştırır; bu da özerkliğe karşı utanç ve kuşku krizine işaret eder.",
+     "Temel güvene karşı güvensizlik 0-1,5 yaşa, girişimciliğe karşı suçluluk 3-6 yaşa, çalışkanlığa karşı aşağılık duygusu 6-12 yaşa, kimlik kazanmaya karşı rol karmaşası ergenliğe aittir; bu nedenle elenir."
+    ],
+    "tip": "Erikson sorularında önce yaşı belirleyin; 1,5-3 yaşta \"kendim yapacağım\" davranışı özerklik krizinin tipik göstergesidir."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-006",
+   "subject": "hukuk",
+   "topic": "hukuk.anayasa",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "hukuk"
+    }
+   ],
+   "items": [
+    "I. Olağan dönemde çıkarılan Cumhurbaşkanlığı kararnameleriyle siyasi haklar ve ödevler düzenlenebilir.",
+    "II. Cumhurbaşkanlığı kararnameleri ile kanunlarda farklı hükümler bulunması hâlinde kanun hükümleri uygulanır.",
+    "III. Olağanüstü hâl süresince, olağanüstü hâlin gerekli kıldığı konularda, temel haklara ilişkin düzenleme yasağına bağlı olmaksızın Cumhurbaşkanlığı kararnamesi çıkarılabilir."
+   ],
+   "stem": "2709 sayılı Türkiye Cumhuriyeti Anayasası'na göre Cumhurbaşkanlığı kararnameleriyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "I ve III",
+    "E": "II ve III"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Kanunla çatışmada kanun hükümleri uygulanır ve olağanüstü hâlde temel haklarla ilgili yasak aranmaz. Olağan dönemde ise siyasi haklar ve ödevler kararnameyle düzenlenemez. Doğru ifadeler II ve III'tür.",
+    "steps": [
+     "I. Anayasa'ya göre temel haklar, kişi hakları ve ödevleri ile siyasi haklar ve ödevler Cumhurbaşkanlığı kararnamesiyle düzenlenemez. Bu yüzden ifade yanlıştır.",
+     "II. Cumhurbaşkanlığı kararnamesi ile kanunda farklı hükümler bulunursa kanun hükümleri uygulanır. İfade doğrudur.",
+     "III. Olağanüstü hâl süresince Cumhurbaşkanı, olağanüstü hâlin gerekli kıldığı konularda bu yasağa bağlı kalmadan kanun hükmünde Cumhurbaşkanlığı kararnamesi çıkarabilir. İfade doğrudur.",
+     "Bu kararnameler Resmî Gazete'de yayımlandığı gün TBMM onayına sunulur.",
+     "I yanlış olduğu için I'i içeren seçenekler elenir. Yalnız II ise III'ü dışarıda bıraktığı için eksiktir. Doğru küme II ve III'tür."
+    ],
+    "tip": "Olağan dönemdeki konu yasağını olağanüstü hâl kararnamesiyle karıştırma. Temel haklar, kişi hakları ve siyasi haklarla ilgili yasak yalnızca olağan dönem kararnameleri için geçerlidir."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-007",
+   "subject": "hukuk",
+   "topic": "hukuk.icra-iflas",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "hukuk"
+    }
+   ],
+   "items": [
+    "I. Borçlu, ödeme emrine tebliğden itibaren yedi gün içinde itiraz edebilir.",
+    "II. Ödeme emrine itiraz icra dairesine yapılamaz; yalnızca icra mahkemesine dilekçeyle yapılabilir.",
+    "III. Süresi içinde yapılan itiraz takibi durdurur."
+   ],
+   "stem": "2004 sayılı İcra ve İflas Kanunu'na göre genel haciz yoluyla ilamsız takipte ödeme emrine itirazla ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "I ve III",
+    "E": "II ve III"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Genel haciz yoluyla ilamsız takipte itiraz süresi yedi gündür ve süresinde yapılan itiraz takibi durdurur. İtiraz ise icra dairesine sözlü ya da yazılı olarak yapılır. Doğru ifadeler I ve III'tür.",
+    "steps": [
+     "I. Borçlu, ödeme emrinin tebliğinden itibaren yedi gün içinde itiraz edebilir. İfade doğrudur.",
+     "II. Borçlu itirazını sözlü ya da yazılı olarak icra dairesine bildirir. İtirazın yalnızca icra mahkemesine yapılabileceğini söyleyen ifade yanlıştır.",
+     "III. Süresi içinde yapılan itiraz takibi durdurur. Takibe devam etmek için alacaklının itirazın kaldırılmasını ya da iptalini sağlaması gerekir. İfade doğrudur.",
+     "II'yi içeren seçenekler elenir; Yalnız I ise III'ü dışarıda bıraktığı için eksiktir. Doğru küme I ve III'tür."
+    ],
+    "tip": "İtiraz icra dairesine yapılır; itirazın kaldırılması ise icra mahkemesinden istenir. Bu iki makamı karıştırma. Kambiyo senetlerine dayalı takipte itirazın kural olarak takibi durdurmadığını da ayrıca hatırla."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-008",
+   "subject": "iktisat",
+   "topic": "iktisat.para-banka",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "iktisat"
+    }
+   ],
+   "stem": "MV = PY miktar eşitliğinin geçerli olduğu bir ekonomide merkez bankası yıllık enflasyonu %5 düzeyinde tutmayı hedeflemektedir. Bu yıl reel üretimin %4 artması, paranın dolaşım hızının ise %2 azalması beklenmektedir. Büyüme oranlarının toplanabildiği varsayılırsa merkez bankası hedefe ulaşmak için para arzını yüzde kaç artırmalıdır?",
+   "options": {
+    "A": "1",
+    "B": "3",
+    "C": "7",
+    "D": "9",
+    "E": "11"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Büyüme oranları biçiminde gM + gV = π + gY olur. Buradan gM = 5 + 4 − (−2) = 11 bulunur ve para arzının %11 artırılması gerekir.",
+    "steps": [
+     "MV = PY eşitliği büyüme oranları cinsinden yazılır: gM + gV = π + gY.",
+     "Para arzının büyüme oranı yalnız bırakılır: gM = π + gY − gV.",
+     "Değerler yerine konur: gM = 5 + 4 − (−2) = 11.",
+     "Dolaşım hızının azaldığı göz ardı edilirse sonuç 9, azalma yanlış işaretle alınırsa 7 bulunur.",
+     "Reel büyüme işaretinin ters alınması 3 ya da 1 gibi yanlış sonuçlara götürür."
+    ],
+    "tip": "Dolaşım hızı düşerken aynı nominal harcama düzeyini sağlamak için daha fazla para gerekir. Bu nedenle hızdaki azalma, para arzı artışına eklenir."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-009",
+   "subject": "isletme",
+   "topic": "isletme.uretim",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "isletme"
+    }
+   ],
+   "table": {
+    "columns": [
+     "Faaliyet",
+     "Öncül faaliyet",
+     "Süre (gün)"
+    ],
+    "rows": [
+     [
+      "A",
+      "-",
+      "3"
+     ],
+     [
+      "B",
+      "-",
+      "5"
+     ],
+     [
+      "C",
+      "A",
+      "4"
+     ],
+     [
+      "D",
+      "A",
+      "5"
+     ],
+     [
+      "E",
+      "B, C",
+      "2"
+     ],
+     [
+      "F",
+      "D, E",
+      "3"
+     ]
+    ]
+   },
+   "stem": "Bir işletmenin yeni üretim hattı kurulum projesine ait faaliyetler, öncül faaliyetler ve süreler tabloda verilmiştir. Faaliyetlerin öncülleri tamamlanır tamamlanmaz başladığı varsayıldığında, projenin en erken tamamlanma süresi kaç gündür?",
+   "options": {
+    "A": "10",
+    "B": "11",
+    "C": "12",
+    "D": "14",
+    "E": "22"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Kritik yol A-C-E-F'dir; süresi 3 + 4 + 2 + 3 = 12 gündür.",
+    "steps": [
+     "Başlangıçtan bitişe giden yollar belirlenir: A-C-E-F, A-D-F ve B-E-F.",
+     "A-C-E-F = 3 + 4 + 2 + 3 = 12 gün.",
+     "A-D-F = 3 + 5 + 3 = 11 gün.",
+     "B-E-F = 5 + 2 + 3 = 10 gün.",
+     "Proje süresi en uzun yolun (kritik yol) süresidir: 12 gün.",
+     "22 gün bütün sürelerin toplamıdır; paralel yürüyen faaliyetler hesaba katılmadığı için yanlıştır. 10 ve 11 gün kritik olmayan yolların süreleridir."
+    ],
+    "tip": "CPM'de proje süresi en kısa yol ya da sürelerin toplamı değildir; en uzun yolun süresidir."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-010",
+   "subject": "isletme",
+   "topic": "isletme.yonetim-organizasyon",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "isletme"
+    }
+   ],
+   "stem": "Mintzberg'in örgüt yapısı sınıflamasında yer alan profesyonel bürokrasi ile ilgili aşağıdakilerden hangisi __söylenemez__?",
+   "options": {
+    "A": "Örgütün kilit parçası operasyonel çekirdektir.",
+    "B": "Koordinasyon temel olarak iş süreçlerinin standartlaştırılmasıyla sağlanır.",
+    "C": "Profesyoneller işlerini yürütürken önemli ölçüde özerkliğe sahiptir.",
+    "D": "Üniversiteler ve denetim firmaları bu yapıya örnek gösterilebilir.",
+    "E": "Karar yetkisi dikey ve yatay yönde büyük ölçüde dağıtılmıştır."
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Profesyonel bürokraside koordinasyon iş süreçlerinin değil, becerilerin standartlaştırılmasıyla sağlanır; iş süreçlerinin standartlaştırılması makine bürokrasisinin koordinasyon aracıdır.",
+    "steps": [
+     "Mintzberg'e göre profesyonel bürokrasinin kilit parçası, uzman çalışanların bulunduğu operasyonel çekirdektir.",
+     "Bu yapıda çalışanlar uzun eğitimle edindikleri bilgi ve becerilerle hareket eder; koordinasyon becerilerin standartlaştırılmasıyla sağlanır.",
+     "Profesyoneller kendi işleri üzerinde geniş özerkliğe sahiptir ve yetki hem dikey hem yatay yönde dağıtılmıştır.",
+     "Üniversiteler, denetim ve danışmanlık firmaları tipik örneklerdir.",
+     "İş süreçlerinin standartlaştırılması, kilit parçası teknoyapı olan makine bürokrasisinin koordinasyon aracıdır; bu nedenle söz konusu ifade profesyonel bürokrasi için söylenemez."
+    ],
+    "tip": "Mintzberg eşleşmesi: basit yapı - doğrudan denetim; makine bürokrasisi - iş süreçleri; profesyonel bürokrasi - beceriler; bölümlere ayrılmış yapı - çıktılar; adhokrasi - karşılıklı uyum."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-011",
+   "subject": "istatistik",
+   "topic": "istatistik.tanimlayici",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "istatistik"
+    }
+   ],
+   "items": [
+    "I. Y'nin değişim katsayısı, X'in değişim katsayısına eşittir.",
+    "II. Y'nin medyanı 44'tür.",
+    "III. Y'nin varyansı, X'in varyansının 3 katıdır."
+   ],
+   "stem": "Bir X veri kümesinin aritmetik ortalaması 20, medyanı 18 ve standart sapması 4'tür. Bu kümedeki her gözlem 3 ile çarpılıp sonuçtan 10 çıkarılarak yeni bir Y veri kümesi elde ediliyor.\n\nBuna göre Y veri kümesiyle ilgili yukarıdaki ifadelerden hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "I ve III",
+    "E": "II ve III"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Y = 3X − 10 dönüşümünde medyan 3·18 − 10 = 44 olur. Değişim katsayısı 0,20'den 0,24'e çıkar, varyans da 3 kat değil 9 kat artar.",
+    "steps": [
+     "Doğrusal dönüşümde konum ölçüleri aynı dönüşümü izler: Ȳ = 3·20 − 10 = 50, medyan = 3·18 − 10 = 44. Bu yüzden II doğrudur.",
+     "Yayılım ölçülerini sabit çıkarmak değiştirmez, çarpan ise etkiler: s_Y = 3·4 = 12.",
+     "Varyans çarpanın karesiyle değişir: s²_Y = 9·16 = 144, s²_X = 16. Varyans 9 kat arttığı için III yanlıştır.",
+     "Değişim katsayıları: X için 4/20 = 0,20, Y için 12/50 = 0,24. İkisi eşit olmadığından I yanlıştır.",
+     "Doğru olan yalnızca II'dir."
+    ],
+    "tip": "Değişim katsayısı yalnızca çarpma ile yapılan dönüşümde aynı kalır. Bir sabit eklenir ya da çıkarılırsa ortalama değişir, standart sapma değişmez, bu yüzden değişim katsayısı da değişir."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-012",
+   "subject": "kamu-yonetimi",
+   "topic": "kamu-yonetimi.siyaset-bilimi",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "kamu-yonetimi"
+    }
+   ],
+   "stem": "Doğa durumunu \"herkesin herkese karşı savaşı\" olarak niteleyen ve barışın ancak güçlü, bölünmez bir egemenle sağlanabileceğini Leviathan adlı eserinde savunan düşünür aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Thomas Hobbes",
+    "B": "John Locke",
+    "C": "Jean-Jacques Rousseau",
+    "D": "Montesquieu",
+    "E": "Jean Bodin"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Leviathan'ın yazarı ve doğa durumunu herkesin herkese karşı savaşı olarak tanımlayan düşünür Thomas Hobbes'tur.",
+    "steps": [
+     "Leviathan, Thomas Hobbes'un başlıca eseridir.",
+     "Hobbes'a göre doğa durumunda insan hayatı güvensizdir. Bireyler güvenlik için haklarını mutlak bir egemene devreder.",
+     "John Locke doğa durumunu daha barışçıl görür ve sınırlı yönetimi savunur.",
+     "Rousseau genel irade ve toplum sözleşmesiyle, Montesquieu kuvvetler ayrılığıyla tanınır.",
+     "Jean Bodin egemenlik kavramını Devletin Altı Kitabı'nda işlemiştir, ama Leviathan'ın yazarı değildir."
+    ],
+    "tip": "Toplum sözleşmesi kuramcılarını doğa durumuna bakışlarından ayırın: Hobbes için savaş, Locke için doğal haklar, Rousseau için 'soylu vahşi'."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-013",
+   "subject": "kamu-yonetimi",
+   "topic": "kamu-yonetimi.siyaset-bilimi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "kamu-yonetimi"
+    }
+   ],
+   "stem": "Max Weber'in meşru otorite tipleriyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+   "options": {
+    "A": "Yasal-ussal otoritede itaat, kişiye değil, kurallarla belirlenmiş makama yöneliktir.",
+    "B": "Karizmatik otorite, köklü gelenek ve göreneklerin kutsallığına duyulan inanca dayanır.",
+    "C": "Geleneksel otoritenin en tipik örgütlenme biçimi, modern bürokratik yönetimdir.",
+    "D": "Karizmatik otorite, Weber'e göre zamanla rutinleşme ve kurumsallaşma eğilimi taşımaz.",
+    "E": "Geleneksel otoritede yönetici, meşruiyetini olağanüstü kişisel niteliklerinden alır."
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Yasal-ussal otoritede itaat, kişisel olmayan kurallara ve bu kurallarla belirlenen makama yöneliktir.",
+    "steps": [
+     "Weber üç meşru otorite tipi tanımlar: geleneksel, karizmatik ve yasal-ussal.",
+     "Yasal-ussal otoritede bağlılık kişiye değil, hukuk kurallarıyla belirlenmiş makama gösterilir. Bu nedenle ilk ifade doğrudur.",
+     "Gelenek ve göreneklerin kutsallığına duyulan inanç, karizmatik otoritenin değil geleneksel otoritenin temelidir.",
+     "Modern bürokrasi, geleneksel otoritenin değil yasal-ussal otoritenin tipik örgütlenme biçimidir.",
+     "Weber karizmanın rutinleşmesinden söz eder. Karizmatik otorite zamanla geleneksel ya da yasal yapılara dönüşme eğilimi taşır.",
+     "Yöneticinin olağanüstü kişisel nitelikleri, geleneksel otoritenin değil karizmatik otoritenin kaynağıdır."
+    ],
+    "tip": "Weber'in tiplerini meşruiyet kaynağına göre eşleştirin: gelenek → geleneksel, kişisel olağanüstülük → karizmatik, kural ve makam → yasal-ussal (bürokrasi)."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-014",
+   "subject": "maliye",
+   "topic": "maliye.maliye-teorisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "maliye"
+    }
+   ],
+   "stem": "Tam kamusal mallara ilişkin aşağıdaki ifadelerden hangisi __yanlıştır__?",
+   "options": {
+    "A": "Bir bireyin tüketimi, diğer bireylerin aynı maldan yararlanma miktarını azaltmaz.",
+    "B": "Bedel ödemeyenleri tüketimden dışlamak ya imkânsızdır ya da çok maliyetlidir.",
+    "C": "Bireyler maldan yararlanma isteklerini gizleyerek bedavacılık eğilimi gösterebilir.",
+    "D": "Mevcut üretim düzeyinde malın ek bir bireye sunulmasının marjinal maliyeti sıfırdır.",
+    "E": "Toplam talep, bireysel taleplerin her fiyat düzeyinde yatay olarak toplanmasıyla bulunur."
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Tam kamusal mallarda toplam talep, bireysel taleplerin dikey toplanmasıyla bulunur. Yatay toplama özel mallar için geçerlidir.",
+    "steps": [
+     "Tam kamusal mallarda tüketimde rekabet yoktur: Bir kişinin yararlanması başkalarının yararını azaltmaz. Bu nedenle A doğrudur.",
+     "Bu mallarda dışlama ilkesi işlemez, yani bedel ödemeyeni dışlamak imkânsızdır ya da çok maliyetlidir. Bu nedenle B doğrudur.",
+     "Dışlama yapılamadığı için bireyler tercihlerini gizler ve bedavacılık (free rider) sorunu ortaya çıkar. Bu nedenle C doğrudur.",
+     "Rekabet olmadığından mal ek bir kişiye sunulurken ek maliyet doğmaz, marjinal maliyet sıfırdır. Bu nedenle D doğrudur.",
+     "Herkes aynı miktarı tükettiği için toplam talep, her miktarda bireylerin ödemeye hazır oldukları fiyatların toplanmasıyla, yani dikey toplamayla bulunur. Yatay toplama özel mallara özgüdür. Bu nedenle yanlış ifade E'dir."
+    ],
+    "tip": "Özel malda fiyat aynıdır, miktarlar toplanır (yatay toplama). Kamusal malda miktar aynıdır, fiyatlar toplanır (dikey toplama)."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-015",
+   "subject": "matematik",
+   "topic": "matematik.karisim-problemleri",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Şeker oranı %15 olan 200 gramlık şekerli su karışımına 50 gram şeker ekleniyor. Buna göre oluşan yeni karışımın şeker oranı yüzde kaçtır?",
+   "options": {
+    "A": "20",
+    "B": "25",
+    "C": "28",
+    "D": "32",
+    "E": "40"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Yeni karışımda 250 gramın 80 gramı şekerdir. Bu yüzden şeker oranı %32'dir.",
+    "steps": [
+     "İlk karışımdaki şeker: 200 · 15/100 = 30 gram.",
+     "50 gram şeker eklenince şeker miktarı 30 + 50 = 80 gram olur.",
+     "Karışımın kütlesi de 200 + 50 = 250 gram olur.",
+     "Şeker oranı 80/250 = 32/100, yani %32'dir.",
+     "80/200 işlemi %40 verir; bu sonuç karışımın kütlesindeki artışı hesaba katmaz. 50/250 işlemi %20 verir; bu da ilk karışımdaki şekeri unutur."
+    ],
+    "tip": "Karışıma saf madde eklendiğinde hem madde miktarı hem toplam kütle artar. Oranı her zaman yeni toplam kütleye göre hesapla."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-016",
+   "subject": "matematik",
+   "topic": "matematik.uslu-koklu",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Her pozitif tam sayı n, √n = a√b biçiminde tek türlü yazılabilir. Burada a ve b pozitif tam sayılardır ve b, 1'den büyük hiçbir tam kare sayıya bölünmez. Bu yazılışta a sayısına n'nin kök katsayısı denir ve K(n) ile gösterilir. b sayısına ise n'nin kök tabanı denir ve T(n) ile gösterilir. Örneğin √50 = 5√2 olduğundan K(50) = 5 ve T(50) = 2'dir.",
+   "stem": "K(m) = 3, T(m) = 2, K(n) = 2 ve T(n) = 6 olduğuna göre K(m · n) + T(m · n) toplamı kaçtır?",
+   "options": {
+    "A": "11",
+    "B": "13",
+    "C": "15",
+    "D": "18",
+    "E": "21"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "m = 18 ve n = 24'tür. m · n = 432 ve √432 = 12√3 olduğundan toplam 12 + 3 = 15'tir.",
+    "steps": [
+     "√m = 3√2 olduğundan m = 9 · 2 = 18 bulunur.",
+     "√n = 2√6 olduğundan n = 4 · 6 = 24 bulunur.",
+     "m · n = 18 · 24 = 432 = 144 · 3 olur.",
+     "√432 = 12√3 olduğundan K(432) = 12 ve T(432) = 3'tür.",
+     "Toplam 12 + 3 = 15 bulunur.",
+     "Katsayılar ve tabanlar ayrı ayrı çarpılırsa 6√12 elde edilir ve 6 + 12 = 18 sonucuna varılır. Bu yanlıştır, çünkü 12 sayısı 4 tam karesine bölünür ve 6√12 = 12√3'tür."
+    ],
+    "tip": "Kökleri çarptıktan sonra kök içini yeniden sadeleştir. Kök içinde tam kare çarpan kalmadığından emin olmadan katsayı ve taban okunmaz."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-017",
+   "subject": "matematik",
+   "topic": "matematik.ebob-ekok",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Bir aktarma merkezinden üç farklı hattın otobüsleri kalkmaktadır. Birinci hattın otobüsleri 12 dakikada bir, ikinci hattınkiler 18 dakikada bir, üçüncü hattınkiler ise 30 dakikada bir kalkmaktadır. Üç hattın otobüsleri saat 06.00'da aynı anda kalkmıştır. Seferler aynı gün saat 23.00'e kadar (23.00 dahil) bu düzenle sürmektedir. Buna göre 06.00 dahil olmak üzere üç hattın otobüsleri o gün kaç kez aynı anda kalkar?",
+   "options": {
+    "A": "3",
+    "B": "4",
+    "C": "5",
+    "D": "6",
+    "E": "7"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "EKOK(12, 18, 30) = 180 dakika, yani 3 saattir. Üç hattın otobüsleri 06.00, 09.00, 12.00, 15.00, 18.00 ve 21.00'de, toplam 6 kez birlikte kalkar.",
+    "steps": [
+     "Sayıları çarpanlarına ayır: 12 = 2² · 3, 18 = 2 · 3², 30 = 2 · 3 · 5.",
+     "EKOK = 2² · 3² · 5 = 180 dakika = 3 saat.",
+     "Ortak kalkış saatleri: 06.00, 09.00, 12.00, 15.00, 18.00 ve 21.00.",
+     "Bir sonraki ortak kalkış 24.00'tür. Bu saat 23.00'ten sonra geldiği için sayılmaz.",
+     "Toplam 6 kez aynı anda kalkarlar. 06.00 sayılmazsa yanlışlıkla 5 bulunur."
+    ],
+    "tip": "Birlikte tekrar eden olaylarda ortak tekrar aralığı EKOK'tur. Sayım yaparken başlangıç anının dahil olup olmadığına ve son sınırı aşıp aşmadığına dikkat et."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-018",
+   "subject": "matematik",
+   "topic": "matematik.basit-esitsizlik",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "|x − 4| ≤ 3 eşitsizliğini sağlayan x tam sayılarının toplamı kaçtır?",
+   "options": {
+    "A": "20",
+    "B": "21",
+    "C": "24",
+    "D": "27",
+    "E": "28"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Eşitsizlik 1 ≤ x ≤ 7 aralığını verir. Bu aralıktaki tam sayıların toplamı 28'dir.",
+    "steps": [
+     "|x − 4| ≤ 3 eşitsizliği −3 ≤ x − 4 ≤ 3 biçiminde yazılır.",
+     "Her tarafa 4 eklenir: 1 ≤ x ≤ 7.",
+     "Bu aralıktaki tam sayılar 1, 2, 3, 4, 5, 6 ve 7'dir.",
+     "Toplamları 7 · 8 / 2 = 28'dir.",
+     "Uç noktalar alınmazsa 2 + 3 + 4 + 5 + 6 = 20 bulunur. Bu yanlıştır, çünkü eşitsizlikte eşitlik de vardır."
+    ],
+    "tip": "|x − a| ≤ b eşitsizliği a − b ≤ x ≤ a + b demektir. '≤' işaretinde uç noktaları dahil etmeyi unutma."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-019",
+   "subject": "matematik",
+   "topic": "matematik.oran-oranti",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Bir fidanlıkta çam, ladin ve sedir fidanları vardır. Çam fidanlarının sayısının ladin fidanlarının sayısına oranı 2/3'tür. Ladin fidanlarının sayısının sedir fidanlarının sayısına oranı ise 4/5'tir. Fidanlıkta toplam 210 fidan olduğuna göre sedir fidanlarının sayısı çam fidanlarının sayısından kaç fazladır?",
+   "options": {
+    "A": "18",
+    "B": "24",
+    "C": "42",
+    "D": "48",
+    "E": "63"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Çam, ladin ve sedir sayıları 8 : 12 : 15 oranındadır ve sırasıyla 48, 72 ve 90 bulunur. Sedir sayısı çam sayısından 90 − 48 = 42 fazladır.",
+    "steps": [
+     "Çam : ladin = 2 : 3 = 8 : 12 olarak yazılır.",
+     "Ladin : sedir = 4 : 5 = 12 : 15 olarak yazılır.",
+     "Ladin sayısı her iki oranda 12 olarak eşitlendi. Böylece çam : ladin : sedir = 8 : 12 : 15 olur.",
+     "8k + 12k + 15k = 35k = 210 olduğundan k = 6 bulunur.",
+     "Çam = 48, ladin = 72, sedir = 90 olur. Fark 90 − 48 = 42'dir.",
+     "Ortak terim eşitlenmeden oran 2 : 3 : 5 alınırsa yanlışlıkla 63 bulunur."
+    ],
+    "tip": "Zincir oranlarda iki oranda da geçen terimi (burada ladin) EKOK ile eşitle. Sonra tek bir k katsayısıyla tüm sayıları ifade et."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-020",
+   "subject": "muhasebe",
+   "topic": "muhasebe.bilanco-analiz",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "muhasebe"
+    }
+   ],
+   "table": {
+    "columns": [
+     "Bilgi",
+     "Değer"
+    ],
+    "rows": [
+     [
+      "Net satışlar",
+      "2.400.000 TL"
+     ],
+     [
+      "Net kâr marjı (Dönem Net Kârı / Net Satışlar)",
+      "%5"
+     ],
+     [
+      "Öz kaynak kârlılığı (Dönem Net Kârı / Öz Kaynaklar)",
+      "%20"
+     ],
+     [
+      "Aktif devir hızı (Net Satışlar / Toplam Aktif)",
+      "1,6"
+     ],
+     [
+      "Dönen varlıklar",
+      "600.000 TL"
+     ],
+     [
+      "Cari oran",
+      "1,5"
+     ]
+    ]
+   },
+   "stem": "Bir işletmenin dönem sonu finansal bilgileri yukarıdaki tabloda verilmiştir. Kaynakların yalnızca kısa vadeli yabancı kaynaklar, uzun vadeli yabancı kaynaklar ve öz kaynaklardan oluştuğuna göre işletmenin uzun vadeli yabancı kaynakları kaç TL'dir?",
+   "options": {
+    "A": "200.000",
+    "B": "300.000",
+    "C": "400.000",
+    "D": "500.000",
+    "E": "900.000"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Toplam kaynaklar 1.500.000 TL; öz kaynaklar 600.000 TL ve KVYK 400.000 TL düşüldüğünde uzun vadeli yabancı kaynaklar 500.000 TL bulunur.",
+    "steps": [
+     "Dönem net kârı = 2.400.000 × 0,05 = 120.000 TL.",
+     "Öz kaynaklar = 120.000 / 0,20 = 600.000 TL.",
+     "Toplam aktif = 2.400.000 / 1,6 = 1.500.000 TL; bilanço denkliği gereği toplam kaynaklar da 1.500.000 TL'dir.",
+     "KVYK = 600.000 / 1,5 = 400.000 TL.",
+     "Uzun vadeli yabancı kaynaklar = 1.500.000 − 600.000 − 400.000 = 500.000 TL.",
+     "900.000 TL toplam yabancı kaynak, 400.000 TL KVYK, 200.000 TL net işletme sermayesidir; 300.000 TL ise duran varlıklardan öz kaynakların çıkarılmasıyla bulunur."
+    ],
+    "tip": "Oranlardan geriye giderken önce toplam aktifi bul; Aktif = Pasif eşitliğiyle kaynak kalemlerini sırayla ayır."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-021",
+   "subject": "muhasebe",
+   "topic": "muhasebe.bilanco-analiz",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "muhasebe"
+    }
+   ],
+   "stem": "Dönen varlıkları 600.000 TL, kısa vadeli yabancı kaynakları 300.000 TL olan bir işletme önce satıcılara olan 100.000 TL tutarındaki borcunu nakit ödemiş, ardından 50.000 TL tutarında ticari malı veresiye satın almıştır. Bu iki işlemden sonra işletmenin cari oranı kaçtır?",
+   "options": {
+    "A": "2,20",
+    "B": "2,40",
+    "C": "2,50",
+    "D": "2,75",
+    "E": "3,00"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Dönen varlıklar 550.000 TL, KVYK 250.000 TL olur; cari oran 550.000 / 250.000 = 2,20'dir.",
+    "steps": [
+     "Borcun nakit ödenmesi: Dönen varlıklar 600.000 − 100.000 = 500.000 TL; KVYK 300.000 − 100.000 = 200.000 TL.",
+     "Veresiye mal alışı: Dönen varlıklar 500.000 + 50.000 = 550.000 TL; KVYK 200.000 + 50.000 = 250.000 TL.",
+     "Cari oran = 550.000 / 250.000 = 2,20.",
+     "Yalnız ilk işlem dikkate alınırsa 2,50; KVYK'deki artış unutulursa 2,75; nakit azalışı göz ardı edilirse 3,00 bulunur."
+    ],
+    "tip": "Bir işlem hem dönen varlıkları hem KVYK'yi aynı tutarda değiştiriyorsa, cari oran 1'den büyükken ödeme oranı artırır, borçlanma oranı düşürür."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-022",
+   "subject": "oabt-fen",
+   "topic": "oabt-fen.kimya",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "oabt",
+     "level": "lisans",
+     "area": "oabt-fen"
+    }
+   ],
+   "passage": "Asitle tepkime vermeyen safsızlıklar içeren 4,5 g'lık katı oksalik asit (H₂C₂O₄) örneği suda tamamen çözülüyor ve çözeltinin hacmi saf suyla 200 mL'ye tamamlanıyor. Bu çözeltiden alınan 50 mL'lik kısım, 0,5 M NaOH çözeltisiyle titre ediliyor ve tam nötrleşme için 20 mL NaOH çözeltisi harcanıyor. Oksalik asit iki protonlu bir asittir ve NaOH ile H₂C₂O₄ + 2NaOH → Na₂C₂O₄ + 2H₂O denklemine göre tepkimeye girer. (H₂C₂O₄ = 90 g/mol)",
+   "stem": "Buna göre katı örnekteki oksalik asidin kütlece yüzdesi kaçtır?",
+   "options": {
+    "A": "10",
+    "B": "40",
+    "C": "50",
+    "D": "60",
+    "E": "80"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "50 mL'de 0,005 mol, 200 mL'nin tamamında 0,02 mol (1,8 g) oksalik asit bulunur; 4,5 g'lık örnekte bu, kütlece %40'a karşılık gelir.",
+    "steps": [
+     "Harcanan NaOH'ın mol sayısı: 0,5 mol/L · 0,020 L = 0,01 mol'dür.",
+     "Denkleme göre 2 mol NaOH, 1 mol H₂C₂O₄ ile tepkimeye girer; 50 mL'deki oksalik asit 0,01/2 = 0,005 mol'dür.",
+     "Titre edilen kısım toplam çözeltinin 50/200 = 1/4'üdür; örnekteki toplam oksalik asit 0,005 · 4 = 0,02 mol'dür.",
+     "Kütlesi 0,02 · 90 = 1,8 g, yüzdesi (1,8/4,5) · 100 = %40 bulunur.",
+     "Mol oranı 1:1 alınırsa sonuç %80, seyreltme katsayısı hesaba katılmazsa %10 çıkar; bu iki değer hatalı çözümlerden gelir."
+    ],
+    "tip": "Titrasyon sorularında önce asidin kaç protonlu olduğuna göre mol oranını, sonra yalnızca bir kısmı titre edilen çözeltilerde seyreltme katsayısını kontrol edin."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-023",
+   "subject": "oabt-sosyal",
+   "topic": "oabt-sosyal.tarih",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "oabt",
+     "level": "lisans",
+     "area": "oabt-sosyal"
+    }
+   ],
+   "stem": "1876'da ilan edilen Kanun-i Esasi'nin ilk metni ile ilgili aşağıdakilerden hangisi __söylenemez__?",
+   "options": {
+    "A": "Meclis-i Umumi, Heyet-i Ayan ve Heyet-i Mebusan'dan oluşan iki kanatlı bir yapıda düzenlenmiştir.",
+    "B": "Heyet-i Ayan üyelerinin padişah tarafından ömür boyu görev yapmak üzere atanması öngörülmüştür.",
+    "C": "Padişaha, devletin güvenliğine zararlı gördüğü kişileri ülke dışına sürgün etme yetkisi tanınmıştır.",
+    "D": "Devlet hizmetinde görev alacak Osmanlı tebaasının resmî dil olan Türkçeyi bilmesi şart koşulmuştur.",
+    "E": "Heyet-i Vükela, Meclis-i Mebusan'a karşı sorumlu tutulmuş ve göreve ancak güvenoyu alarak başlamıştır."
+   },
+   "answer": "E",
+   "solution": {
+    "short": "1876 Kanun-i Esasi'nin ilk metninde bakanlar (Heyet-i Vükela) meclise değil padişaha karşı sorumludur; güvenoyu kurumu da yoktur.",
+    "steps": [
+     "Meclis-i Umumi, seçimle gelen Heyet-i Mebusan ile atanan Heyet-i Ayan'dan oluşur; yapı iki kanatlıdır.",
+     "Ayan üyelerini padişah ömür boyu görev yapmak üzere atar.",
+     "113. madde, padişaha devletin güvenliğini bozduğu düşünülen kişileri sürgüne gönderme yetkisi verir.",
+     "Metin, devlet hizmetine girecek tebaanın resmî dil olan Türkçeyi bilmesini şart koşar.",
+     "Bakanları padişah atar ve görevden alır; bakanlar padişaha karşı sorumludur. Hükümetin meclise karşı sorumlu olması 1909 değişiklikleriyle gelmiştir. Bu nedenle güvenoyu ve meclise karşı sorumluluk yargısı söylenemez."
+    ],
+    "tip": "Kanun-i Esasi sorularında 1876'daki ilk metin ile 1909 değişikliklerini birbirinden ayır: hükümetin meclise karşı sorumluluğu 1909'da gelmiştir."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-024",
+   "subject": "tarih",
+   "topic": "tarih.kurtulus-savasi-hazirlik",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "4-11 Eylül 1919 tarihleri arasında toplanan Sivas Kongresi'ne yurdun farklı bölgelerinden delegeler katılmıştır.",
+   "items": [
+    "I. Yurttaki ulusal cemiyetlerin tek bir cemiyet çatısı altında birleştirilmesi",
+    "II. Kongre kararlarını duyurmak amacıyla İrade-i Milliye gazetesinin çıkarılması",
+    "III. Ulusal sınırları belirleyen Misakımillî kararlarının kabul edilmesi"
+   ],
+   "stem": "Yukarıdakilerden hangileri bu kongrede alınan kararlar arasında yer alır?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "Yalnız III",
+    "D": "I ve II",
+    "E": "I, II ve III"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Sivas Kongresi'nde cemiyetler Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adıyla birleştirilmiş ve İrade-i Milliye gazetesinin çıkarılması kararlaştırılmıştır; Misakımillî ise son Osmanlı Mebusan Meclisi'nde kabul edilmiştir.",
+    "steps": [
+     "I. öncül: Ulusal cemiyetler Sivas Kongresi'nde Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adı altında birleştirilmiştir. Doğru.",
+     "II. öncül: Millî Mücadele'nin sesini duyurmak için İrade-i Milliye gazetesinin çıkarılmasına bu kongrede karar verilmiştir. Doğru.",
+     "III. öncül: Misakımillî, 28 Ocak 1920'de son Osmanlı Mebusan Meclisi'nde kabul edilmiştir; Sivas Kongresi'nin kararı değildir. Yanlış.",
+     "Kongrede alınan kararlar yalnızca I. ve II. öncüllerdir."
+    ],
+    "tip": "Misakımillî bir kongre kararı değildir; Sivas'ta değil, İstanbul'daki son Mebusan Meclisi'nde kabul edilmiştir."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-025",
+   "subject": "tarih",
+   "topic": "tarih.kurtulus-savasi-hazirlik",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Mustafa Kemal Paşa, Mayıs 1919'un sonunda yayımladığı bir genelgede işgallerin büyük mitinglerle protesto edilmesini, İtilaf Devletleri temsilciliklerine ve İstanbul Hükûmetine protesto telgrafları çekilmesini istemiştir. Genelgede bu eylemler sırasında Hristiyan halka zarar verilmemesi de özellikle vurgulanmıştır.",
+   "stem": "Bu genelgeyle aşağıdakilerden hangisinin amaçlandığı söylenebilir?",
+   "options": {
+    "A": "Temsil Heyetinin bütün yurdu temsil ettiğini duyurmak",
+    "B": "Ulusal sınırları belirleyip dünya kamuoyuna ilan etmek",
+    "C": "İşgallere karşı ulusal bilinci uyandırıp tepkiyi örgütlemek",
+    "D": "İstanbul Hükûmetiyle ortak bir yönetim anlaşması yapmak",
+    "E": "Düzenli ordunun kurulması için seferberlik başlatmak"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Parçada anlatılan Havza Genelgesi'dir; mitingler ve protesto telgraflarıyla halkın millî bilincini uyandırmak ve işgallere karşı tepkiyi örgütlemek amaçlanmıştır.",
+    "steps": [
+     "Mayıs 1919 sonunda miting ve protesto telgrafı isteyen genelge, Havza Genelgesi'dir.",
+     "Mitingler ve telgraflar, halkın işgallere karşı bilinçlenmesine ve ortak bir tepki göstermesine yöneliktir.",
+     "Temsil Heyetinin bütün yurdu temsil etmesi Sivas Kongresi'nde, ulusal sınırların belirlenmesi Misakımillî'de gerçekleşmiştir.",
+     "İstanbul Hükûmetiyle görüşme Amasya Görüşmeleri'nde yapılmıştır; düzenli ordu ise TBMM döneminde kurulmuştur.",
+     "Genelgenin amacı ulusal bilinci uyandırıp tepkiyi örgütlemektir."
+    ],
+    "tip": "Havza Genelgesi = miting, protesto telgrafı, azınlıklara dokunmama; yani halkı bilinçlendirme."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-026",
+   "subject": "tarih",
+   "topic": "tarih.kurtulus-savasi-hazirlik",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "16 Mart 1920'de İstanbul İtilaf Devletlerince resmen işgal edilmiştir. Bu süreçte Meclis-i Mebusan basılmış, bazı milletvekilleri tutuklanarak Malta'ya sürülmüştür.",
+   "stem": "Bu gelişmenin Millî Mücadele'ye etkisi aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Ankara'da olağanüstü yetkilere sahip yeni bir meclisin açılmasına zemin hazırlamıştır.",
+    "B": "Ulusal cemiyetlerin tek bir çatı altında birleştirilmesini zorunlu kılmıştır.",
+    "C": "Temsil Heyetinin ilk kez oluşturulmasını sağlamıştır.",
+    "D": "Manda ve himaye düşüncesinin ilk kez tartışılmasına yol açmıştır.",
+    "E": "Doğu sınırını güvenceye alan bir antlaşmanın imzalanmasını sağlamıştır."
+   },
+   "answer": "A",
+   "solution": {
+    "short": "İstanbul'un resmen işgali ve Mebusan Meclisi'nin dağıtılması üzerine Temsil Heyeti, Ankara'da olağanüstü yetkili bir meclis toplanması çağrısı yapmış ve 23 Nisan 1920'de TBMM açılmıştır.",
+    "steps": [
+     "Meclis-i Mebusan'ın çalışamaz hâle gelmesi, millî iradeyi temsil edecek yeni bir meclis ihtiyacını doğurmuştur.",
+     "Temsil Heyeti seçim çağrısı yapmış, 23 Nisan 1920'de Ankara'da TBMM açılmıştır.",
+     "Cemiyetlerin birleştirilmesi Sivas Kongresi'nde, Temsil Heyetinin ilk oluşumu Erzurum Kongresi'nde gerçekleşmiştir; ikisi de 1919'dadır.",
+     "Manda ve himaye tartışması 1919'da başlamıştır; olaydan önceki bir gelişmedir.",
+     "Doğu sınırını belirleyen Gümrü Antlaşması, Doğu Cephesi'ndeki zaferin sonucudur."
+    ],
+    "tip": "Neden-sonuç sorularında olaydan önceki gelişmeleri tarihlerine bakarak ele."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-027",
+   "subject": "tarih",
+   "topic": "tarih.kurtulus-savasi-hazirlik",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "stem": "30 Ekim 1918 tarihli Mondros Ateşkes Antlaşması ile ilgili aşağıdaki bilgilerden hangisi __yanlıştır__?",
+   "options": {
+    "A": "Osmanlı Devleti açısından I. Dünya Savaşı'nı fiilen sona erdirmiştir.",
+    "B": "Boğazların İtilaf Devletlerinin gemilerine açılması öngörülmüştür.",
+    "C": "İtilaf Devletlerine, güvenliklerini tehdit eden durumda stratejik yerleri işgal hakkı verilmiştir.",
+    "D": "Doğu'daki altı ilde karışıklık çıkması hâlinde bu illerin işgal edilebileceği belirtilmiştir.",
+    "E": "İtilaf Devletleri adına antlaşmayı bir Fransız amiral imzalamıştır."
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Mondros Ateşkes Antlaşması'nı İtilaf Devletleri adına imzalayan kişi İngiliz Amiral Calthorpe'tur; Fransız bir amiral değildir.",
+    "steps": [
+     "Antlaşma Osmanlı Devleti'nin I. Dünya Savaşı'ndan çekilmesini sağlamıştır; bu bilgi doğrudur.",
+     "Boğazların İtilaf Devletlerine açılması antlaşmanın hükümlerindendir; doğrudur.",
+     "7. madde, İtilaf Devletlerine güvenliklerini tehdit eden durumda herhangi bir stratejik noktayı işgal hakkı vermiştir; doğrudur.",
+     "24. madde, altı ilde karışıklık çıkması hâlinde buraların işgal edilebileceğini öngörmüştür; doğrudur.",
+     "Antlaşmayı Osmanlı adına Rauf Bey (Orbay), İtilaf Devletleri adına İngiliz Amiral Calthorpe imzalamıştır. Bu nedenle Fransız amirale ilişkin bilgi yanlıştır."
+    ],
+    "tip": "Mondros'ta İtilaf tarafını İngiltere temsil etmiştir; 7. madde ve 24. madde (Vilayet-i Sitte) sık sorulur."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-028",
+   "subject": "tarih",
+   "topic": "tarih.kurtulus-savasi-hazirlik",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Mondros Ateşkes Antlaşması'ndan sonra yurdun çeşitli bölgelerinde, işgallere karşı bölge halkının haklarını savunmak amacıyla ulusal cemiyetler kurulmuştur.",
+   "items": [
+    "I. Trakya-Paşaeli Cemiyeti",
+    "II. Wilson Prensipleri Cemiyeti",
+    "III. Kilikyalılar Cemiyeti"
+   ],
+   "stem": "Yukarıdakilerden hangileri bu nitelikteki cemiyetlerdendir?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve III",
+    "D": "II ve III",
+    "E": "I, II ve III"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Trakya-Paşaeli ve Kilikyalılar cemiyetleri işgallere karşı bölge halkının haklarını savunan ulusal cemiyetlerdir; Wilson Prensipleri Cemiyeti ise Amerikan mandasını savunmuştur.",
+    "steps": [
+     "I. öncül: Trakya-Paşaeli Cemiyeti, Trakya'nın Yunanlılara verilmesini engellemek için kurulan ulusal bir cemiyettir. Doğru.",
+     "II. öncül: Wilson Prensipleri Cemiyeti, Amerikan mandasını savunmuş ve Millî Mücadele'ye karşı tutum almıştır. Yanlış.",
+     "III. öncül: Kilikyalılar Cemiyeti, Adana ve çevresinin Fransız işgaline karşı haklarını savunmuştur. Doğru.",
+     "Ulusal nitelikteki cemiyetler yalnızca I. ve III. öncüllerdir."
+    ],
+    "tip": "Adında Wilson ya da İngiliz geçen cemiyetler manda ve himaye yanlısıdır, Millî Mücadele'ye karşıdır."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-029",
+   "subject": "tarih",
+   "topic": "tarih.kurtulus-savasi-hazirlik",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Mustafa Kemal Paşa, 22 Haziran 1919'da silah arkadaşlarıyla birlikte hazırladığı bir genelgeyi yurdun dört bir yanındaki askerî ve sivil yöneticilere duyurmuştur. Bu belgede Millî Mücadele'nin amacı, gerekçesi ve yöntemi ilk kez açıkça ortaya konmuştur.\n\nAşağıdaki kararlar verilmiştir:",
+   "items": [
+    "I. Manda ve himayenin kabul edilemeyeceği",
+    "II. Milletin bağımsızlığını yine milletin azim ve kararının kurtaracağı",
+    "III. Sivas'ta ulusal bir kongre toplanacağı"
+   ],
+   "stem": "Yukarıdakilerden hangileri bu genelgede yer alan kararlardandır?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "I ve III",
+    "E": "II ve III"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Sözü edilen belge Amasya Genelgesi'dir. Genelgede millî iradenin bağımsızlığı kurtaracağı ilkesi ve Sivas'ta ulusal bir kongre toplanması kararı yer alır; manda ve himayenin reddi ise Erzurum ve Sivas kongrelerinde karara bağlanmıştır.",
+    "steps": [
+     "22 Haziran 1919 tarihli ve Millî Mücadele'nin amacını, gerekçesini ve yöntemini ilk kez ortaya koyan belge Amasya Genelgesi'dir.",
+     "I. öncül: Manda ve himayenin kabul edilemeyeceği kararı Amasya Genelgesi'nde yoktur; Erzurum Kongresi'nde alınmış, Sivas Kongresi'nde yinelenmiştir. Yanlış.",
+     "II. öncül: Milletin bağımsızlığını yine milletin azim ve kararının kurtaracağı ilkesi genelgede yer alır ve millî egemenliğe giden yolu gösterir. Doğru.",
+     "III. öncül: Her sancaktan seçilecek temsilcilerle Sivas'ta ulusal bir kongre toplanması kararlaştırılmıştır. Doğru.",
+     "Doğru öncüller II ve III'tür."
+    ],
+    "tip": "Amasya Genelgesi'nde \"manda\" sözcüğü geçmez; manda ve himayenin reddi Erzurum ve Sivas kongrelerinde karara bağlanmıştır."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-030",
+   "subject": "turkce",
+   "topic": "turkce.yapi-bilgisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Aşağıdaki türemiş sözcüklerden hangisinin kökü isim __değildir__?",
+   "options": {
+    "A": "sulama",
+    "B": "sevgi",
+    "C": "evcil",
+    "D": "gözlük",
+    "E": "taşlık"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "'Sevgi' sözcüğü 'sev-' fiil kökünden '-gi' ekiyle türemiştir; kökü isim değildir.",
+    "steps": [
+     "Önce her sözcüğü kök ve eklerine ayır, sonra kökün türünü belirle.",
+     "'Sulama': su (isim) + -la (isimden fiil) + -ma; gövde fiil olsa da kök isim olan 'su'dur.",
+     "'Sevgi': sev- (fiil) + -gi (fiilden isim); kök fiildir.",
+     "'Evcil': ev (isim) + -cil; kök isimdir.",
+     "'Gözlük': göz (isim) + -lük; 'taşlık': taş (isim) + -lık; ikisinin kökü de isimdir.",
+     "Kökü isim olmayan tek sözcük 'sevgi'dir."
+    ],
+    "tip": "Kökü bulmak için ekleri sondan başa doğru at; geride kalan anlamlı en küçük parçanın sonuna '-mek/-mak' getirince anlamlı bir fiil oluşuyorsa kök fiildir."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-031",
+   "subject": "turkce",
+   "topic": "turkce.yapi-bilgisi",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Yaz tatilinde __kitapları__ (I) yanıma alıp __denize__ (II) yakın bir köye gittim. Sabahları __çocuklarla__ (III) birlikte kumsalda yürüyor, öğleden sonra gölgede __okumaya__ (IV) dalıyordum. Akşamları da __ağaçların__ (V) arasından batan güneşi izliyordum.",
+   "stem": "Bu parçada numaralanmış sözcüklerden hangisinin kökü fiildir?",
+   "options": {
+    "A": "I",
+    "B": "II",
+    "C": "III",
+    "D": "IV",
+    "E": "V"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "'Okumaya' sözcüğünün kökü 'oku-' fiilidir; diğer sözcüklerin kökü isimdir.",
+    "steps": [
+     "'Kitapları': kitap (isim) + -lar + -ı; kök isimdir.",
+     "'Denize': deniz (isim) + -e; kök isimdir.",
+     "'Çocuklarla': çocuk (isim) + -lar + -la; kök isimdir.",
+     "'Okumaya': oku- (fiil) + -ma + -ya; kök fiildir.",
+     "'Ağaçların': ağaç (isim) + -lar + -ın; kök isimdir."
+    ],
+    "tip": "Köke '-mak/-mek' ekleyerek dene: 'okumak' anlamlı bir fiildir, 'kitapmak' ya da 'denizmek' değildir."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-032",
+   "subject": "turkce",
+   "topic": "turkce.yapi-bilgisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Aşağıdaki sözcüklerin hangisinde isimden fiil yapım ekinin ardından fiilden isim yapım eki kullanılmıştır?",
+   "options": {
+    "A": "temizleyici",
+    "B": "yazıcı",
+    "C": "gözlükçü",
+    "D": "sevinçli",
+    "E": "yürüyüş"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "'Temizleyici' sözcüğünde isim soylu 'temiz' köküne önce isimden fiil yapan '-le', sonra fiilden isim yapan '-(y)ici' eki gelmiştir.",
+    "steps": [
+     "'Temizleyici': temiz + -le (isimden fiil: temizle-) + -(y)ici (fiilden isim); istenen sıra budur.",
+     "'Yazıcı': yaz- (fiil) + -ı (fiilden isim) + -cı (isimden isim); isimden fiil eki yoktur.",
+     "'Gözlükçü': göz + -lük + -çü; ikisi de isimden isim yapım ekidir.",
+     "'Sevinçli': sev- + -in (fiilden fiil) + -ç (fiilden isim) + -li (isimden isim); isimden fiil eki yoktur.",
+     "'Yürüyüş': yürü- (fiil) + -yüş (fiilden isim); tek yapım eki vardır."
+    ],
+    "tip": "Ek sırası soran sorularda her ekten sonra gövdenin türünü yaz: isim → fiil → isim geçişi olan sözcüğü ara."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-033",
+   "subject": "turkce",
+   "topic": "turkce.yapi-bilgisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "__Kapıları__ (I) erkenden açan __satıcı__ (II), __yorgunluğunu__ (III) unutup __gezginlerle__ (IV) __şakalaştı__ (V).",
+   "stem": "Bu cümlede numaralanmış sözcüklerden hangisi yalnızca çekim eki almıştır?",
+   "options": {
+    "A": "I",
+    "B": "II",
+    "C": "III",
+    "D": "IV",
+    "E": "V"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "'Kapıları' sözcüğü 'kapı' köküne yalnızca '-lar' çoğul ve '-ı' hâl eki almıştır; yapım eki yoktur.",
+    "steps": [
+     "'Kapıları': kapı + -lar (çoğul) + -ı (belirtme hâli); yalnızca çekim eki vardır.",
+     "'Satıcı': sat- + -ıcı; fiilden isim yapım eki almıştır.",
+     "'Yorgunluğunu': yor- + -gun + -luk + -u + -n + -u; '-gun' ve '-luk' yapım ekidir.",
+     "'Gezginlerle': gez- + -gin + -ler + -le; '-gin' yapım ekidir.",
+     "'Şakalaştı': şaka + -la + -ş + -tı; '-la' ve '-ş' yapım ekidir.",
+     "Yapım eki almamış, yalnızca çekim eki almış tek sözcük 'kapıları'dır."
+    ],
+    "tip": "Sözcüğün anlamını ya da türünü değiştiren ek yapım ekidir; çoğul, hâl, iyelik ve kip/kişi ekleri çekim ekidir."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-034",
+   "subject": "turkce",
+   "topic": "turkce.yapi-bilgisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Aşağıdaki sözcüklerin hangisinde fiilden fiil yapım eki kullanılmıştır?",
+   "options": {
+    "A": "bilgisiz",
+    "B": "görüntü",
+    "C": "tuzluk",
+    "D": "uçak",
+    "E": "dolgun"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "'Görüntü' sözcüğünde 'gör-' fiil köküne fiilden fiil yapan '-ün' eki, ardından fiilden isim yapan '-tü' eki gelmiştir.",
+    "steps": [
+     "'Bilgisiz': bil- + -gi (fiilden isim) + -siz (isimden isim); fiilden fiil eki yoktur.",
+     "'Görüntü': gör- + -ün (fiilden fiil: görün-) + -tü (fiilden isim); fiilden fiil yapım eki vardır.",
+     "'Tuzluk': tuz + -luk; isimden isim yapım ekidir.",
+     "'Uçak': uç- + -ak; fiilden isim yapım ekidir.",
+     "'Dolgun': dol- + -gun; fiilden isim yapım ekidir."
+    ],
+    "tip": "Fiilden fiil eki, eklendikten sonra gövde hâlâ fiildir: 'görün-' sözcüğüne '-mek' getirilebiliyorsa bu ek fiilden fiil yapar."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-035",
+   "subject": "turkce",
+   "topic": "turkce.yapi-bilgisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Aşağıdaki sözcüklerin hangisinde isimden fiil yapan bir yapım eki kullanılmıştır?",
+   "options": {
+    "A": "gülümsedi",
+    "B": "temizledi",
+    "C": "dolgun",
+    "D": "yıkandı",
+    "E": "kitaplık"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "\"Temizledi\" sözcüğünde \"temiz\" ismine \"-le\" eki getirilerek \"temizle-\" fiili türetilmiştir. Bu ek isimden fiil yapar.",
+    "steps": [
+     "temizledi: temiz (isim) + -le (isimden fiil yapım eki) + -di (kip eki) + kişi eki. İsimden fiil türetilmiştir.",
+     "gülümsedi: gül- (fiil) + -ümse ile yine fiil türemiştir. Bu ek fiilden fiil yapar.",
+     "dolgun: dol- (fiil) + -gun ile isim türemiştir. Bu ek fiilden isim yapar.",
+     "yıkandı: yıka- (fiil) + -n ile yine fiil türemiştir. Bu ek fiilden fiil yapar.",
+     "kitaplık: kitap (isim) + -lık ile yine isim türemiştir. Bu ek isimden isim yapar."
+    ],
+    "tip": "Yapım ekinin türünü bulmak için önce kökün isim mi fiil mi olduğunu belirle, sonra ek alan gövdenin türüne bak. İkisini birlikte değerlendir."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-036",
+   "subject": "turkce",
+   "topic": "turkce.yapi-bilgisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Kasabanın __yaşlı__ (I) ustası, sabahları atölyesinin önündeki __taşlığa__ (II) oturur, gelen geçenle sohbet ederdi. Onun __çizimleri__ (III) yıllarca duvarlarda asılı kaldı. __Gençliğinde__ (IV) yaptığı ahşap oyuncaklar ise hâlâ __evlerde__ (V) saklanıyor.",
+   "stem": "Bu parçada numaralanmış sözcüklerden hangisinin kökü fiildir?",
+   "options": {
+    "A": "I",
+    "B": "II",
+    "C": "III",
+    "D": "IV",
+    "E": "V"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "\"Çizimleri\" sözcüğünün kökü \"çiz-\" fiilidir. Öteki numaralı sözcüklerin kökü isimdir.",
+    "steps": [
+     "I. yaşlı: yaş (isim) + -lı. Kökü isimdir.",
+     "II. taşlığa: taş (isim) + -lık + -a. Kökü isimdir.",
+     "III. çizimleri: çiz- (fiil) + -im (fiilden isim yapım eki) + -ler + -i. Kökü fiildir.",
+     "IV. gençliğinde: genç (isim) + -lik + -i + -n + -de. Kökü isimdir.",
+     "V. evlerde: ev (isim) + -ler + -de. Yalnızca çekim eki almıştır ve kökü isimdir."
+    ],
+    "tip": "Kökü bulmak için sözcükten bütün ekleri at, en sonda kalan anlamlı parçayı ara. Bu parçanın sonuna \"-mek/-mak\" eklenince anlamlı bir fiil çıkıyorsa kök fiildir."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-037",
+   "subject": "uluslararasi-iliskiler",
+   "topic": "uluslararasi-iliskiler.uluslararasi-hukuk",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "uluslararasi-iliskiler"
+    }
+   ],
+   "stem": "1961 tarihli Diplomatik İlişkiler Hakkında Viyana Sözleşmesi ile ilgili aşağıdaki ifadelerden hangisi __yanlıştır__?",
+   "options": {
+    "A": "Kabul eden devletin görevlileri, misyon şefinin izni olmadan misyon binalarına giremez.",
+    "B": "Diplomatik ajan, kabul eden devletin cezai yargısından bağışıklık kazanır.",
+    "C": "Kabul eden devlet, bir diplomatik ajanın istenmeyen kişi olduğunu gerekçe göstermeksizin bildirebilir.",
+    "D": "Diplomatik çanta, kabul eden devlet tarafından açılamaz ve alıkonulamaz.",
+    "E": "Diplomatik ajanın yargı bağışıklığından feragat yetkisi gönderen devlete değil, ajanın kendisine aittir."
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Sözleşmeye göre diplomatik ajanın yargı bağışıklığından feragat yetkisi ajana değil gönderen devlete aittir ve feragat açıkça yapılmalıdır; bu nedenle feragati ajana bağlayan ifade yanlıştır.",
+    "steps": [
+     "Misyon binalarının dokunulmazlığı Sözleşme'nin temel hükümlerindendir: Kabul eden devletin görevlileri misyon şefinin izni olmadan binaya giremez.",
+     "Diplomatik ajan, kabul eden devletin cezai yargısından tam bağışıklık kazanır.",
+     "Kabul eden devlet, kararını gerekçelendirmek zorunda olmadan ve herhangi bir zamanda ajanın persona non grata olduğunu bildirebilir.",
+     "Diplomatik çanta açılamaz ve alıkonulamaz.",
+     "Bağışıklık ajanın kişisel yararı için değil, devletinin temsil işlevi için tanınır. Bu nedenle bağışıklıktan feragat yetkisi gönderen devlete aittir ve feragat açık olmalıdır. Feragati ajana bırakan ifade yanlıştır."
+    ],
+    "tip": "Diplomatik bağışıklık ajanın kişisel hakkı değil, devletinin hakkıdır; bu yüzden bağışıklıktan ancak gönderen devlet feragat edebilir."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-038",
+   "subject": "vatandaslik",
+   "topic": "vatandaslik.1982-anayasasi-ilkeler",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Bir ülkede devlet; işini kaybeden kişilere geçici gelir desteği vermekte, düşük gelirli ailelerin konut edinmesini kolaylaştırmakta, yaşlı ve engelli yurttaşlara bakım hizmeti sunmaktadır. Ayrıca herkesi kapsayan bir sosyal güvenlik sistemi kurmuş, gelir dağılımındaki dengesizlikleri azaltmak için de vergi politikalarından yararlanmaktadır.",
+   "stem": "Bu uygulamalar en çok aşağıdaki devlet ilkelerinden hangisiyle ilişkilidir?",
+   "options": {
+    "A": "Demokratik devlet",
+    "B": "Laik devlet",
+    "C": "Hukuk devleti",
+    "D": "Sosyal devlet",
+    "E": "Üniter devlet"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Ekonomik bakımdan güçsüz olanları koruyan, sosyal güvenlik sağlayan ve gelir dağılımında adaleti amaçlayan uygulamalar sosyal devlet ilkesiyle ilgilidir.",
+    "steps": [
+     "1982 Anayasası Cumhuriyetin nitelikleri arasında sosyal devlet ilkesini de saymıştır.",
+     "Sosyal devlet; işsizlik, yoksulluk, yaşlılık ve engellilik gibi durumlarda kişileri koruyan, sosyal güvenlik ve sosyal adaleti sağlamaya çalışan devlettir.",
+     "Laik devlet din ve devlet işlerinin ayrılmasıyla, hukuk devleti işlemlerin hukuka bağlı olması ve yargı denetimiyle ilgilidir.",
+     "Demokratik devlet seçim ve çoğulculukla, üniter devlet ise tek merkezli devlet yapısıyla ilgilidir; parçadaki uygulamalarla örtüşmez."
+    ],
+    "tip": "Sosyal yardım, sosyal güvenlik ve gelir dağılımında adalet gibi ifadeler sosyal devlet ilkesini gösterir."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-039",
+   "subject": "vatandaslik",
+   "topic": "vatandaslik.temel-hak-ozgurlukler",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "stem": "1982 Anayasası'na göre savaş, seferberlik veya olağanüstü hâllerde temel hak ve hürriyetlerin kullanılması durdurulduğunda bile dokunulamayacak güvenceler arasında aşağıdakilerden hangisi __yer almaz__?",
+   "options": {
+    "A": "Kişinin yaşama hakkına dokunulmaması",
+    "B": "Kişinin maddi ve manevi bütünlüğünün korunması",
+    "C": "Kişinin toplantı ve gösteri yürüyüşü düzenleyebilmesi",
+    "D": "Suç ve cezaların geriye yürütülmemesi",
+    "E": "Suçluluğun mahkeme kararıyla saptanması"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Olağanüstü durumlarda da korunan çekirdek haklar arasında toplantı ve gösteri yürüyüşü düzenleme hakkı sayılmamıştır; bu hakkın kullanılması durdurulabilir.",
+    "steps": [
+     "Anayasa'nın 15. maddesi, savaş, seferberlik veya olağanüstü hâllerde temel hak ve hürriyetlerin kullanılmasının kısmen ya da tamamen durdurulabileceğini düzenler.",
+     "Aynı madde, savaş hukukuna uygun fiiller sonucu meydana gelen ölümler dışında yaşama hakkına ve kişinin maddi ve manevi varlığının bütünlüğüne dokunulamayacağını belirtir.",
+     "Suç ve cezaların geriye yürütülemeyeceği ve suçluluğu mahkeme kararıyla saptanıncaya kadar kimsenin suçlu sayılamayacağı da dokunulamaz güvenceler arasındadır.",
+     "Toplantı ve gösteri yürüyüşü düzenleme hakkı bu dokunulamaz çekirdek alanda sayılmamıştır; olağanüstü durumlarda kullanılması durdurulabilir."
+    ],
+    "tip": "Dokunulamaz çekirdek alan; yaşama hakkı, maddi ve manevi bütünlük, düşünceyi açıklamaya zorlanmama, cezaların geriye yürümemesi ve masumluk karinesidir."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20261207-040",
+   "subject": "vatandaslik",
+   "topic": "vatandaslik.1982-anayasasi-ilkeler",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "stem": "1982 Anayasası'na göre egemenlik kayıtsız şartsız kime aittir?",
+   "options": {
+    "A": "Türkiye Büyük Millet Meclisine",
+    "B": "Millete",
+    "C": "Cumhurbaşkanına",
+    "D": "Anayasa Mahkemesine",
+    "E": "Bağımsız mahkemelere"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Anayasa'ya göre egemenlik kayıtsız şartsız Millete aittir; yetkili organlar egemenliği yalnızca Millet adına kullanır.",
+    "steps": [
+     "Anayasa'nın 6. maddesi egemenliğin kayıtsız şartsız Millete ait olduğunu belirtir.",
+     "Türk Milleti egemenliğini Anayasa'da belirtilen yetkili organlar eliyle kullanır.",
+     "Türkiye Büyük Millet Meclisi yasama yetkisini, Cumhurbaşkanı yürütme yetkisini, bağımsız mahkemeler ve Anayasa Mahkemesi yargı yetkisini Millet adına kullanır; egemenliğin sahibi değildir."
+    ],
+    "tip": "Egemenliğin sahibi ile egemenliği kullanan organları karıştırma: sahibi Millettir, organlar Millet adına kullanır."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  }
+ ]
+}
