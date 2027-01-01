@@ -1,0 +1,1776 @@
+{
+ "schemaVersion": 1,
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T02:02:37Z",
+ "model": "claude-opus-5-5",
+ "questions": [
+  {
+   "id": "g-20270101-001",
+   "subject": "calisma-ekonomisi",
+   "topic": "calisma-ekonomisi.calisma-ekonomisi",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "calisma-ekonomisi"
+    }
+   ],
+   "items": [
+    "I. Firma, ücret birimi başına elde edilen çabayı değil, işçi başına düşen toplam çabayı en yükseğe çıkaran ücret düzeyini seçer.",
+    "II. Piyasa ücretinin üzerinde ücret ödenmesi, işini kaybeden işçinin göze aldığı kaybı büyüterek işte kaytarma eğilimini azaltır.",
+    "III. Yüksek ücret, gönüllü işten ayrılmaları azaltarak firmanın yeni işçi bulma ve yetiştirme maliyetlerini düşürür."
+   ],
+   "stem": "Etkin ücret (verimlilik ücreti) kuramına göre yukarıdaki ifadelerden hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "I ve III",
+    "E": "II ve III"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Kaytarmanın önlenmesi ve işgücü devrinin azalması kuramın temel gerekçeleridir; firma ise işçi başına toplam çabayı değil, ücret başına çabayı en yükseğe çıkaran ücreti seçer.",
+    "steps": [
+     "Etkin ücret kuramında işçinin verimliliği (çabası) aldığı ücrete bağlıdır; bu yüzden firma ücreti piyasa ücretinin üzerinde belirleyebilir.",
+     "I: Firma, etkin emek biriminin maliyetini en aza indirmek ister; yani çaba/ücret oranını en yükseğe çıkarır. Bu noktada çabanın ücret esnekliği 1'dir. İşçi başına toplam çabayı en yükseğe çıkarmak maliyeti göz ardı eder; ifade yanlıştır.",
+     "II: Kaytarma modeline göre yüksek ücret, işten çıkarılmanın işçiye maliyetini artırır ve kaytarmayı caydırır; ifade doğrudur.",
+     "III: İşgücü devri modeline göre yüksek ücret, işten ayrılmaları azaltır; böylece işe alma ve eğitim maliyetleri düşer. İfade doğrudur.",
+     "Doğru olanlar II ve III olduğundan I'i içeren kümeler elenir."
+    ],
+    "tip": "Etkin ücret sorularında firmanın amacı 'en çok çaba' değil, 'bir lira ücrete düşen en çok çaba'dır (Solow koşulu: çabanın ücret esnekliği = 1)."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-002",
+   "subject": "calisma-ekonomisi",
+   "topic": "calisma-ekonomisi.endustri-iliskileri",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "calisma-ekonomisi"
+    }
+   ],
+   "stem": "6356 sayılı Sendikalar ve Toplu İş Sözleşmesi Kanunu'na göre aşağıdakilerden hangisi sendika ve konfederasyonların zorunlu organlarından biri __değildir__?",
+   "options": {
+    "A": "Genel kurul",
+    "B": "Yönetim kurulu",
+    "C": "Denetleme kurulu",
+    "D": "Disiplin kurulu",
+    "E": "Danışma kurulu"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Kanun, sendika ve konfederasyonlar için genel kurul, yönetim kurulu, denetleme kurulu ve disiplin kurulunu zorunlu organ sayar; danışma kurulu bu listede yer almaz.",
+    "steps": [
+     "6356 sayılı Kanun'da sendika ve konfederasyonların zorunlu organları dört tanedir: genel kurul, yönetim kurulu, denetleme kurulu ve disiplin kurulu.",
+     "Genel kurul, yönetim kurulu, denetleme kurulu ve disiplin kurulu bu listede sayıldığı için zorunlu organdır.",
+     "Sendikalar tüzükleriyle başka organlar da kurabilir; ancak danışma kurulu gibi organlar isteğe bağlıdır, zorunlu organ sayılmaz."
+    ],
+    "tip": "Zorunlu organları 'Genel kurul - Yönetim - Denetleme - Disiplin' dörtlüsü olarak ezberle; tüzükle kurulabilecek ek kurullar çeldirici olarak gelir."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-003",
+   "subject": "cografya",
+   "topic": "cografya.turizm",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Türkiye, fay hatları boyunca yüzeye çıkan sıcak ve mineralli su kaynakları bakımından zengin bir ülkedir. Bu kaynaklar, mevsime bağlı kalmadan yıl boyunca sürdürülebilen ve sağlık amaçlı ziyaretlere dayanan bir turizm türünün gelişmesini sağlamıştır.",
+   "stem": "Aşağıdaki merkezlerden hangisi bu turizm türünün geliştiği yerlerden biri __değildir__?",
+   "options": {
+    "A": "Haymana",
+    "B": "Sandıklı",
+    "C": "Palandöken",
+    "D": "Kızılcahamam",
+    "E": "Balçova"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Metinde sözü edilen turizm türü termal turizmdir. Palandöken ise bir termal turizm merkezi değil, Erzurum'daki kayak (kış turizmi) merkezidir.",
+    "steps": [
+     "Sıcak ve mineralli suların sağlık amacıyla kullanılmasına dayanan ve yıl boyu yapılabilen turizm türü termal turizmdir.",
+     "Haymana (Ankara) ve Kızılcahamam (Ankara), kaplıcalarıyla bilinen termal turizm merkezleridir.",
+     "Sandıklı (Afyonkarahisar) ve Balçova (İzmir) da sıcak su kaynaklarına dayanan termal tesisleriyle öne çıkar.",
+     "Palandöken, kar örtüsünün uzun süre yerde kaldığı Erzurum'da kayak sporuna dayanan bir kış turizmi merkezidir; bu nedenle termal turizm merkezleri arasında sayılmaz."
+    ],
+    "tip": "Turizm merkezi sorularında her merkezi hangi doğal kaynağa (sıcak su, kar, kıyı, yayla) dayandığına göre sınıflandır; farklı kaynağa dayanan merkez cevaptır."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-004",
+   "subject": "cografya",
+   "topic": "cografya.toprak-su",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "stem": "Akdeniz ikliminin görüldüğü alanlarda kireç taşı (kalker) üzerinde oluşan ve içerdiği demir oksit nedeniyle kırmızı renkli olan toprak aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Çernozyom",
+    "B": "Podzol",
+    "C": "Terra rossa",
+    "D": "Laterit",
+    "E": "Kahverengi orman toprağı"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Akdeniz ikliminde kireç taşı üzerinde oluşan kırmızı renkli toprak terra rossadır.",
+    "steps": [
+     "Terra rossa, Akdeniz ikliminde kireç taşının çözünmesi sonucu geriye kalan, demir oksitçe zengin ve kırmızı renkli bir topraktır.",
+     "Laterit de kırmızı renklidir, ancak sıcak ve çok yağışlı Ekvatoral ve tropikal iklimlerde oluşur.",
+     "Çernozyom, step bitki örtüsü altında oluşan humusça zengin kara topraktır.",
+     "Podzol, soğuk ve nemli iklimlerde iğne yapraklı ormanlar altında oluşan yıkanmış, kül renkli topraktır.",
+     "Kahverengi orman toprağı, ılıman iklimlerde geniş yapraklı ormanlar altında oluşur."
+    ],
+    "tip": "Toprak tipi sorularında renk tek başına yeterli değildir; iklim ve ana kaya bilgisini birlikte değerlendir."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-005",
+   "subject": "cografya",
+   "topic": "cografya.toprak-su",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Gideğeni olmayan göllerde, akarsuların taşıdığı çözünmüş maddeler buharlaşma sonucu gölde birikir ve göl suyu zamanla tuzlu ya da sodalı hâle gelir. Fazla suyunu bir akarsu ya da kanal aracılığıyla dışarıya boşaltan göllerde ise bu birikim gerçekleşmez ve göl suyu tatlı kalır.",
+   "stem": "Bu bilgiler dikkate alındığında aşağıdaki göllerden hangisi tatlı su gölüdür?",
+   "options": {
+    "A": "Tuz Gölü",
+    "B": "Van Gölü",
+    "C": "Burdur Gölü",
+    "D": "Eğirdir Gölü",
+    "E": "Acıgöl"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Eğirdir Gölü fazla suyunu dışarıya boşaltan bir göldür; bu nedenle suyu tatlıdır.",
+    "steps": [
+     "Metne göre göl suyunun tatlı kalması için gölün bir gideğeninin bulunması gerekir.",
+     "Eğirdir Gölü, fazla suyunu güneye doğru Kovada yönüne boşaltır; çözünmüş maddeler birikmediği için tatlı su gölüdür.",
+     "Tuz Gölü, Burdur Gölü ve Acıgöl gideğeni olmayan göllerdir; buharlaşmanın yüksek olduğu bu göllerin suları tuzludur.",
+     "Van Gölü de gideğeni olmayan bir göldür; suyu sodalıdır."
+    ],
+    "tip": "Göl suyunun tuzluluğunu sorgularken önce gölün gideğeni olup olmadığını düşün."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-006",
+   "subject": "geometri",
+   "topic": "geometri.ucgenler",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "ABC üçgeninde m(∠ABC) = 90°'dir.\n\n|AB| = 12 cm ve |BC| = 16 cm'dir.\n\nD noktası [BC] kenarı üzerinde olup B ile C arasındadır.\n\n[AD], BAC açısının açıortayıdır.",
+   "stem": "Buna göre |AD| kaç cm'dir?",
+   "options": {
+    "A": "6√3",
+    "B": "8√2",
+    "C": "4√10",
+    "D": "6√5",
+    "E": "4√13"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Açıortay teoremiyle |BD| = 6 cm bulunur; ABD dik üçgeninde |AD| = √(12² + 6²) = 6√5 cm'dir.",
+    "steps": [
+     "ABC dik üçgeninde |AC| = √(12² + 16²) = √400 = 20 cm.",
+     "Açıortay teoremi: |BD| / |DC| = |AB| / |AC| = 12 / 20 = 3 / 5.",
+     "|BD| + |DC| = 16 olduğundan |BD| = 16 · 3/8 = 6 cm, |DC| = 10 cm.",
+     "ABD üçgeninde B açısı dik olduğundan |AD| = √(12² + 6²) = √180 = 6√5 cm.",
+     "D noktası orta nokta alınırsa |BD| = 8 olur ve 4√13 bulunur; Pisagor'da kareler çıkarılırsa √(144 − 36) = 6√3 bulunur. Bu iki değer hatalıdır."
+    ],
+    "tip": "Açıortay, karşı kenarı komşu kenarların oranında böler; oranı kurmadan önce hipotenüsü bulmayı unutma. Açıortayı kenarortay sanmak 4√13, Pisagor'da hipotenüs yerine dik kenar aramak 6√3 seçeneğine götürür."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-007",
+   "subject": "hukuk",
+   "topic": "hukuk.ticaret",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "hukuk"
+    }
+   ],
+   "stem": "6102 sayılı Türk Ticaret Kanunu'na göre tacir ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+   "options": {
+    "A": "Ticaret şirketleri, ancak fiilen ticari işletme işlettikleri sürece tacir sayılır.",
+    "B": "Kanuni bir yasak nedeniyle ticari işletme işletemeyen kişi, işletse de tacir sayılmaz.",
+    "C": "İşletme açtığını ilanla halka duyuran kişi, fiilen işletmeye başlamasa da tacir sayılır.",
+    "D": "Tacir olan borçlu, fahiş olduğu iddiasıyla ceza koşulunun indirilmesini isteyebilir.",
+    "E": "Esnaf işletmesini işleten kişi, tacir sayılır ve tacire ilişkin hükümlere tabi olur."
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Ticari işletme açtığını ilan araçlarıyla halka bildiren ya da işletmesini tescil ettirip ilan eden kişi, fiilen işletmeye başlamamış olsa bile tacir sayılır.",
+    "steps": [
+     "Kanun, ticari işletmesini açtığını ilan araçlarıyla halka bildiren veya tescil ettirerek ilan eden kişiyi, fiilen işletmeye başlamasa da tacir sayar; ilanla tacir olma yönündeki ifade doğrudur.",
+     "Ticaret şirketleri, şirket olmaları nedeniyle tacir sayılır; tacirliğin fiilen işletme işletme koşuluna bağlandığı ifade yanlıştır.",
+     "Kanuni bir engel ya da meslek düzenlemesi nedeniyle ticari işletme işletmesi yasaklanan kişi, işletme işletirse yine tacir sayılır; tacir sayılmayacağı yönündeki ifade yanlıştır.",
+     "Tacir sıfatını taşıyan borçlu, fahiş olduğu iddiasıyla ücretin ve ceza koşulunun indirilmesini isteyemez; indirim istenebileceği yönündeki ifade yanlıştır.",
+     "Esnaf işletmesi ticari işletme sayılmadığından esnaf tacir değildir; esnafın tacir olduğu yönündeki ifade de yanlıştır."
+    ],
+    "tip": "Tacirlik yalnız fiilî işletmeyle değil, ilanla da kazanılır; kanuni yasak ise tacir sıfatını engellemez, yalnızca yaptırımlara yol açar."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-008",
+   "subject": "hukuk",
+   "topic": "hukuk.borclar",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "hukuk"
+    }
+   ],
+   "stem": "6098 sayılı Türk Borçlar Kanunu'na göre sözleşme yapılırken verilen, sözleşmenin kurulduğunun kanıtı sayılan ve sözleşmede ya da yerel âdette aksi öngörülmedikçe esas alacaktan düşülen şey aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Ceza koşulu",
+    "B": "Cayma parası",
+    "C": "Kısmi ödeme",
+    "D": "İfa yerine edim",
+    "E": "Bağlanma parası"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Sözleşmenin yapıldığının kanıtı olan ve kural olarak esas alacaktan düşülen şey bağlanma parasıdır.",
+    "steps": [
+     "Kanuna göre sözleşme yapılırken verilen bağlanma parası, cayma parası değil, sözleşmenin yapıldığının kanıtıdır.",
+     "Sözleşmede veya yerel âdette aksi öngörülmedikçe bağlanma parası esas alacaktan düşülür.",
+     "Cayma parası, taraflara sözleşmeden cayma imkânı veren paradır; veren cayarsa verdiğini bırakır, alan cayarsa aldığının iki katını geri verir.",
+     "Ceza koşulu, borcun hiç ya da gereği gibi ifa edilmemesi hâlinde ödenmesi kararlaştırılan edimdir; sözleşmenin kurulduğunu kanıtlama işlevi yoktur.",
+     "Kısmi ödeme ve ifa yerine edim, var olan borcun ifasıyla ilgilidir; sözleşmenin kuruluşu sırasında verilen bir kanıt niteliği taşımaz."
+    ],
+    "tip": "Sözleşmenin kurulduğunu kanıtlayan para bağlanma parası, caymaya imkân tanıyan para ise cayma parasıdır; iki kavram sıkça karıştırılır."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-009",
+   "subject": "iktisat",
+   "topic": "iktisat.makro",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "iktisat"
+    }
+   ],
+   "items": [
+    "I. Hane halkının geleceğe ilişkin gelir beklentilerinin iyimserleşmesi",
+    "II. Merkez bankasının para arzını artırması",
+    "III. Ticaret ortağı ülkelerde gelirin artmasıyla ihracatın yükselmesi"
+   ],
+   "stem": "Diğer koşullar sabitken yukarıdakilerden hangileri toplam talep eğrisini sağa kaydırır?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "I ve II",
+    "C": "I ve III",
+    "D": "II ve III",
+    "E": "I, II ve III"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Üç gelişme de her fiyat düzeyinde toplam harcamayı artırır. Bu nedenle toplam talep eğrisi üç durumda da sağa kayar.",
+    "steps": [
+     "Toplam talep C + I + G + (X − M) toplamından oluşur. Fiyat düzeyi dışındaki bir etken bu bileşenlerden birini artırırsa eğri sağa kayar.",
+     "I: İyimser gelir beklentisi, hane halkının her fiyat düzeyinde daha çok tüketim yapmasına yol açar. C artar, eğri sağa kayar.",
+     "II: Para arzı artınca faiz düşer ve yatırım harcamaları artar. I yükselir, eğri sağa kayar.",
+     "III: Yurt dışında gelir artınca ihracat yükselir ve net ihracat artar. Eğri sağa kayar.",
+     "Üç öncül de toplam talebi artırdığı için doğru cevap I, II ve III'tür."
+    ],
+    "tip": "Fiyatlar genel düzeyindeki değişme, toplam talep eğrisi üzerinde harekete yol açar. Tüketim, yatırım, kamu harcaması ya da net ihracatı artıran fiyat dışı etkenler ise eğriyi sağa kaydırır."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-010",
+   "subject": "isletme",
+   "topic": "isletme.pazarlama",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "isletme"
+    }
+   ],
+   "stem": "Üst segment kol saati üreten A İşletmesi, ürünlerini her satış bölgesinde yalnızca bir perakendeciye satma hakkı vermekte ve bu perakendecinin rakip markaların saatlerini satmamasını şart koşmaktadır. Buna göre A İşletmesinin uyguladığı dağıtım stratejisi aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Yoğun dağıtım",
+    "B": "Seçici dağıtım",
+    "C": "Doğrudan dağıtım",
+    "D": "Özel dağıtım",
+    "E": "Çok kanallı dağıtım"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Her bölgede tek aracıya satış hakkı verilmesi ve aracının rakip markaları satmaması özel (münhasır) dağıtımın belirleyici özellikleridir.",
+    "steps": [
+     "Senaryodaki anahtar ifadeler: her bölgede yalnızca bir perakendeci, rakip markaların satılmaması şartı.",
+     "Özel dağıtımda üretici bir bölgede tek aracıyla çalışır; bu yöntem imaj ve fiyat denetimi istenen prestijli ürünlerde yaygındır.",
+     "Seçici dağıtımda bölgede birden fazla ama sınırlı sayıda aracı bulunur; tek aracı koşulu bu stratejiyi dışarıda bırakır.",
+     "Yoğun dağıtım, ürünün olabildiğince çok satış noktasında bulunmasını hedefler; senaryoyla çelişir.",
+     "Doğrudan dağıtımda aracı kullanılmaz, çok kanallı dağıtımda ise birden fazla kanal birlikte kullanılır; ikisi de senaryoya uymaz."
+    ],
+    "tip": "Aracı sayısı: yoğun = mümkün olduğunca çok, seçici = sınırlı sayıda, özel = bölge başına tek aracı."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-011",
+   "subject": "isletme",
+   "topic": "isletme.insan-kaynaklari",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "isletme"
+    }
+   ],
+   "stem": "A İşletmesinin montaj bölümünde yalnızca belirli parçaları takan çalışanlara, kendi iş programlarını hazırlama, çalışma yöntemlerini seçme ve ürettikleri parçaların kalite denetimini yapma yetki ve sorumluluğu verilmiştir. Buna göre işletmenin uyguladığı iş tasarımı yöntemi aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "İş genişletme",
+    "B": "İş rotasyonu",
+    "C": "İş basitleştirme",
+    "D": "İş zenginleştirme",
+    "E": "İş paylaşımı"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "İşe planlama, yöntem seçme ve denetim gibi üst kademeye ait yetki ve sorumlulukların eklenmesi iş zenginleştirmedir.",
+    "steps": [
+     "Çalışanlara eklenenler aynı düzeyde yeni görevler değil; planlama, karar verme ve denetim yetkisidir.",
+     "İşin dikey olarak derinleştirilmesi, yani özerklik ve sorumluluğun artırılması iş zenginleştirme olarak adlandırılır.",
+     "İş genişletme, işe aynı beceri düzeyinde ek görevler katmaktır (yatay genişleme); yetki ve sorumluluk artışı içermez.",
+     "İş rotasyonu, çalışanın belirli aralıklarla farklı işler arasında yer değiştirmesidir; senaryoda iş değişikliği yoktur.",
+     "İş basitleştirme işi daha küçük parçalara ayırır; iş paylaşımı ise tek bir tam zamanlı işin birden fazla kişi arasında bölünmesidir."
+    ],
+    "tip": "Genişletme = yatay, aynı düzeyde daha çok görev; zenginleştirme = dikey, daha çok yetki, özerklik ve sorumluluk."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-012",
+   "subject": "istatistik",
+   "topic": "istatistik.olasilik",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "istatistik"
+    }
+   ],
+   "stem": "X ~ B(n, p) binom dağılımına sahip bir rassal değişkendir. E(X) = 8 ve Var(X) = 4,8 olduğuna göre aşağıdaki ifadelerden hangisi __yanlıştır__?",
+   "options": {
+    "A": "Her denemede başarı olasılığı 0,4'tür.",
+    "B": "Deneme sayısı n = 20'dir.",
+    "C": "E(X²) değeri 68,8'dir.",
+    "D": "Var(2X + 3) değeri 19,2'dir.",
+    "E": "E(20 − X) değeri 8'dir."
+   },
+   "answer": "E",
+   "solution": {
+    "short": "q = 4,8/8 = 0,6 olduğundan p = 0,4 ve n = 20 bulunur; E(20 − X) = 20 − 8 = 12 olduğundan 8 değeri yanlıştır.",
+    "steps": [
+     "Binom dağılımında E(X) = np ve Var(X) = npq olduğundan q = Var(X)/E(X) = 4,8/8 = 0,6 bulunur.",
+     "Buna göre p = 1 − 0,6 = 0,4 olur; başarı olasılığına ilişkin ifade doğrudur.",
+     "n = E(X)/p = 8/0,4 = 20 olur; deneme sayısına ilişkin ifade doğrudur.",
+     "E(X²) = Var(X) + [E(X)]² = 4,8 + 64 = 68,8 olur; bu ifade doğrudur.",
+     "Var(2X + 3) = 2² · Var(X) = 4 · 4,8 = 19,2 olur; sabit eklemek varyansı değiştirmez, bu ifade doğrudur.",
+     "E(20 − X) = 20 − E(X) = 20 − 8 = 12 olur; 20 − X aslında B(20; 0,6) dağılımına uyan başarısızlık sayısıdır. Dolayısıyla E(20 − X) = 8 ifadesi yanlıştır."
+    ],
+    "tip": "Binom dağılımında Var/E oranı doğrudan q'yu verir. Doğrusal dönüşümde E(a + bX) = a + bE(X), Var(a + bX) = b²Var(X) kurallarını ayrı ayrı uygula."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-013",
+   "subject": "kamu-yonetimi",
+   "topic": "kamu-yonetimi.yonetim-bilimi",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "kamu-yonetimi"
+    }
+   ],
+   "stem": "Çalışanların işten doğası gereği kaçındığını ve sıkı denetim gerektirdiğini varsayan yönetim anlayışını X kuramı, işi doğal bir etkinlik ve kendini gerçekleştirme aracı olarak gören anlayışı ise Y kuramı olarak adlandıran düşünür aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Douglas McGregor",
+    "B": "Abraham Maslow",
+    "C": "Frederick Herzberg",
+    "D": "Rensis Likert",
+    "E": "Chris Argyris"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "X ve Y kuramlarını İşletmelerin İnsan Yönü adlı eserinde ortaya koyan düşünür Douglas McGregor'dır.",
+    "steps": [
+     "X kuramı, insanın tembel olduğunu, sorumluluktan kaçtığını ve zorlama ile denetim gerektirdiğini varsayar.",
+     "Y kuramı, insanın işi doğal bulduğunu, kendini yönetebildiğini ve sorumluluk üstlenmeye istekli olduğunu kabul eder.",
+     "Bu iki varsayım kümesini karşılaştıran düşünür Douglas McGregor'dır.",
+     "Maslow ihtiyaçlar hiyerarşisi, Herzberg çift etmen (hijyen-motivasyon) kuramı, Likert dört yönetim sistemi, Argyris ise olgunlaşmamışlık-olgunluk kuramıyla tanınır."
+    ],
+    "tip": "Neo-klasik ve davranışçı düşünürleri temel kavramlarıyla eşleştirin: McGregor = X-Y, Maslow = ihtiyaçlar hiyerarşisi, Herzberg = çift etmen, Likert = Sistem 1-4, Argyris = olgunluk."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-014",
+   "subject": "maliye",
+   "topic": "maliye.borclanma",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "maliye"
+    }
+   ],
+   "stem": "Bir ülkenin hükûmeti, faiz oranında herhangi bir değişiklik yapmadan, vadesi bir yıldan kısa olan hazine bonosu borçlarını alacaklılara on yıl vadeli devlet tahvili vererek uzun vadeli borca dönüştürmüştür. Bu borç yönetimi uygulaması aşağıdakilerden hangisiyle ifade edilir?",
+   "options": {
+    "A": "Borç konversiyonu",
+    "B": "Moratoryum",
+    "C": "Borç konsolidasyonu",
+    "D": "Borcun reddi",
+    "E": "Borç takası"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Kısa vadeli (dalgalı) borçların faiz değişmeden uzun vadeli (konsolide) borca dönüştürülmesi borç konsolidasyonudur.",
+    "steps": [
+     "Senaryoda değişen yalnız borcun vadesidir: kısa vadeli bono, uzun vadeli tahvile çevrilmiştir.",
+     "Kısa vadeli borçların uzun vadeli borçlara dönüştürülmesine borç konsolidasyonu denir.",
+     "Borç konversiyonu, yüksek faizli borcun yerine düşük faizli borç konulmasıdır; soruda faiz değişmemiştir.",
+     "Moratoryum, borç ödemelerinin kanunla belli bir süre ertelenmesidir; borcun reddi ise devletin borcu tek taraflı olarak ödemeyi reddetmesidir.",
+     "Borç takası, alacağın hisse senedi gibi başka bir değerle değiştirilmesidir; senaryoda böyle bir işlem yoktur."
+    ],
+    "tip": "Konsolidasyonda vade uzar, konversiyonda faiz düşer; hangi değişkenin değiştiğine bakarak iki kavramı ayırın."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-015",
+   "subject": "maliye",
+   "topic": "maliye.turk-vergi-sistemi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "maliye"
+    }
+   ],
+   "stem": "193 sayılı Gelir Vergisi Kanunu'na göre gerçek kişilerin elde ettiği aşağıdaki gelirlerden hangisinin gelir unsuruyla eşleştirilmesi __yanlıştır__?",
+   "options": {
+    "A": "Bir çiftçinin kendi tarlasında ürettiği buğdayı satmasından elde ettiği kazanç - Zirai kazanç",
+    "B": "Kendi bürosunda bağımsız çalışan bir mali müşavirin müşterilerinden aldığı ücret - Serbest meslek kazancı",
+    "C": "Bir kişinin ticari işletmesine dâhil olmayan dükkânını kiraya vermesinden aldığı kira - Gayrimenkul sermaye iradı",
+    "D": "Bir kişinin bankadaki vadeli mevduat hesabı için kendisine ödenen faiz - Diğer kazanç ve iratlar",
+    "E": "Ticari faaliyeti olmayan bir kişinin arızi olarak yaptığı ticari işlemden sağladığı kazanç - Diğer kazanç ve iratlar"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Mevduat faizi, diğer kazanç ve iratlar değil menkul sermaye iradıdır.",
+    "steps": [
+     "Kanuna göre gelirin yedi unsuru vardır: ticari kazanç, zirai kazanç, ücret, serbest meslek kazancı, gayrimenkul sermaye iradı, menkul sermaye iradı, diğer kazanç ve iratlar.",
+     "Tarımsal ürünün üretilip satılmasından doğan kazanç zirai kazançtır.",
+     "Bir işverene bağlı olmadan, kendi nam ve hesabına yapılan mesleki faaliyetten doğan kazanç serbest meslek kazancıdır.",
+     "İşletmeye dâhil olmayan taşınmazın kiraya verilmesinden alınan kira gayrimenkul sermaye iradıdır.",
+     "Arızi olarak yapılan ticari işlemlerden sağlanan kazanç, arızi kazanç olarak diğer kazanç ve iratlar kapsamındadır.",
+     "Mevduat faizi sermaye niteliğindeki paranın getirisidir ve menkul sermaye iradı sayılır; bu eşleştirme yanlıştır."
+    ],
+    "tip": "Diğer kazanç ve iratlar yalnızca değer artışı kazançları ile arızi kazançlardan oluşur; faiz ve kâr payı gibi paranın getirileri menkul sermaye iradıdır."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-016",
+   "subject": "matematik",
+   "topic": "matematik.basit-esitsizlik",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "x ve y gerçel sayıları için\n\n−3 < x < 5\n2 < y < 4\n\nolduğuna göre 2x − 3y ifadesinin alabileceği kaç farklı tam sayı değeri vardır?",
+   "options": {
+    "A": "9",
+    "B": "21",
+    "C": "22",
+    "D": "23",
+    "E": "24"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "2x − 3y ifadesi −18 ile 4 arasında değer alır, uç noktalar dahil değildir. Bu aralıkta 21 tam sayı vardır.",
+    "steps": [
+     "−3 < x < 5 eşitsizliği 2 ile çarpılır: −6 < 2x < 10.",
+     "2 < y < 4 eşitsizliği −3 ile çarpılır ve yön değişir: −12 < −3y < −6.",
+     "Aynı yönlü eşitsizlikler taraf tarafa toplanır: −18 < 2x − 3y < 4.",
+     "Bu aralıktaki tam sayılar −17, −16, ..., 3'tür. Sayıları 3 − (−17) + 1 = 21 eder.",
+     "Sınırlar doğrudan çıkarılırsa (−6 − 6 ve 10 − 12) yanlış aralık bulunur ve 9 sonucuna varılır. Uç noktalar dahil edilirse 22 ya da 23 bulunur."
+    ],
+    "tip": "Eşitsizlikler hiçbir zaman taraf tarafa çıkarılmaz. Önce çıkarılacak eşitsizliği negatif sayıyla çarp ve yönünü çevir, sonra topla."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-017",
+   "subject": "matematik",
+   "topic": "matematik.moduler-aritmetik",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "a ve b pozitif tam sayılar olmak üzere\n\na ≡ 5 (mod 6)\nb ≡ 4 (mod 6)\n\nolduğuna göre a · b + a sayısının 6 ile bölümünden kalan kaçtır?",
+   "options": {
+    "A": "0",
+    "B": "1",
+    "C": "2",
+    "D": "3",
+    "E": "4"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Kalanlar yerine yazıldığında a · b + a ≡ 5 · 4 + 5 = 25 ≡ 1 (mod 6) bulunur; istenen kalan 1'dir.",
+    "steps": [
+     "Denkliklerde toplama ve çarpma yapılırken sayıların yerine 6 ile bölümlerinden kalanlar yazılabilir.",
+     "a · b ≡ 5 · 4 = 20 ≡ 2 (mod 6) olur.",
+     "a · b + a ≡ 2 + 5 = 7 ≡ 1 (mod 6) olur.",
+     "Buna göre kalan 1'dir. 2 değeri yalnızca a · b çarpımının kalanıdır, +a terimini unutan çözüm bunu bulur."
+    ],
+    "tip": "Modüler aritmetikte sayıların kendisini bulmaya uğraşma; kalanlarla işlem yap ve sonucu her adımda modülden küçük bir sayıya indir."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-018",
+   "subject": "matematik",
+   "topic": "matematik.uslu-koklu",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "x ve y gerçel sayıları için\n\n4ˣ = 27\n3ʸ = 8\n\nolduğuna göre x · y çarpımı kaçtır?",
+   "options": {
+    "A": "9/2",
+    "B": "6",
+    "C": "8",
+    "D": "9",
+    "E": "18"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "3ʸ = 2³ olduğundan 2 = 3^(y/3) yazılır. 4ˣ = 2²ˣ = 3^(2xy/3) = 3³ olduğundan x · y = 9/2 bulunur.",
+    "steps": [
+     "3ʸ = 8 = 2³ eşitliğinin iki tarafının 1/3. kuvveti alınır: 2 = 3^(y/3).",
+     "4ˣ = (2²)ˣ = 2²ˣ olarak yazılır.",
+     "2 yerine 3^(y/3) konur: 2²ˣ = 3^(2xy/3).",
+     "Bu değer 27 = 3³ olduğundan 2xy/3 = 3 ve x · y = 9/2 bulunur.",
+     "4 sayısı 2² yerine 2 gibi alınırsa 2ˣ = 27 kabul edilir ve 9 sonucuna ulaşılır. Bu, en sık yapılan hatadır."
+    ],
+    "tip": "Farklı tabanları aynı tabana indirirken 4 = 2² gibi tabanın kendisindeki kuvveti atlama. İnce nokta üssün 2 katına çıkmasıdır."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-019",
+   "subject": "matematik",
+   "topic": "matematik.sayisal-mantik",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Pozitif tam sayılardan oluşan bir dizide ilk iki terimden sonra gelen her terim, kendinden önceki iki terimin toplamına eşittir.\n\nBu dizinin 3. terimi 11, 7. terimi 79 olduğuna göre 5. terimi kaçtır?",
+   "options": {
+    "A": "19",
+    "B": "24",
+    "C": "26",
+    "D": "27",
+    "E": "30"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "İlk iki terim 3 ve 8 bulunur. Dizi 3, 8, 11, 19, 30, 49, 79 olduğundan 5. terim 30'dur.",
+    "steps": [
+     "1. terim a, 2. terim b olsun. Terimler sırasıyla a, b, a + b, a + 2b, 2a + 3b, 3a + 5b, 5a + 8b olur.",
+     "3. terim için a + b = 11, 7. terim için 5a + 8b = 79 yazılır.",
+     "a = 11 − b konursa 55 + 3b = 79 olur. Buradan b = 8 ve a = 3 bulunur.",
+     "5. terim 2a + 3b = 6 + 24 = 30'dur.",
+     "Sağlama: 3, 8, 11, 19, 30, 49, 79. 19 sayısı 4. terimdir, yani sorulan terim değildir."
+    ],
+    "tip": "Bu tür dizilerde her terimi ilk iki terim cinsinden yaz. Katsayılar da aynı kuralla ilerler: 1, 1, 2, 3, 5, 8."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-020",
+   "subject": "matematik",
+   "topic": "matematik.ebob-ekok",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "items": [
+    "I. a · b = 432",
+    "II. a + b = 42",
+    "III. a ve b sayılarının her ikisi de 4 ile tam bölünür."
+   ],
+   "stem": "a ve b pozitif tam sayıları için EBOB(a, b) = 6 ve EKOK(a, b) = 72'dir.\n\nBuna göre aşağıdaki ifadelerden hangileri __kesinlikle__ doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve III",
+    "D": "II ve III",
+    "E": "I, II ve III"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "a · b = EBOB · EKOK = 432 her durumda doğrudur. (6, 72) çifti ise II ve III'ü bozar.",
+    "steps": [
+     "a = 6m, b = 6n yazılır. Burada m ile n aralarında asaldır ve 6mn = 72 olduğundan mn = 12'dir.",
+     "Aralarında asal (m, n) çiftleri (1, 12), (3, 4), (4, 3) ve (12, 1)'dir. Sırasız (a, b) çiftleri bu yüzden (6, 72) ve (18, 24) olur.",
+     "I: a · b = EBOB · EKOK = 6 · 72 = 432 olduğundan her zaman doğrudur.",
+     "II: (18, 24) çiftinde toplam 42'dir, fakat (6, 72) çiftinde 78'dir. Bu yüzden kesin değildir.",
+     "III: (6, 72) çiftinde 6 sayısı, (18, 24) çiftinde 18 sayısı 4 ile bölünmez. Bu yüzden yanlıştır."
+    ],
+    "tip": "EBOB ve EKOK verildiğinde sayıları EBOB · m ve EBOB · n biçiminde yaz, aralarında asal tüm (m, n) çiftlerini dene. Tek bir örneğe bakıp karar verme."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-021",
+   "subject": "muhasebe",
+   "topic": "muhasebe.genel-muhasebe",
+   "difficulty": 3,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "muhasebe"
+    }
+   ],
+   "stem": "Bir işletmenin Alıcılar hesabının dönem başı borç bakiyesi 70.000 TL'dir. Dönem içinde şu işlemler yapılmıştır: 400.000 TL + KDV tutarında veresiye ticari mal satılmış; bu satıştan 60.000 TL + KDV tutarındaki mal iade alınmış; alıcılara fatura sonrası 50.000 TL + KDV satış iskontosu yapılmış ve KDV düzeltmesi yapılmıştır; alıcılardan 210.000 TL banka hesabına tahsil edilmiş ve 90.000 TL için alıcılardan bono alınmıştır. Tüm işlemlerde KDV oranının %20 olduğu varsayıldığına göre dönem sonunda Alıcılar hesabının bakiyesi kaç TL'dir?",
+   "options": {
+    "A": "60.000",
+    "B": "118.000",
+    "C": "140.000",
+    "D": "178.000",
+    "E": "208.000"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Alıcılar bakiyesi = 70.000 + 480.000 − 72.000 − 60.000 − 210.000 − 90.000 = 118.000 TL.",
+    "steps": [
+     "Veresiye satış Alıcılar hesabını KDV dâhil tutarla borçlandırır: 400.000 × 1,20 = 480.000 TL.",
+     "Satış iadesi Alıcılar hesabını KDV dâhil tutarla alacaklandırır: 60.000 × 1,20 = 72.000 TL.",
+     "KDV düzeltmeli satış iskontosu da Alıcılar hesabını KDV dâhil tutarla alacaklandırır: 50.000 × 1,20 = 60.000 TL.",
+     "Bankaya yapılan 210.000 TL tahsilat ve alınan 90.000 TL'lik bono Alıcılar hesabını alacaklandırır; bono Alacak Senetleri hesabına aktarılır.",
+     "Bakiye = 70.000 + 480.000 − 72.000 − 60.000 − 210.000 − 90.000 = 118.000 TL (borç).",
+     "KDV hiç dikkate alınmazsa 60.000 TL; iade ve iskonto KDV'siz düşülürse 140.000 TL; iskonto unutulursa 178.000 TL; bono ile kapanan alacak düşülmezse 208.000 TL bulunur."
+    ],
+    "tip": "Alıcılar hesabı müşteriden alınacak toplam tutarı izler; satış, iade ve KDV düzeltmeli iskonto bu hesaba hep KDV dâhil tutarla yazılır."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-022",
+   "subject": "muhasebe",
+   "topic": "muhasebe.genel-muhasebe",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "muhasebe"
+    }
+   ],
+   "passage": "Sürekli envanter yöntemini uygulayan Yalçın Ticaret, 60.000 TL + KDV tutarında ticari mal almıştır. KDV oranı %20 olarak varsayılmıştır. Fatura toplamının 22.000 TL'si nakit ödenmiş, 30.000 TL'si için satıcıya bono verilmiş, kalan tutar ise veresiye bırakılmıştır. İşlem için tek bir yevmiye kaydı yapılmıştır.",
+   "stem": "Buna göre yapılan kayıtta aşağıdaki hesaplardan hangisinin kullanımı doğrudur?",
+   "options": {
+    "A": "Ticari Mallar hesabı 72.000 TL borçlandırılır.",
+    "B": "Hesaplanan KDV hesabı 12.000 TL borçlandırılır.",
+    "C": "Satıcılar hesabı 50.000 TL alacaklandırılır.",
+    "D": "Borç Senetleri hesabı 30.000 TL alacaklandırılır.",
+    "E": "Alacak Senetleri hesabı 30.000 TL alacaklandırılır."
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Satıcıya verilen bono işletmenin senetli borcudur; Borç Senetleri hesabı 30.000 TL alacaklandırılır.",
+    "steps": [
+     "Fatura toplamı = 60.000 + 12.000 = 72.000 TL.",
+     "Ticari Mallar KDV hariç 60.000 TL, İndirilecek KDV 12.000 TL borçlandırılır; 72.000 TL ve Hesaplanan KDV kullanımı yanlıştır.",
+     "Kasa 22.000 TL, Borç Senetleri 30.000 TL alacaklandırılır.",
+     "Veresiye kalan tutar = 72.000 − 22.000 − 30.000 = 20.000 TL; Satıcılar 20.000 TL alacaklandırılır. 50.000 TL, bono tutarı düşülmeden bulunur.",
+     "Verilen bono işletmenin borcudur; Alacak Senetleri hesabı yalnız müşterilerden alınan senetlerde kullanılır.",
+     "Kayıt dengesi: 60.000 + 12.000 = 22.000 + 30.000 + 20.000 = 72.000 TL."
+    ],
+    "tip": "Alışta ödenen KDV İndirilecek KDV hesabına yazılır. İşletmenin verdiği senet Borç Senetleri, aldığı senet Alacak Senetleri hesabında izlenir."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-023",
+   "subject": "oabt-imam-hatip",
+   "topic": "oabt-imam-hatip.hadis",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "oabt",
+     "level": "lisans",
+     "area": "oabt-imam-hatip"
+    }
+   ],
+   "passage": "Bir hadis araştırmacısı, bir sünen kitabında yer alan rivayetin senedini incelemektedir. Musanniften başlayarak ravilerin her birinin kendinden öncekiyle görüştüğü ve ondan hadisi işittiği tespit edilmiştir. Ancak zincirin son halkasındaki ravinin, Hz. Peygamber'i görmemiş bir tabiî olduğu ve aradaki sahabiyi anmadan doğrudan \"Resûlullah şöyle buyurdu\" dediği görülmüştür. Araştırmacı, bu tür rivayetlerin Hanefi ve Maliki âlimlerinin çoğunluğunca delil kabul edildiğini, Şafii'nin ise bunları ancak belirli şartlarla kabul ettiğini not etmiştir.",
+   "stem": "Buna göre araştırmacının incelediği rivayet, senetteki kopukluk bakımından aşağıdaki hadis türlerinden hangisine örnektir?",
+   "options": {
+    "A": "Munkatı",
+    "B": "Mürsel",
+    "C": "Mu'dal",
+    "D": "Muallak",
+    "E": "Müdelles"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Tabiînin aradaki sahabiyi anmadan hadisi doğrudan Hz. Peygamber'e nispet ettiği rivayete mürsel denir; metindeki durum mürsel hadise örnektir.",
+    "steps": [
+     "Senedin başı ve orta halkaları kesintisizdir; kopukluk yalnız tabiî ile Hz. Peygamber arasındadır ve bu arada sahabi düşmüştür.",
+     "Bu tanım mürsel hadisin tanımıdır; Hanefi ve Maliki âlimlerinin çoğunluğunun onu delil sayması, Şafii'nin şartlı kabulü de bu türle ilgili bilinen görüşlerdir.",
+     "Munkatı, sahabiden önceki halkalarda bir ravinin düşmesidir; metinde ara halkalar kesintisizdir.",
+     "Mu'dal, art arda iki ya da daha çok ravinin düşmesidir; metinde yalnız bir halka eksiktir.",
+     "Muallak, kopukluğun musannif tarafında, yani senedin başında olmasıdır; burada senedin başı tamdır.",
+     "Müdelles, ravinin işitmediği birinden işitmiş gibi rivayet etmesidir (tedlis); metinde her ravinin hocasından işittiği tespit edilmiştir."
+    ],
+    "tip": "Kopukluğun yerine bakın: başta ise muallak, sahabi halkasında ise mürsel, arada tek ravi ise munkatı, art arda iki ve daha çok ravi ise mu'dal."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-024",
+   "subject": "ogrenme",
+   "topic": "ogrenme.motivasyon",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "eb",
+     "level": "lisans",
+     "area": "egitim-bilimleri"
+    }
+   ],
+   "stem": "Yedinci sınıf öğrencisi Elif, hafta sonları evinin yakınındaki parkta kuşları gözlemlemekte ve gördüğü türleri bir deftere not etmektedir. Bu çalışma herhangi bir derste not konusu değildir, ailesi ve öğretmenleri de durumdan habersizdir. Elif bu işi yalnızca keyif aldığı için yaptığını ve yeni bir tür tanıdıkça merakının arttığını söylemektedir. Elif'in bu davranışı aşağıdaki kavramlardan hangisiyle en iyi açıklanabilir?",
+   "options": {
+    "A": "Dışsal güdülenme",
+    "B": "Öğrenilmiş çaresizlik",
+    "C": "İçsel güdülenme",
+    "D": "Dış denetim odağı",
+    "E": "Olumsuz pekiştirme"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Elif bu davranışı not, ödül ya da onay gibi dış bir sonuç için değil, etkinliğin kendisinden aldığı keyif ve merak nedeniyle sürdürmektedir. Bu durum içsel güdülenmedir.",
+    "steps": [
+     "Senaryoda not, ödül, övgü ya da ceza gibi dış bir sonuç yoktur; çevresindekiler durumdan habersizdir.",
+     "Davranışın kaynağı etkinlikten alınan keyif ve merakın kendisidir; bu durum içsel güdülenmeyi tanımlar.",
+     "Dışsal güdülenme, davranışın not ya da ödül gibi dış bir sonuç için yapılmasıdır; senaryoda böyle bir sonuç yoktur.",
+     "Öğrenilmiş çaresizlik, çabanın sonucu değiştirmeyeceği inancıyla girişimden vazgeçmektir; Elif ise etkinliği isteyerek sürdürmektedir.",
+     "Dış denetim odağı, başarı ve başarısızlığı dış etkenlere bağlamaktır; olumsuz pekiştirme ise hoş olmayan bir uyarıcının ortadan kalkmasıyla davranışın artmasıdır. İkisi de senaryoya uymaz."
+    ],
+    "tip": "Davranışı sürdüren şey etkinliğin kendisinden alınan zevkse içsel güdülenme, etkinliğin dışındaki bir sonuçsa dışsal güdülenme söz konusudur."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-025",
+   "subject": "tarih",
+   "topic": "tarih.kurtulus-savasi-hazirlik",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "stem": "23 Temmuz – 7 Ağustos 1919 tarihleri arasında toplanan Erzurum Kongresi ile ilgili aşağıdakilerden hangisi __yanlıştır__?",
+   "options": {
+    "A": "Toplanış biçimi bakımından bölgesel, aldığı kararlar bakımından ulusal nitelik taşımıştır.",
+    "B": "Vatanın millî sınırlar içinde bir bütün olduğu ve parçalanamayacağı kararı alınmıştır.",
+    "C": "Yurttaki bütün direniş cemiyetleri tek bir cemiyet çatısı altında birleştirilmiştir.",
+    "D": "Kongre başkanlığına, askerlikten ayrılmış olan Mustafa Kemal Paşa seçilmiştir.",
+    "E": "Millî Mücadele'yi yönetmek üzere Temsil Heyeti adıyla bir kurul oluşturulmuştur."
+   },
+   "answer": "C",
+   "solution": {
+    "short": "Direniş cemiyetlerinin Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adıyla birleştirilmesi Erzurum'da değil, Sivas Kongresi'nde gerçekleşmiştir.",
+    "steps": [
+     "Erzurum Kongresi yalnızca doğu illerinin delegeleriyle toplandığı için bölgesel, kararları tüm yurdu ilgilendirdiği için ulusal niteliktedir; bu ifade doğrudur.",
+     "Kongrede vatanın millî sınırlar içinde bir bütün olduğu ve bölünemeyeceği kararı alınmıştır; bu ifade doğrudur.",
+     "Mustafa Kemal Paşa, askerlikten istifa ettikten sonra kongre başkanlığına seçilmiştir; bu ifade doğrudur.",
+     "Erzurum Kongresi'nde Temsil Heyeti oluşturulmuştur; bu ifade doğrudur.",
+     "Bütün direniş cemiyetlerinin Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adıyla birleştirilmesi 4–11 Eylül 1919'daki Sivas Kongresi'nde kararlaştırılmıştır; dolayısıyla tek cemiyet çatısı altında birleştirmeyi Erzurum'a bağlayan ifade yanlıştır."
+    ],
+    "tip": "Erzurum = Temsil Heyeti'nin kuruluşu ve bütünlük kararı; Sivas = cemiyetlerin birleştirilmesi ve Temsil Heyeti'nin tüm yurdu temsil etmesi."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-026",
+   "subject": "tarih",
+   "topic": "tarih.osmanli-kultur-medeniyet",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Osmanlı Devleti'nde kişiler, sahip oldukları bir mülkün gelirini toplumun yararına sürekli olarak kullanılmak üzere vakfedebiliyordu. Bu yolla kurulan vakıflar, devlet ile toplum arasında önemli bir işlev üstleniyordu.",
+   "items": [
+    "I. Vakıflar eğitim, sağlık ve sosyal yardım hizmetlerinin yürütülmesine katkı sağlamıştır.",
+    "II. Vakıf gelirleri devlet hazinesine aktarılarak ordunun giderlerine harcanmıştır.",
+    "III. Vakıf kurma hakkı padişah ve hanedan üyeleriyle sınırlandırılmıştır."
+   ],
+   "stem": "Osmanlı Devleti'ndeki vakıf sistemiyle ilgili yukarıdakilerden hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "II ve III",
+    "E": "I, II ve III"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Vakıflar medrese, darüşşifa, imaret gibi kurumlarla kamu hizmeti görmüştür; gelirleri hazineye aktarılmamış, vakıf kurmak da hanedana özgü olmamıştır.",
+    "steps": [
+     "I. öncül: Medrese, darüşşifa, imaret, çeşme ve köprü gibi hizmetler büyük ölçüde vakıflar aracılığıyla yürütülmüştür. Doğru.",
+     "II. öncül: Vakıf gelirleri vakfiyede belirtilen amaçlara harcanmış, devlet hazinesine aktarılıp ordu giderlerine kullanılmamıştır. Yanlış.",
+     "III. öncül: Padişah ve hanedan üyelerinin yanı sıra devlet adamları ve varlıklı halk da vakıf kurabilmiştir. Yanlış.",
+     "Yalnızca I. öncül doğru olduğundan cevap yalnız I'dir."
+    ],
+    "tip": "Vakıf = özel mülkün gelirinin kalıcı olarak kamu yararına ayrılması; devlet bütçesinin değil, toplumun hizmetidir."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-027",
+   "subject": "tarih",
+   "topic": "tarih.islamiyet-oncesi-turk",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "VIII. yüzyılda dikilen Kül Tigin, Bilge Kağan ve Tonyukuk yazıtları, Türk tarihinin en önemli yazılı kaynakları arasında yer alır.",
+   "items": [
+    "I. Göktürk alfabesiyle yazılmıştır.",
+    "II. Uygur Kağanlığı döneminde diktirilmiştir.",
+    "III. Türklerin İslamiyet'i kabulünden sonra dikilmiştir."
+   ],
+   "stem": "Bu yazıtlarla ilgili yukarıdakilerden hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "Yalnız III",
+    "D": "I ve II",
+    "E": "I ve III"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Orhun Kitabeleri olarak bilinen bu yazıtlar, İkinci Göktürk Devleti döneminde Göktürk alfabesiyle yazılmıştır.",
+    "steps": [
+     "I. öncül: Kül Tigin, Bilge Kağan ve Tonyukuk yazıtları Göktürk (Köktürk) alfabesiyle yazılmıştır. Doğru.",
+     "II. öncül: Bu yazıtlar Uygurlar tarafından değil, İkinci Göktürk Devleti döneminde diktirilmiştir. Yanlış.",
+     "III. öncül: Yazıtlar İslamiyet öncesi döneme aittir; Türklerin İslamiyet'i kabulünden önce dikilmiştir. Yanlış.",
+     "Yalnızca I. öncül doğru olduğundan cevap yalnız I'dir."
+    ],
+    "tip": "Orhun Kitabeleri = Göktürkler + Göktürk alfabesi + İslamiyet öncesi; Uygurlarla karıştırma."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-028",
+   "subject": "tarih",
+   "topic": "tarih.osmanli-siyasi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Osmanlı Devleti, Kanuni Sultan Süleyman döneminde hem karada hem de denizde önemli başarılar kazanarak sınırlarını genişletmiştir.",
+   "items": [
+    "I. Mohaç Meydan Muharebesi",
+    "II. Çaldıran Savaşı",
+    "III. Preveze Deniz Savaşı"
+   ],
+   "stem": "Yukarıdakilerden hangileri Kanuni Sultan Süleyman dönemine ait gelişmeler __değildir__?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "Yalnız III",
+    "D": "I ve II",
+    "E": "II ve III"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Mohaç (1526) ve Preveze (1538) Kanuni döneminde; Çaldıran Savaşı (1514) ise Yavuz Sultan Selim döneminde yapılmıştır.",
+    "steps": [
+     "I. öncül: Mohaç Meydan Muharebesi 1526'da Macarlara karşı Kanuni Sultan Süleyman döneminde kazanılmıştır; Kanuni dönemine aittir.",
+     "II. öncül: Çaldıran Savaşı 1514'te Safevilere karşı Yavuz Sultan Selim döneminde yapılmıştır; Kanuni dönemine ait değildir.",
+     "III. öncül: Preveze Deniz Savaşı 1538'de Barbaros Hayrettin Paşa komutasında Kanuni döneminde kazanılmıştır; Kanuni dönemine aittir.",
+     "Kanuni dönemine ait olmayan tek gelişme Çaldıran Savaşı olduğundan cevap yalnız II'dir."
+    ],
+    "tip": "Safevilerle ilk büyük savaş Çaldıran (Yavuz); Kanuni döneminde karada Mohaç, denizde Preveze öne çıkar."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-029",
+   "subject": "tarih",
+   "topic": "tarih.cagdas-turk-dunya",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "1962'de Sovyetler Birliği'nin Küba'ya nükleer füze yerleştirmesi, ABD ile SSCB'yi savaşın eşiğine getirmiştir. Bunalım, iki süper gücün karşılıklı ödünler vermesiyle çözüme kavuşturulmuştur.",
+   "stem": "Bu bunalımın çözümü sürecinde Türkiye'yi doğrudan ilgilendiren gelişme aşağıdakilerden hangisidir?",
+   "options": {
+    "A": "Türkiye'nin Marshall Planı kapsamında yardım alması",
+    "B": "Bağdat Paktı'nın kurularak Türkiye'nin bu pakta katılması",
+    "C": "Türkiye'nin Yunanistan ve Yugoslavya ile Balkan Paktı'nı imzalaması",
+    "D": "Johnson Mektubu ile Türkiye'nin Kıbrıs'a müdahalesinin engellenmesi",
+    "E": "Türkiye'de konuşlandırılmış olan Jüpiter füzelerinin geri çekilmesi"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Küba Bunalımı, SSCB'nin Küba'dan füzelerini çekmesine karşılık ABD'nin Türkiye'deki Jüpiter füzelerini sökmesiyle çözülmüştür.",
+    "steps": [
+     "Parçada 1962 Küba Füze Bunalımı ve bu bunalımın karşılıklı ödünlerle çözülmesi anlatılmaktadır.",
+     "Uzlaşmaya göre SSCB Küba'daki füzelerini çekmiş, ABD de Türkiye'deki Jüpiter füzelerini geri çekmeyi kabul etmiştir.",
+     "Marshall Planı yardımı 1948'de başlamış, Balkan Paktı 1953–1954'te, Bağdat Paktı 1955'te kurulmuştur; hepsi bunalımdan öncedir.",
+     "Johnson Mektubu 1964'te Kıbrıs sorunu nedeniyle gönderilmiştir; Küba Bunalımı'nın çözümüyle ilgili değildir.",
+     "Dolayısıyla Türkiye'yi doğrudan ilgilendiren gelişme Jüpiter füzelerinin geri çekilmesidir."
+    ],
+    "tip": "Küba Bunalımı (1962) → Jüpiter füzeleri → Türkiye'de ABD ile ilişkileri sorgulama süreci; ardından 1964 Johnson Mektubu gelir."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-030",
+   "subject": "tarih",
+   "topic": "tarih.islamiyet-oncesi-turk",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Göktürkler, Orta Asya'da kurdukları devletle İslamiyet öncesi Türk tarihinin en önemli siyasi yapılarından birini oluşturmuştur.",
+   "items": [
+    "I. Türk adını devletin resmî adı olarak kullanan ilk Türk devletidir.",
+    "II. Mani dinini kabul ederek yerleşik yaşama geçmişlerdir.",
+    "III. Kendilerine ait bir alfabeyle yazılmış belgeler bırakmışlardır."
+   ],
+   "stem": "Yukarıdaki bilgilerden hangileri Göktürkler için __söylenemez__?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "Yalnız III",
+    "D": "I ve II",
+    "E": "II ve III"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Mani dinini kabul edip yerleşik yaşama geçen Türk devleti Uygurlardır; bu bilgi Göktürkler için söylenemez. Diğer iki bilgi Göktürklere aittir.",
+    "steps": [
+     "I. öncül: Türk adı, ilk kez Göktürklerde devletin resmî adı olarak kullanılmıştır. Göktürkler için söylenebilir.",
+     "II. öncül: Mani dinini kabul ederek yerleşik yaşama geçen topluluk Uygurlardır, Göktürkler değildir. Göktürkler için söylenemez.",
+     "III. öncül: Göktürkler, kendi alfabeleriyle yazılmış Orhun Yazıtları'nı bırakmıştır. Göktürkler için söylenebilir.",
+     "Göktürkler için söylenemeyen bilgi yalnızca II. öncüldür; I'i içeren seçenekler de III'ü içeren seçenekler de elenir."
+    ],
+    "tip": "Göktürk = Türk adının devlet adı olarak kullanılması ve Orhun Yazıtları; Uygur = Mani dini ve yerleşik yaşam. Olumsuz öncüllü sorularda yanlış bilgiyi bulup yalnızca onu içeren seçeneği işaretle."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-031",
+   "subject": "turkce",
+   "topic": "turkce.ses-bilgisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Kış akşamlarında sobanın yanına oturan büyükbabam, soğuktan kızaran __burnunu__ (I) ovuşturarak eski __kitabını__ (II) açardı. Biz torunlar, onun masal anlatmasını sabırsızlıkla __bekliyorduk__ (III). Gençliğinde kasabanın tek __kitapçısı__ (IV) olan büyükbabam, herkese __hakkını__ (V) vermeyi bilen biriydi.",
+   "stem": "Bu parçada numaralanmış sözcüklerin hangisinde ünlü düşmesi vardır?",
+   "options": {
+    "A": "I",
+    "B": "II",
+    "C": "III",
+    "D": "IV",
+    "E": "V"
+   },
+   "answer": "A",
+   "solution": {
+    "short": "'Burun' sözcüğü ünlüyle başlayan ek alınca ikinci hecesindeki 'u' ünlüsünü yitirerek 'burnunu' biçimine girmiştir.",
+    "steps": [
+     "I: burun + u + n + u → burnunu; ikinci hecedeki dar ünlü düşmüştür, bu ünlü düşmesidir.",
+     "II: kitap + ı + n + ı → kitabını; 'p' ünsüzü 'b'ye dönüşmüştür, bu ünsüz yumuşamasıdır.",
+     "III: bekle + yor + du + k → bekliyorduk; 'e' ünlüsü 'i'ye dönüşmüştür, bu ünlü daralmasıdır.",
+     "IV: kitap + cı → kitapçı; sert ünsüzden sonra 'c' sesi 'ç'ye dönüşmüştür, bu ünsüz benzeşmesidir.",
+     "V: hak + ı → hakkı; sözcüğe bir 'k' ünsüzü eklenmiştir, bu ünsüz türemesidir."
+    ],
+    "tip": "Ünlü düşmesini bulmak için sözcüğü köküne ayır; ünlüyle başlayan ek aldığında kökün ikinci hecesindeki dar ünlünün kaybolup kaybolmadığına bak (ağız → ağzı, oğul → oğlu)."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-032",
+   "subject": "turkce",
+   "topic": "turkce.cumle-turleri",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Aşağıdaki cümlelerin hangisi yükleminin yerine göre devrik cümle __değildir__?",
+   "options": {
+    "A": "Akşam olunca köyün bütün ışıkları birer birer yandı.",
+    "B": "Yıllar sonra çıkageldi kapımıza eski komşumuz.",
+    "C": "Pencereyi açınca içeri doldu taze bahar kokusu.",
+    "D": "Sabahın ilk saatlerinde balıkçılar ağlarını topladı denizden.",
+    "E": "Hiç unutmadım o yaz günü bana verdiğin sözü."
+   },
+   "answer": "A",
+   "solution": {
+    "short": "Yüklemi cümlenin sonunda bulunan tek cümle 'Akşam olunca köyün bütün ışıkları birer birer yandı.' cümlesidir; bu cümle kurallıdır.",
+    "steps": [
+     "Devrik cümlede yüklem sonda değildir; kurallı cümlede yüklem sondadır.",
+     "'yandı' yüklemi cümlenin sonundadır; bu cümle kurallıdır, devrik değildir.",
+     "'çıkageldi' yükleminden sonra 'kapımıza eski komşumuz' gelir; cümle devriktir.",
+     "'doldu' yükleminden sonra 'taze bahar kokusu' gelir; cümle devriktir.",
+     "'topladı' yükleminden sonra 'denizden' gelir; 'unutmadım' yükleminden sonra da 'o yaz günü bana verdiğin sözü' gelir; bu iki cümle de devriktir."
+    ],
+    "tip": "Önce yüklemi bul; yüklemden sonra başka bir öge geliyorsa cümle devriktir."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-033",
+   "subject": "turkce",
+   "topic": "turkce.sozcuk-turleri",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Köyün yaşlıları, akşamları kahvenin önündeki uzun bankta oturur, geçmişi anlatırdı. Çocuklar da onları dikkatle dinlerdi. Bu sohbetler bazen gece yarısına kadar sürerdi.",
+   "items": [
+    "I. \"uzun\" sözcüğü sıfat olarak kullanılmıştır.",
+    "II. \"onları\" sözcüğü zamirdir.",
+    "III. \"dikkatle\" sözcüğü sıfat olarak kullanılmıştır."
+   ],
+   "stem": "Bu parçadaki sözcüklerle ilgili yargılardan hangileri doğrudur?",
+   "options": {
+    "A": "Yalnız I",
+    "B": "Yalnız II",
+    "C": "I ve II",
+    "D": "I ve III",
+    "E": "II ve III"
+   },
+   "answer": "C",
+   "solution": {
+    "short": "'uzun' sözcüğü 'bank' adını nitelediği için sıfat, 'onları' sözcüğü 'yaşlılar'ın yerini tuttuğu için zamirdir; 'dikkatle' ise zarftır.",
+    "steps": [
+     "I: 'uzun bankta' söz grubunda 'uzun' sözcüğü 'bank' adını niteler; bu sözcük niteleme sıfatıdır, yargı doğrudur.",
+     "II: 'onları' sözcüğü önceki cümlede geçen 'yaşlılar'ın yerine kullanılmıştır; kişi zamiridir, yargı doğrudur.",
+     "III: 'dikkatle' sözcüğü 'dinlerdi' eylemini durum yönünden belirtir ('nasıl dinlerdi?'); zarftır, sıfat değildir. Yargı yanlıştır.",
+     "Doğru yargılar I ve II'dir."
+    ],
+    "tip": "Bir sözcüğün sıfat mı zarf mı olduğunu anlamak için neyi belirttiğine bak: adı niteliyorsa sıfat, eylemi belirtiyorsa zarftır."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-034",
+   "subject": "turkce",
+   "topic": "turkce.cumle-turleri",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Aşağıdaki cümlelerin hangisi yapısına göre sıralı cümle __değildir__?",
+   "options": {
+    "A": "Sabah erkenden kalktı, kahvaltısını yapıp işe gitti.",
+    "B": "Rüzgâr dindi; deniz yavaş yavaş duruldu.",
+    "C": "Kitabı aldım, birkaç sayfa okudum, rafa kaldırdım.",
+    "D": "Güneş batmadan yola çıkan yolcular, gece yarısı köye vardı.",
+    "E": "Kar durmadan yağıyordu, yollar kapanmak üzereydi."
+   },
+   "answer": "D",
+   "solution": {
+    "short": "'Güneş batmadan yola çıkan yolcular, gece yarısı köye vardı.' cümlesinde tek yüklem ('vardı') vardır; virgül özneyi ayırmak için kullanılmıştır, cümle sıralı değildir.",
+    "steps": [
+     "Sıralı cümle, virgül ya da noktalı virgülle birbirine bağlanan ve her biri kendi yüklemini taşıyan cümlelerden oluşur.",
+     "'kalktı' ve 'gitti' yüklemleri olan iki cümle virgülle bağlanmıştır; sıralı cümledir.",
+     "'dindi' ve 'duruldu' yüklemli iki cümle noktalı virgülle bağlanmıştır; sıralı cümledir.",
+     "'aldım', 'okudum' ve 'kaldırdım' yüklemli üç cümle virgülle sıralanmıştır; sıralı cümledir.",
+     "'yağıyordu' ve 'üzereydi' yüklemli iki cümle virgülle bağlanmıştır; sıralı cümledir.",
+     "'vardı' yüklemli cümlede 'batmadan' ve 'çıkan' fiilimsidir; cümle tek yüklemlidir ve sıralı değil, birleşik yapıdadır. Virgül yalnızca uzun özneyi ayırır."
+    ],
+    "tip": "Virgül görünce hemen sıralı cümle deme; virgülün iki yanında ayrı ayrı çekimli yüklem olup olmadığını denetle."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-035",
+   "subject": "turkce",
+   "topic": "turkce.sozcuk-turleri",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Aşağıdaki cümlelerin hangisinde altı çizili sözcük bağlaçtır?",
+   "options": {
+    "A": "Akşama __kadar__ bahçede birlikte çalıştık.",
+    "B": "Toplantıya geldi __ama__ hiç konuşmadı.",
+    "C": "Bu yolu yalnızca senin __için__ seçtim.",
+    "D": "Kuşlar __gibi__ özgür olmayı isterdi.",
+    "E": "Kapıyı arkasından __yavaşça__ kapattı."
+   },
+   "answer": "B",
+   "solution": {
+    "short": "'ama' sözcüğü 'Toplantıya geldi' ve 'hiç konuşmadı' cümlelerini karşıtlık ilişkisiyle bağladığı için bağlaçtır.",
+    "steps": [
+     "'ama' iki cümleyi birbirine bağlar ve aralarında karşıtlık kurar; bağlaçtır.",
+     "'kadar' sözcüğü 'akşama' sözcüğüyle birlikte söz grubu kurarak sınır bildirir; edattır.",
+     "'için' sözcüğü 'senin' zamiriyle amaç bildiren söz grubu kurar; edattır.",
+     "'gibi' sözcüğü 'kuşlar' sözcüğüyle benzetme bildiren söz grubu kurar; edattır.",
+     "'yavaşça' sözcüğü 'kapattı' eylemini durum yönünden belirtir; zarftır."
+    ],
+    "tip": "Bağlaç, cümleleri ya da eş görevli sözcükleri birbirine bağlar; edat ise önündeki sözcükle birlikte bir söz grubu kurar."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-036",
+   "subject": "turkce",
+   "topic": "turkce.ses-bilgisi",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "passage": "Çocukluğumun geçtiği kasabada, çarşının __ağzında__ (I) yaşlı bir __kitapçı__ (II) vardı. Dükkânın sahibi Nuri Efendi, __oğlu__ (III) okuldan dönünce tezgâhı ona bırakır, arka odadaki eski __dolabı__ (IV) karıştırmaya koyulurdu. Aradığı kitabı bulamasa bile bu uğraşı, yılların emeğiyle kazandığı bir __hakkı__ (V) sayardı.",
+   "stem": "Bu parçada numaralanmış sözcüklerle ilgili aşağıdakilerden hangisi __yanlıştır__?",
+   "options": {
+    "A": "I numaralı sözcükte ünsüz benzeşmesi vardır.",
+    "B": "II numaralı sözcükte ünsüz benzeşmesi vardır.",
+    "C": "III numaralı sözcükte ünlü düşmesi vardır.",
+    "D": "IV numaralı sözcükte ünsüz yumuşaması vardır.",
+    "E": "V numaralı sözcükte ünsüz türemesi vardır."
+   },
+   "answer": "A",
+   "solution": {
+    "short": "\"Ağzında\" sözcüğünde ünsüz benzeşmesi yoktur; bu sözcükte görülen ses olayı ünlü düşmesidir.",
+    "steps": [
+     "ağzında: ağız + (ı) + n + da; ek alınca ikinci hecedeki 'ı' düşmüştür (ünlü düşmesi). 'z' yumuşak ünsüz olduğu için '-da' eki sertleşmemiştir; ünsüz benzeşmesi yoktur, bu yargı yanlıştır.",
+     "kitapçı: kitap + -cı; sert 'p' ünsüzünden sonra 'c', 'ç'ye dönüşmüştür; ünsüz benzeşmesi vardır, yargı doğrudur.",
+     "oğlu: oğul + -u; ikinci hecedeki 'u' düşmüştür; ünlü düşmesi vardır, yargı doğrudur.",
+     "dolabı: dolap + -ı; sözcük sonundaki 'p', ünlüyle başlayan ek alınca 'b'ye dönüşmüştür; ünsüz yumuşaması vardır, yargı doğrudur.",
+     "hakkı: hak + -ı; 'k' ünsüzü ikizleşmiştir; ünsüz türemesi vardır, yargı doğrudur."
+    ],
+    "tip": "Ünsüz benzeşmesini ararken ekin başındaki c, d, g seslerinin sert ünsüzden (f, s, t, k, ç, ş, h, p) sonra ç, t, k'ye dönüşüp dönüşmediğine bak; yumuşak ünsüzden sonra benzeşme olmaz."
+   },
+   "verify": {
+    "blindAnswer": "A",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-037",
+   "subject": "turkce",
+   "topic": "turkce.sozcuk-turleri",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-yetenek"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-yetenek"
+    }
+   ],
+   "stem": "Aşağıdaki cümlelerin hangisinde \"ile\" sözcüğü bağlaç olarak kullanılmıştır?",
+   "options": {
+    "A": "Dedem, bu mektubu eski dolma kalemi ile yazmıştı.",
+    "B": "Kardeşi ile birlikte sabah erkenden yola çıktı.",
+    "C": "Sepette yalnızca birkaç elma ile bir avuç ceviz kalmıştı.",
+    "D": "Çocuklar, bayram sabahı büyük bir sevinç ile uyandı.",
+    "E": "Gün ağarması ile köylüler tarlalara dağılmaya başladı."
+   },
+   "answer": "C",
+   "solution": {
+    "short": "\"Birkaç elma ile bir avuç ceviz\" söz grubunda \"ile\", eş görevli iki öğeyi bağlar ve yerine \"ve\" getirilebilir; bu yüzden bağlaçtır.",
+    "steps": [
+     "\"İle\" eş görevli sözcükleri ya da söz gruplarını bağlıyorsa ve yerine \"ve\" konabiliyorsa bağlaçtır; araç, birliktelik, durum ya da zaman ilişkisi kuruyorsa edattır.",
+     "Dolma kalemi ile yazmak: \"ile\" araç bildirir (kalemle yazmak); edattır.",
+     "Kardeşi ile birlikte: \"ile\" birliktelik bildirir, yerine \"ve\" konamaz; edattır.",
+     "Birkaç elma ile bir avuç ceviz: iki özne birbirine bağlanmıştır, \"birkaç elma ve bir avuç ceviz\" denebilir; bağlaçtır.",
+     "Büyük bir sevinç ile uyanmak: \"ile\" durum/tarz bildirir (sevinçle); edattır.",
+     "Gün ağarması ile: \"ile\" zaman bildirir (gün ağarınca); edattır."
+    ],
+    "tip": "\"İle\" sözcüğünün yerine \"ve\" koyun: Anlam bozulmuyorsa ve iki eş öğe bağlanıyorsa bağlaç, bozuluyorsa edattır."
+   },
+   "verify": {
+    "blindAnswer": "C",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-038",
+   "subject": "uluslararasi-iliskiler",
+   "topic": "uluslararasi-iliskiler.siyasi-tarih",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "alan",
+     "level": "lisans",
+     "area": "uluslararasi-iliskiler"
+    }
+   ],
+   "stem": "Napolyon Savaşları'ndan sonra Avrupa'yı yeniden düzenleyen 1814-1815 Viyana Kongresi'nde alınan kararlar arasında aşağıdakilerden hangisi __yer almaz__?",
+   "options": {
+    "A": "İsviçre'nin sürekli tarafsızlığının büyük devletlerce tanınması",
+    "B": "Avusturya Hollandası'nın Hollanda ile birleştirilerek tek krallık oluşturulması",
+    "C": "Alman devletlerini gevşek bir yapıda toplayan Alman Konfederasyonu'nun kurulması",
+    "D": "Diplomatik temsilcilerin sınıflarını ve öncelik sırasını düzenleyen kuralların kabulü",
+    "E": "Belçika'nın bağımsız ve sürekli tarafsız bir devlet olarak tanınması"
+   },
+   "answer": "E",
+   "solution": {
+    "short": "Belçika'nın bağımsızlığı ve sürekli tarafsızlığı Viyana Kongresi'nin değil, 1830 Belçika ihtilalinden sonraki Londra Konferansı sürecinin (1831 ve 1839 Londra Antlaşmaları) sonucudur.",
+    "steps": [
+     "Viyana Kongresi'nde İsviçre'nin sürekli tarafsızlığı büyük devletlerce tanınmış ve güvence altına alınmıştır.",
+     "Fransa'ya karşı tampon oluşturmak amacıyla Avusturya Hollandası Hollanda ile birleştirilmiş, Birleşik Hollanda Krallığı kurulmuştur.",
+     "Dağılan Kutsal Roma Germen İmparatorluğu'nun yerine gevşek bir yapı olan Alman Konfederasyonu oluşturulmuştur.",
+     "Kongrede kabul edilen Viyana Reglemanı (1815) diplomatik temsilcilerin sınıflarını ve öncelik sırasını düzenlemiştir.",
+     "Belçika ise 1830 ihtilaliyle Hollanda'dan ayrılmış, bağımsızlığı ve sürekli tarafsızlığı Londra Antlaşmaları (1831, 1839) ile tanınmıştır; bu nedenle Viyana Kongresi kararları arasında yer almaz."
+    ],
+    "tip": "Viyana Kongresi Belçika'yı bağımsız yapmamış, tam tersine Hollanda'ya bağlamıştır; Belçika'nın tarafsızlığını 1839 Londra Antlaşması ile, İsviçre'ninkini ise 1815 Viyana Kongresi ile eşleştir."
+   },
+   "verify": {
+    "blindAnswer": "E",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-039",
+   "subject": "vatandaslik",
+   "topic": "vatandaslik.yasama",
+   "difficulty": 2,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "passage": "Kerem Bey, milletvekili olduğu dönemde Türkiye Büyük Millet Meclisi Genel Kurulunda bir kanun teklifinin görüşülmesi sırasında konuşmuş ve teklif hakkında sert eleştirilerde bulunmuştur. Yasama dönemi bitip milletvekilliği sona erdikten sonra bir kişi, yalnızca bu konuşmadaki sözleri nedeniyle Kerem Bey hakkında dava açmak istemiştir. Ancak bu sözler nedeniyle Kerem Bey'in milletvekilliği sona ermiş olsa bile yargılanamayacağı bildirilmiştir.",
+   "stem": "1982 Anayasası'na göre Kerem Bey'in bu sözleri nedeniyle yargılanamaması aşağıdakilerden hangisiyle açıklanır?",
+   "options": {
+    "A": "Yasama dokunulmazlığı",
+    "B": "Yasama bağdaşmazlığı",
+    "C": "Milletvekilliğinin düşmesi",
+    "D": "Yasama sorumsuzluğu",
+    "E": "Meclis soruşturması"
+   },
+   "answer": "D",
+   "solution": {
+    "short": "Meclis çalışmalarındaki oy ve sözler nedeniyle milletvekili, üyeliği sona erse bile sorumlu tutulamaz; bu yasama sorumsuzluğudur.",
+    "steps": [
+     "Kerem Bey'in sözleri Genel Kurulda, yani Meclis çalışmaları sırasında söylenmiştir.",
+     "Anayasa, milletvekillerinin Meclis çalışmalarındaki oy ve sözleri ile Meclis'te ileri sürdükleri düşünceler nedeniyle sorumlu tutulamayacaklarını düzenler. Bu koruma sürekli ve mutlaktır, milletvekilliği bitince de devam eder. Bu kurum yasama sorumsuzluğudur.",
+     "Yasama dokunulmazlığı geçicidir, milletvekilliği sona erince kalkar. Milletvekilliği bittikten sonra yargılanamama dokunulmazlıkla açıklanamaz.",
+     "Bağdaşmazlık milletvekilliğiyle birlikte yapılamayacak işlerle, milletvekilliğinin düşmesi üyeliğin sona ermesiyle ilgilidir. Meclis soruşturması ise Cumhurbaşkanı, Cumhurbaşkanı yardımcıları ve bakanlar hakkında işletilen bir yoldur."
+    ],
+    "tip": "Meclis'teki söz ve oy için sürekli koruma varsa sorumsuzluk; her türlü suç için geçici koruma varsa dokunulmazlık."
+   },
+   "verify": {
+    "blindAnswer": "D",
+    "agree": true
+   }
+  },
+  {
+   "id": "g-20270101-040",
+   "subject": "vatandaslik",
+   "topic": "vatandaslik.1982-anayasasi-ilkeler",
+   "difficulty": 1,
+   "scopes": [
+    {
+     "kind": "gygk",
+     "level": "lisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "onlisans",
+     "area": "genel-kultur"
+    },
+    {
+     "kind": "gygk",
+     "level": "ortaogretim",
+     "area": "genel-kultur"
+    }
+   ],
+   "stem": "1982 Anayasası'na göre aşağıdakilerden hangisi Türkiye Cumhuriyetinin nitelikleri arasında sayılan devlet türlerinden biri __değildir__?",
+   "options": {
+    "A": "Laik devlet",
+    "B": "Federal devlet",
+    "C": "Sosyal devlet",
+    "D": "Hukuk devleti",
+    "E": "Demokratik devlet"
+   },
+   "answer": "B",
+   "solution": {
+    "short": "Anayasa, Türkiye Cumhuriyetini demokratik, laik ve sosyal bir hukuk devleti olarak tanımlar; federal devlet bu nitelikler arasında yoktur.",
+    "steps": [
+     "Anayasa'nın 2. maddesine göre Türkiye Cumhuriyeti demokratik, laik ve sosyal bir hukuk devletidir.",
+     "Laik devlet, sosyal devlet, hukuk devleti ve demokratik devlet bu maddede açıkça sayılmıştır.",
+     "Anayasa'nın 3. maddesine göre Türkiye Devleti ülkesi ve milletiyle bölünmez bir bütündür. Bu yapı federal devlet modeline aykırıdır.",
+     "Bu nedenle federal devlet Cumhuriyetin nitelikleri arasında yer almaz."
+    ],
+    "tip": "Cumhuriyetin nitelikleri için dörtlüyü hatırla: demokratik, laik, sosyal, hukuk devleti. Bunun dışındaki devlet türleri çeldiricidir."
+   },
+   "verify": {
+    "blindAnswer": "B",
+    "agree": true
+   }
+  }
+ ]
+}
